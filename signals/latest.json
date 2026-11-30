@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-11-30T03:56:00Z",
-  "valid_until_utc": "2026-11-30T06:56:00Z",
+  "generated_utc": "2026-11-30T05:55:00Z",
+  "valid_until_utc": "2026-11-30T08:55:00Z",
   "mood": "mixed",
-  "headline": "Quiet late Asia: the dollar holds near a 20-month high on a near-certain Fed hike, while stocks rally and gold rises on Gulf attacks. Trade only GBP, AUD and NZD crosses, on pullbacks, before Europe opens.",
+  "headline": "Europe opens with the dollar near a 20-month high on a near-certain Fed hike and stocks firm. Trade only GBP, AUD and NZD crosses, on pullbacks; EUR, CHF, CAD and USD have data today.",
   "allow": [
     {
       "symbol": "GBPNZD",
@@ -75,17 +75,17 @@
       "status": "Excluded"
     },
     {
+      "symbol": "AUDUSD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
       "symbol": "NZDCAD",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
       "symbol": "EURCHF",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDUSD",
       "dir": "SHORT",
       "status": "Excluded"
     },
@@ -127,14 +127,24 @@
     "JPY": -1,
     "CHF": 1,
     "CAD": -1,
-    "AUD": 0,
+    "AUD": -1,
     "NZD": -2
   },
   "blackouts": [
     {
       "from": "2026-11-30T06:45:00Z",
       "to": "2026-11-30T07:30:00Z",
+      "ccy": "CHF"
+    },
+    {
+      "from": "2026-11-30T06:45:00Z",
+      "to": "2026-11-30T07:30:00Z",
       "ccy": "EUR"
+    },
+    {
+      "from": "2026-11-30T07:45:00Z",
+      "to": "2026-11-30T08:30:00Z",
+      "ccy": "CHF"
     }
   ]
 }
