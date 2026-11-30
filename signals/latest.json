@@ -1,173 +1,163 @@
 {
-  "generated_utc": "2026-11-30T13:55:00Z",
-  "valid_until_utc": "2026-11-30T16:55:00Z",
-  "mood": "mixed",
-  "headline": "The dollar holds near a 20-month high into month-end as German inflation cools and Canada's Q3 GDP beats. Trade only GBP, AUD, NZD and JPY crosses on pullbacks; EUR and USD still face Lagarde, Chicago PMI and the 4pm fix.",
-  "allow": [
-    {
-      "symbol": "GBPAUD",
-      "dir": "LONG"
-    },
-    {
-      "symbol": "GBPNZD",
-      "dir": "LONG"
-    },
-    {
-      "symbol": "AUDJPY",
-      "dir": "SHORT"
-    }
-  ],
-  "backup": {
-    "symbol": "AUDCHF",
-    "dir": "SHORT"
+ "generated_utc": "2026-11-30T15:54:17Z",
+ "valid_until_utc": "2026-11-30T18:54:17Z",
+ "mood": "mixed",
+ "headline": "The dollar ends November at the top of its range after a strong Chicago PMI (57.4 vs 55), while EUR, AUD and CHF lag. Trade only GBP, AUD, NZD and JPY crosses on pullbacks; stay out of USD and EUR around the 18:00 fix and Lagarde.",
+ "allow": [
+  {
+   "symbol": "GBPAUD",
+   "dir": "LONG"
   },
-  "strength": [
-    {
-      "symbol": "EURUSD",
-      "dir": "SHORT"
-    },
-    {
-      "symbol": "AUDUSD",
-      "dir": "SHORT"
-    }
-  ],
-  "bias": [
-    {
-      "symbol": "NZDJPY",
-      "dir": "SHORT",
-      "status": "No edge"
-    },
-    {
-      "symbol": "AUDNZD",
-      "dir": "SHORT",
-      "status": "No edge"
-    },
-    {
-      "symbol": "NZDCHF",
-      "dir": "SHORT",
-      "status": "No edge"
-    },
-    {
-      "symbol": "GBPCHF",
-      "dir": "LONG",
-      "status": "No edge"
-    },
-    {
-      "symbol": "EURUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "NZDUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDCHF",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "GBPUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURGBP",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURJPY",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURCHF",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURNZD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDCAD",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "NZDCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "XAUUSD",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "GBPCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    }
-  ],
-  "currency_strength": {
-    "USD": 2,
-    "EUR": -2,
-    "GBP": 0,
-    "JPY": 0,
-    "CHF": 0,
-    "CAD": 1,
-    "AUD": -2,
-    "NZD": -1
+  {
+   "symbol": "GBPNZD",
+   "dir": "LONG"
   },
-  "blackouts": [
-    {
-      "from": "2026-11-30T14:15:00Z",
-      "to": "2026-11-30T15:00:00Z",
-      "ccy": "EUR"
-    },
-    {
-      "from": "2026-11-30T14:30:00Z",
-      "to": "2026-11-30T15:15:00Z",
-      "ccy": "USD"
-    },
-    {
-      "from": "2026-11-30T14:45:00Z",
-      "to": "2026-11-30T15:30:00Z",
-      "ccy": "ALL"
-    },
-    {
-      "from": "2026-11-30T15:45:00Z",
-      "to": "2026-11-30T16:30:00Z",
-      "ccy": "ALL"
-    },
-    {
-      "from": "2026-11-30T16:15:00Z",
-      "to": "2026-11-30T17:00:00Z",
-      "ccy": "EUR"
-    }
-  ]
+  {
+   "symbol": "AUDJPY",
+   "dir": "SHORT"
+  }
+ ],
+ "backup": {
+  "symbol": "GBPCHF",
+  "dir": "LONG"
+ },
+ "strength": [
+  {
+   "symbol": "EURUSD",
+   "dir": "SHORT"
+  },
+  {
+   "symbol": "AUDUSD",
+   "dir": "SHORT"
+  }
+ ],
+ "bias": [
+  {
+   "symbol": "AUDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CHFJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "XAUUSD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURJPY",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  }
+ ],
+ "currency_strength": {
+  "USD": 2,
+  "EUR": -2,
+  "GBP": 0,
+  "JPY": 0,
+  "CHF": -1,
+  "CAD": 1,
+  "AUD": -2,
+  "NZD": -1
+ },
+ "blackouts": [
+  {
+   "from": "2026-11-30T15:45:00Z",
+   "to": "2026-11-30T16:30:00Z",
+   "ccy": "ALL"
+  },
+  {
+   "from": "2026-11-30T16:15:00Z",
+   "to": "2026-11-30T17:00:00Z",
+   "ccy": "EUR"
+  }
+ ]
 }
