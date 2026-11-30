@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-11-30T11:55:00Z",
-  "valid_until_utc": "2026-11-30T14:55:00Z",
+  "generated_utc": "2026-11-30T13:55:00Z",
+  "valid_until_utc": "2026-11-30T16:55:00Z",
   "mood": "mixed",
-  "headline": "The dollar holds near a 20-month high on Fed hike bets while stocks bounce and gold climbs. Trade only GBP, AUD, NZD, JPY and CHF crosses on pullbacks; EUR, CAD and USD have news this afternoon.",
+  "headline": "The dollar holds near a 20-month high into month-end as German inflation cools and Canada's Q3 GDP beats. Trade only GBP, AUD, NZD and JPY crosses on pullbacks; EUR and USD still face Lagarde, Chicago PMI and the 4pm fix.",
   "allow": [
     {
       "symbol": "GBPAUD",
@@ -126,6 +126,11 @@
       "symbol": "XAUUSD",
       "dir": "LONG",
       "status": "Excluded"
+    },
+    {
+      "symbol": "GBPCAD",
+      "dir": "SHORT",
+      "status": "Excluded"
     }
   ],
   "currency_strength": {
@@ -134,21 +139,11 @@
     "GBP": 0,
     "JPY": 0,
     "CHF": 0,
-    "CAD": 0,
+    "CAD": 1,
     "AUD": -2,
     "NZD": -1
   },
   "blackouts": [
-    {
-      "from": "2026-11-30T12:45:00Z",
-      "to": "2026-11-30T13:30:00Z",
-      "ccy": "EUR"
-    },
-    {
-      "from": "2026-11-30T13:15:00Z",
-      "to": "2026-11-30T14:00:00Z",
-      "ccy": "CAD"
-    },
     {
       "from": "2026-11-30T14:15:00Z",
       "to": "2026-11-30T15:00:00Z",
@@ -158,6 +153,21 @@
       "from": "2026-11-30T14:30:00Z",
       "to": "2026-11-30T15:15:00Z",
       "ccy": "USD"
+    },
+    {
+      "from": "2026-11-30T14:45:00Z",
+      "to": "2026-11-30T15:30:00Z",
+      "ccy": "ALL"
+    },
+    {
+      "from": "2026-11-30T15:45:00Z",
+      "to": "2026-11-30T16:30:00Z",
+      "ccy": "ALL"
+    },
+    {
+      "from": "2026-11-30T16:15:00Z",
+      "to": "2026-11-30T17:00:00Z",
+      "ccy": "EUR"
     }
   ]
 }
