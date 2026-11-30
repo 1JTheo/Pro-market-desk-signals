@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-11-30T21:57:04Z",
- "valid_until_utc": "2026-12-01T00:57:04Z",
+ "generated_utc": "2026-11-30T23:56:17Z",
+ "valid_until_utc": "2026-12-01T02:56:17Z",
  "mood": "mixed",
- "headline": "The dollar sits at a 20-month high (DXY ~104.6) as a 9 Dec Fed hike is ~99% priced and EURUSD hits a 19-month low. Tuesday is packed with EZ inflation and US ISM, so stand aside tonight; NZDJPY short is the only backup idea.",
+ "headline": "The dollar starts December near a 19-month high (DXY ~104.4) with a 9 Dec Fed hike ~99% priced. Today brings euro-area flash inflation and US ISM/JOLTS, and every currency has medium or high news, so stand aside; NZDJPY short is the only backup.",
  "allow": [],
  "backup": {
   "symbol": "NZDJPY",
@@ -10,20 +10,15 @@
  },
  "strength": [
   {
-   "symbol": "EURUSD",
+   "symbol": "AUDUSD",
    "dir": "SHORT"
   },
   {
-   "symbol": "AUDUSD",
+   "symbol": "NZDUSD",
    "dir": "SHORT"
   }
  ],
  "bias": [
-  {
-   "symbol": "EURUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
   {
    "symbol": "AUDUSD",
    "dir": "SHORT",
@@ -35,12 +30,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "EURCAD",
+   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "AUDCAD",
+   "symbol": "GBPUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -50,18 +45,23 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "GBPUSD",
+   "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "USDJPY",
    "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "AUDJPY",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -70,12 +70,57 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "GBPJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "EURGBP",
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDCHF",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURAUD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPAUD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPCAD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -85,60 +130,51 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "XAUUSD",
+   "symbol": "GBPCHF",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
    "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "NZDCAD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "CADCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURNZD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPCAD",
+   "symbol": "CHFJPY",
    "dir": "SHORT",
    "status": "Excluded"
   }
  ],
  "currency_strength": {
-  "USD": 2,
-  "EUR": -2,
+  "USD": 3,
+  "JPY": 1,
+  "CHF": 0,
+  "CAD": 0,
+  "EUR": -1,
   "GBP": -1,
-  "JPY": 0,
-  "CHF": -1,
-  "CAD": 1,
   "AUD": -2,
-  "NZD": -1
+  "NZD": -2
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-11-30T23:45:00Z",
+   "to": "2026-12-01T00:30:00Z",
+   "ccy": "NZD"
+  },
+  {
+   "from": "2026-12-01T00:15:00Z",
+   "to": "2026-12-01T01:00:00Z",
+   "ccy": "AUD"
+  },
+  {
+   "from": "2026-12-01T01:30:00Z",
+   "to": "2026-12-01T02:15:00Z",
+   "ccy": "AUD"
+  },
+  {
+   "from": "2026-12-01T01:30:00Z",
+   "to": "2026-12-01T02:15:00Z",
+   "ccy": "NZD"
+  }
+ ]
 }
