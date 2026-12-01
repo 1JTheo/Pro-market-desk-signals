@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-01T19:55:49Z",
-  "valid_until_utc": "2026-12-01T22:55:49Z",
+  "generated_utc": "2026-12-01T21:55:21Z",
+  "valid_until_utc": "2026-12-02T00:55:21Z",
   "mood": "mixed",
-  "headline": "Late New York is quiet after strong US data kept a Dec 9 Fed hike ~95% priced and the 10y at ~5.05%, while oil's ~5% jump on US-Iran risk lifts CAD. Nothing scheduled until AU GDP at 02:30; NZDCAD short still leads, sell rallies only.",
+  "headline": "New York closed with USDJPY at 160.86 and Brent up 4.8% to $94.79 on Hormuz tanker attacks, as a Dec 9 Fed hike stays fully priced. AU GDP at 02:30 is the next risk; NZDCAD short and GBPNZD long lead, pullbacks only.",
   "allow": [
     {
       "symbol": "NZDCAD",
@@ -11,20 +11,24 @@
     {
       "symbol": "GBPNZD",
       "dir": "LONG"
-    },
-    {
-      "symbol": "CADCHF",
-      "dir": "LONG"
     }
   ],
   "backup": {
-    "symbol": "GBPCHF",
-    "dir": "LONG"
+    "symbol": "GBPCAD",
+    "dir": "SHORT"
   },
   "strength": [
     {
+      "symbol": "USDJPY",
+      "dir": "LONG"
+    },
+    {
       "symbol": "NZDUSD",
       "dir": "SHORT"
+    },
+    {
+      "symbol": "CADJPY",
+      "dir": "LONG"
     },
     {
       "symbol": "NZDCAD",
@@ -33,29 +37,14 @@
   ],
   "bias": [
     {
+      "symbol": "USDJPY",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
       "symbol": "CADJPY",
       "dir": "LONG",
-      "status": "No edge"
-    },
-    {
-      "symbol": "GBPJPY",
-      "dir": "LONG",
-      "status": "No edge"
-    },
-    {
-      "symbol": "NZDCHF",
-      "dir": "SHORT",
-      "status": "No edge"
-    },
-    {
-      "symbol": "NZDJPY",
-      "dir": "SHORT",
-      "status": "No edge"
-    },
-    {
-      "symbol": "GBPCAD",
-      "dir": "SHORT",
-      "status": "No edge"
+      "status": "Excluded"
     },
     {
       "symbol": "NZDUSD",
@@ -68,8 +57,18 @@
       "status": "Excluded"
     },
     {
-      "symbol": "USDCAD",
+      "symbol": "EURCAD",
       "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "GBPJPY",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDNZD",
+      "dir": "LONG",
       "status": "Excluded"
     },
     {
@@ -88,17 +87,47 @@
       "status": "Excluded"
     },
     {
+      "symbol": "AUDCAD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "NZDCHF",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDJPY",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "EURNZD",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
       "symbol": "EURGBP",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "EURCAD",
+      "symbol": "USDCAD",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "EURNZD",
+      "symbol": "CADCHF",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "GBPCHF",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDCHF",
       "dir": "LONG",
       "status": "Excluded"
     },
@@ -108,22 +137,12 @@
       "status": "Excluded"
     },
     {
-      "symbol": "AUDNZD",
+      "symbol": "CHFJPY",
       "dir": "LONG",
       "status": "Excluded"
     },
     {
-      "symbol": "AUDCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDCHF",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDJPY",
+      "symbol": "EURJPY",
       "dir": "LONG",
       "status": "Excluded"
     }
@@ -133,10 +152,16 @@
     "CAD": 2,
     "GBP": 1,
     "AUD": 1,
-    "JPY": -1,
     "EUR": -1,
     "CHF": -1,
+    "JPY": -2,
     "NZD": -2
   },
-  "blackouts": []
+  "blackouts": [
+    {
+      "from": "2026-12-02T00:15:00Z",
+      "to": "2026-12-02T01:00:00Z",
+      "ccy": "AUD"
+    }
+  ]
 }
