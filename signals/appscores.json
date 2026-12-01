@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-01T17:56:00Z",
-  "scored_utc": "2026-12-01T17:57:42Z",
+  "signal_generated_utc": "2026-12-01T19:55:49Z",
+  "scored_utc": "2026-12-01T19:57:21Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -38,22 +38,6 @@
       "cot": "NZD: speculators net short 63,214 contracts (-62% of their positions), COT index 3/100 - extreme, crowded, 4-week change -5,524. CAD: speculators net short 34,971 contracts (-14% of their positions), COT index 67/100, 4-week change +31,453. Positioning favours CAD by 64 points. CFTC report as of 24 Nov 2026"
     },
     {
-      "pair": "CADCHF",
-      "signal_dir": "LONG",
-      "groups": [
-        "Top 3 LONG"
-      ],
-      "score": 57.1,
-      "recommendation": "WEAK BUY",
-      "components": {
-        "technical": 52.5,
-        "fundamental": 64.2,
-        "sentiment": 33.5,
-        "momentum": 80
-      },
-      "cot": "CAD: speculators net short 34,971 contracts (-14% of their positions), COT index 67/100, 4-week change +31,453. CHF: speculators net short 4,035 contracts (-5% of their positions), COT index 100/100 - extreme, crowded, 4-week change +16,014. Positioning favours CHF by 33 points. CFTC report as of 24 Nov 2026"
-    },
-    {
       "pair": "GBPNZD",
       "signal_dir": "LONG",
       "groups": [
@@ -68,6 +52,22 @@
         "momentum": 50
       },
       "cot": "GBP: speculators net short 36,613 contracts (-22% of their positions), COT index 76/100, 4-week change +42,801. NZD: speculators net short 63,214 contracts (-62% of their positions), COT index 3/100 - extreme, crowded, 4-week change -5,524. Positioning favours GBP by 73 points. CFTC report as of 24 Nov 2026"
+    },
+    {
+      "pair": "CADCHF",
+      "signal_dir": "LONG",
+      "groups": [
+        "Top 3 LONG"
+      ],
+      "score": 57.1,
+      "recommendation": "WEAK BUY",
+      "components": {
+        "technical": 52.5,
+        "fundamental": 64.2,
+        "sentiment": 33.5,
+        "momentum": 80
+      },
+      "cot": "CAD: speculators net short 34,971 contracts (-14% of their positions), COT index 67/100, 4-week change +31,453. CHF: speculators net short 4,035 contracts (-5% of their positions), COT index 100/100 - extreme, crowded, 4-week change +16,014. Positioning favours CHF by 33 points. CFTC report as of 24 Nov 2026"
     },
     {
       "pair": "GBPCHF",
@@ -94,7 +94,7 @@
       "score": 48.9,
       "recommendation": "HOLD",
       "components": {
-        "technical": 45.2,
+        "technical": 45.3,
         "fundamental": 55.1,
         "sentiment": 33.5,
         "momentum": 60
@@ -102,20 +102,20 @@
       "cot": "CAD: speculators net short 34,971 contracts (-14% of their positions), COT index 67/100, 4-week change +31,453. JPY: speculators net long 139,718 contracts (+34% of their positions), COT index 100/100 - extreme, crowded, 4-week change +38,127. Positioning favours JPY by 33 points. CFTC report as of 24 Nov 2026"
     },
     {
-      "pair": "NZDJPY",
-      "signal_dir": "SHORT",
+      "pair": "GBPJPY",
+      "signal_dir": "LONG",
       "groups": [
-        "Bias SHORT"
+        "Bias LONG"
       ],
-      "score": 44.1,
-      "recommendation": "WEAK SELL",
+      "score": 49.1,
+      "recommendation": "HOLD",
       "components": {
-        "technical": 45.2,
-        "fundamental": 60.0,
-        "sentiment": 5.0,
-        "momentum": 35
+        "technical": 39.1,
+        "fundamental": 61.9,
+        "sentiment": 37.8,
+        "momentum": 50
       },
-      "cot": "NZD: speculators net short 63,214 contracts (-62% of their positions), COT index 3/100 - extreme, crowded, 4-week change -5,524. JPY: speculators net long 139,718 contracts (+34% of their positions), COT index 100/100 - extreme, crowded, 4-week change +38,127. Positioning favours JPY by 97 points. CFTC report as of 24 Nov 2026"
+      "cot": "GBP: speculators net short 36,613 contracts (-22% of their positions), COT index 76/100, 4-week change +42,801. JPY: speculators net long 139,718 contracts (+34% of their positions), COT index 100/100 - extreme, crowded, 4-week change +38,127. Positioning favours JPY by 24 points. CFTC report as of 24 Nov 2026"
     },
     {
       "pair": "NZDCHF",
@@ -134,6 +134,22 @@
       "cot": "NZD: speculators net short 63,214 contracts (-62% of their positions), COT index 3/100 - extreme, crowded, 4-week change -5,524. CHF: speculators net short 4,035 contracts (-5% of their positions), COT index 100/100 - extreme, crowded, 4-week change +16,014. Positioning favours CHF by 97 points. CFTC report as of 24 Nov 2026"
     },
     {
+      "pair": "NZDJPY",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Bias SHORT"
+      ],
+      "score": 45.6,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 45.2,
+        "fundamental": 60.0,
+        "sentiment": 5.0,
+        "momentum": 50
+      },
+      "cot": "NZD: speculators net short 63,214 contracts (-62% of their positions), COT index 3/100 - extreme, crowded, 4-week change -5,524. JPY: speculators net long 139,718 contracts (+34% of their positions), COT index 100/100 - extreme, crowded, 4-week change +38,127. Positioning favours JPY by 97 points. CFTC report as of 24 Nov 2026"
+    },
+    {
       "pair": "GBPCAD",
       "signal_dir": "SHORT",
       "groups": [
@@ -148,22 +164,6 @@
         "momentum": 35
       },
       "cot": "GBP: speculators net short 36,613 contracts (-22% of their positions), COT index 76/100, 4-week change +42,801. CAD: speculators net short 34,971 contracts (-14% of their positions), COT index 67/100, 4-week change +31,453. Positioning favours GBP by 9 points. CFTC report as of 24 Nov 2026"
-    },
-    {
-      "pair": "GBPJPY",
-      "signal_dir": "LONG",
-      "groups": [
-        "Bias LONG"
-      ],
-      "score": 49.1,
-      "recommendation": "HOLD",
-      "components": {
-        "technical": 39.1,
-        "fundamental": 61.9,
-        "sentiment": 37.8,
-        "momentum": 50
-      },
-      "cot": "GBP: speculators net short 36,613 contracts (-22% of their positions), COT index 76/100, 4-week change +42,801. JPY: speculators net long 139,718 contracts (+34% of their positions), COT index 100/100 - extreme, crowded, 4-week change +38,127. Positioning favours JPY by 24 points. CFTC report as of 24 Nov 2026"
     },
     {
       "pair": "USDCHF",
