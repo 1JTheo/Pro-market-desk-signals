@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-11-30T23:56:17Z",
- "valid_until_utc": "2026-12-01T02:56:17Z",
+ "generated_utc": "2026-12-01T01:54:25Z",
+ "valid_until_utc": "2026-12-01T04:54:25Z",
  "mood": "mixed",
- "headline": "The dollar starts December near a 19-month high (DXY ~104.4) with a 9 Dec Fed hike ~99% priced. Today brings euro-area flash inflation and US ISM/JOLTS, and every currency has medium or high news, so stand aside; NZDJPY short is the only backup.",
+ "headline": "The dollar holds near a 20-month high (DXY ~104.3) with a December Fed hike ~96% priced; Asia is quiet. Euro flash inflation and US ISM/JOLTS later today touch every major, so stand aside; NZDJPY short stays the only backup.",
  "allow": [],
  "backup": {
   "symbol": "NZDJPY",
@@ -157,24 +157,9 @@
  },
  "blackouts": [
   {
-   "from": "2026-11-30T23:45:00Z",
-   "to": "2026-12-01T00:30:00Z",
-   "ccy": "NZD"
-  },
-  {
-   "from": "2026-12-01T00:15:00Z",
-   "to": "2026-12-01T01:00:00Z",
-   "ccy": "AUD"
-  },
-  {
    "from": "2026-12-01T01:30:00Z",
    "to": "2026-12-01T02:15:00Z",
    "ccy": "AUD"
-  },
-  {
-   "from": "2026-12-01T01:30:00Z",
-   "to": "2026-12-01T02:15:00Z",
-   "ccy": "NZD"
   }
  ]
 }
