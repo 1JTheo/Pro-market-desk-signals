@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-01T15:55:00Z",
- "valid_until_utc": "2026-12-01T18:55:00Z",
+ "generated_utc": "2026-12-01T17:56:00Z",
+ "valid_until_utc": "2026-12-01T20:56:00Z",
  "mood": "mixed",
- "headline": "US ISM (55.4) and JOLTS (7.74M) both beat, lifting the 10y to 5% and steadying the dollar near 104.2-104.5. CAD and USD lead, NZD trails; with no more data tonight, NZDCAD short leads and USD/EUR/AUD pairs stay benched.",
+ "headline": "Strong US data (ISM 55.4, JOLTS 7.7M) keep a Dec 9 Fed hike priced and the 10y near 5.05%, while a 4% oil jump on Hormuz attacks lifts CAD. No more data until AU GDP at 02:30; NZDCAD short leads, USD/EUR/AUD pairs stay benched.",
  "allow": [
   {
    "symbol": "NZDCAD",
@@ -33,13 +33,13 @@
  ],
  "bias": [
   {
-   "symbol": "NZDJPY",
-   "dir": "SHORT",
+   "symbol": "CADJPY",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "CADJPY",
-   "dir": "LONG",
+   "symbol": "NZDJPY",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -68,12 +68,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "EURUSD",
+   "symbol": "USDCAD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -84,7 +84,7 @@
   },
   {
    "symbol": "XAUUSD",
-   "dir": "LONG",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
