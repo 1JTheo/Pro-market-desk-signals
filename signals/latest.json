@@ -1,142 +1,142 @@
 {
- "generated_utc": "2026-12-01T17:56:00Z",
- "valid_until_utc": "2026-12-01T20:56:00Z",
- "mood": "mixed",
- "headline": "Strong US data (ISM 55.4, JOLTS 7.7M) keep a Dec 9 Fed hike priced and the 10y near 5.05%, while a 4% oil jump on Hormuz attacks lifts CAD. No more data until AU GDP at 02:30; NZDCAD short leads, USD/EUR/AUD pairs stay benched.",
- "allow": [
-  {
-   "symbol": "NZDCAD",
-   "dir": "SHORT"
+  "generated_utc": "2026-12-01T19:55:49Z",
+  "valid_until_utc": "2026-12-01T22:55:49Z",
+  "mood": "mixed",
+  "headline": "Late New York is quiet after strong US data kept a Dec 9 Fed hike ~95% priced and the 10y at ~5.05%, while oil's ~5% jump on US-Iran risk lifts CAD. Nothing scheduled until AU GDP at 02:30; NZDCAD short still leads, sell rallies only.",
+  "allow": [
+    {
+      "symbol": "NZDCAD",
+      "dir": "SHORT"
+    },
+    {
+      "symbol": "GBPNZD",
+      "dir": "LONG"
+    },
+    {
+      "symbol": "CADCHF",
+      "dir": "LONG"
+    }
+  ],
+  "backup": {
+    "symbol": "GBPCHF",
+    "dir": "LONG"
   },
-  {
-   "symbol": "CADCHF",
-   "dir": "LONG"
+  "strength": [
+    {
+      "symbol": "NZDUSD",
+      "dir": "SHORT"
+    },
+    {
+      "symbol": "NZDCAD",
+      "dir": "SHORT"
+    }
+  ],
+  "bias": [
+    {
+      "symbol": "CADJPY",
+      "dir": "LONG",
+      "status": "No edge"
+    },
+    {
+      "symbol": "GBPJPY",
+      "dir": "LONG",
+      "status": "No edge"
+    },
+    {
+      "symbol": "NZDCHF",
+      "dir": "SHORT",
+      "status": "No edge"
+    },
+    {
+      "symbol": "NZDJPY",
+      "dir": "SHORT",
+      "status": "No edge"
+    },
+    {
+      "symbol": "GBPCAD",
+      "dir": "SHORT",
+      "status": "No edge"
+    },
+    {
+      "symbol": "NZDUSD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "USDCHF",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "USDCAD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "EURUSD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "GBPUSD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "XAUUSD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "EURGBP",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "EURCAD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "EURNZD",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "EURAUD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDNZD",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDCAD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDCHF",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDJPY",
+      "dir": "LONG",
+      "status": "Excluded"
+    }
+  ],
+  "currency_strength": {
+    "USD": 2,
+    "CAD": 2,
+    "GBP": 1,
+    "AUD": 1,
+    "JPY": -1,
+    "EUR": -1,
+    "CHF": -1,
+    "NZD": -2
   },
-  {
-   "symbol": "GBPNZD",
-   "dir": "LONG"
-  }
- ],
- "backup": {
-  "symbol": "GBPCHF",
-  "dir": "LONG"
- },
- "strength": [
-  {
-   "symbol": "NZDUSD",
-   "dir": "SHORT"
-  },
-  {
-   "symbol": "NZDCAD",
-   "dir": "SHORT"
-  }
- ],
- "bias": [
-  {
-   "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "USDCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "USDCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "XAUUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURNZD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  }
- ],
- "currency_strength": {
-  "USD": 2,
-  "CAD": 2,
-  "GBP": 1,
-  "AUD": 1,
-  "JPY": -1,
-  "EUR": -1,
-  "CHF": -1,
-  "NZD": -2
- },
- "blackouts": []
+  "blackouts": []
 }
