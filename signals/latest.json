@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-01T21:55:21Z",
-  "valid_until_utc": "2026-12-02T00:55:21Z",
+  "generated_utc": "2026-12-01T23:55:03Z",
+  "valid_until_utc": "2026-12-02T02:55:03Z",
   "mood": "mixed",
-  "headline": "New York closed with USDJPY at 160.86 and Brent up 4.8% to $94.79 on Hormuz tanker attacks, as a Dec 9 Fed hike stays fully priced. AU GDP at 02:30 is the next risk; NZDCAD short and GBPNZD long lead, pullbacks only.",
+  "headline": "The dollar holds near a 20-month high with the US 10-year at 5.05% and a Dec 9 Fed hike fully priced, while Hormuz tanker attacks keep Brent near $95. AU GDP at 02:30 is next; NZDCAD short and GBPNZD long lead, pullbacks only.",
   "allow": [
     {
       "symbol": "NZDCAD",
@@ -37,12 +37,17 @@
   ],
   "bias": [
     {
-      "symbol": "USDJPY",
+      "symbol": "CADJPY",
       "dir": "LONG",
-      "status": "Excluded"
+      "status": "Avoid"
     },
     {
-      "symbol": "CADJPY",
+      "symbol": "GBPJPY",
+      "dir": "LONG",
+      "status": "Avoid"
+    },
+    {
+      "symbol": "USDJPY",
       "dir": "LONG",
       "status": "Excluded"
     },
@@ -52,22 +57,12 @@
       "status": "Excluded"
     },
     {
-      "symbol": "USDCHF",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
       "symbol": "EURCAD",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "GBPJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDNZD",
+      "symbol": "USDCHF",
       "dir": "LONG",
       "status": "Excluded"
     },
@@ -77,13 +72,18 @@
       "status": "Excluded"
     },
     {
+      "symbol": "XAUUSD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
       "symbol": "GBPUSD",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "XAUUSD",
-      "dir": "SHORT",
+      "symbol": "AUDNZD",
+      "dir": "LONG",
       "status": "Excluded"
     },
     {
@@ -92,27 +92,17 @@
       "status": "Excluded"
     },
     {
-      "symbol": "NZDCHF",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
       "symbol": "EURNZD",
       "dir": "LONG",
       "status": "Excluded"
     },
     {
-      "symbol": "EURGBP",
+      "symbol": "NZDCHF",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "USDCAD",
+      "symbol": "EURGBP",
       "dir": "SHORT",
       "status": "Excluded"
     },
@@ -127,7 +117,17 @@
       "status": "Excluded"
     },
     {
+      "symbol": "AUDJPY",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
       "symbol": "AUDCHF",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "CHFJPY",
       "dir": "LONG",
       "status": "Excluded"
     },
@@ -137,21 +137,21 @@
       "status": "Excluded"
     },
     {
-      "symbol": "CHFJPY",
-      "dir": "LONG",
+      "symbol": "GBPAUD",
+      "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "EURJPY",
-      "dir": "LONG",
+      "symbol": "AUDUSD",
+      "dir": "SHORT",
       "status": "Excluded"
     }
   ],
   "currency_strength": {
     "USD": 2,
     "CAD": 2,
-    "GBP": 1,
     "AUD": 1,
+    "GBP": 0,
     "EUR": -1,
     "CHF": -1,
     "JPY": -2,
