@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-02T21:56:00Z",
-  "scored_utc": "2026-12-02T21:57:21Z",
+  "signal_generated_utc": "2026-12-02T23:54:17Z",
+  "scored_utc": "2026-12-02T23:55:41Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -27,13 +27,13 @@
         "Strength LONG",
         "Bias LONG"
       ],
-      "score": 57.9,
+      "score": 57.1,
       "recommendation": "WEAK BUY",
       "components": {
-        "technical": 54.9,
+        "technical": 57.1,
         "fundamental": 62.4,
         "sentiment": 38.0,
-        "momentum": 80
+        "momentum": 65
       },
       "cot": "USD (US dollar index): speculators net long 13,151 contracts (+23% of their positions), COT index 76/100, 4-week change -970. JPY: speculators net long 139,718 contracts (+34% of their positions), COT index 100/100 - extreme, crowded, 4-week change +38,127. Positioning favours JPY by 24 points. CFTC report as of 24 Nov 2026"
     },
@@ -93,10 +93,10 @@
       "groups": [
         "Backup SHORT"
       ],
-      "score": 45.7,
-      "recommendation": "HOLD",
+      "score": 44.9,
+      "recommendation": "WEAK SELL",
       "components": {
-        "technical": 50.2,
+        "technical": 47.9,
         "fundamental": 55.0,
         "sentiment": 17.8,
         "momentum": 35
@@ -125,10 +125,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 54.7,
+      "score": 50.8,
       "recommendation": "HOLD",
       "components": {
-        "technical": 56.6,
+        "technical": 45.3,
         "fundamental": 69.2,
         "sentiment": 5.0,
         "momentum": 65
@@ -189,13 +189,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 50.3,
+      "score": 49.3,
       "recommendation": "HOLD",
       "components": {
         "technical": 52.8,
         "fundamental": 58.4,
         "sentiment": 16.5,
-        "momentum": 60
+        "momentum": 50
       },
       "cot": "AUD: speculators net short 184,828 contracts (-55% of their positions), COT index 0/100 - extreme, crowded, 4-week change -56,513. CAD: speculators net short 34,971 contracts (-14% of their positions), COT index 67/100, 4-week change +31,453. Positioning favours CAD by 67 points. CFTC report as of 24 Nov 2026"
     },
@@ -285,10 +285,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 40.3,
+      "score": 43.3,
       "recommendation": "WEAK SELL",
       "components": {
-        "technical": 36.5,
+        "technical": 45.2,
         "fundamental": 54.3,
         "sentiment": 5.1,
         "momentum": 50
@@ -317,10 +317,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 44.6,
-      "recommendation": "WEAK SELL",
+      "score": 47.6,
+      "recommendation": "HOLD",
       "components": {
-        "technical": 35.6,
+        "technical": 44.3,
         "fundamental": 63.4,
         "sentiment": 5.0,
         "momentum": 60
