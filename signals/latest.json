@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02T11:54:44Z",
- "valid_until_utc": "2026-12-02T14:54:44Z",
+ "generated_utc": "2026-12-02T14:00:42Z",
+ "valid_until_utc": "2026-12-02T17:00:42Z",
  "mood": "mixed",
- "headline": "The dollar holds near a 21-month high before US ADP at 15:15 Kiev, while USDJPY pushes to 161.4 and Tokyo warns it is ready to act. CAD stays firm on oil after more Hormuz tanker strikes; CAD shorts against NZD and GBP stay the plan, pullbacks only.",
+ "headline": "ADP came in at 76K and barely moved the dollar, which holds near a 21-month high with US 10-year yields at 5.05%. The yen stays weakest near 161.4 under intervention threat; CAD shorts against NZD and GBP remain the plan, pullbacks only.",
  "allow": [
   {
    "symbol": "NZDCAD",
@@ -135,11 +135,5 @@
   "NZD": -1,
   "JPY": -3
  },
- "blackouts": [
-  {
-   "from": "2026-12-02T13:00:00Z",
-   "to": "2026-12-02T13:45:00Z",
-   "ccy": "USD"
-  }
- ]
+ "blackouts": []
 }
