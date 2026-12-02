@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-02T03:55:11Z",
- "valid_until_utc": "2026-12-02T06:55:11Z",
+ "generated_utc": "2026-12-02T05:54:41Z",
+ "valid_until_utc": "2026-12-02T08:54:41Z",
  "mood": "mixed",
- "headline": "The dollar holds a 20-month high on 5% yields and a priced-in Fed hike; USDJPY near 161 keeps Tokyo intervention live. CAD shorts against NZD and GBP still lead, pullbacks only.",
+ "headline": "The dollar sits near a 21-month high on 5% yields and a priced-in Fed hike; USDJPY at 160.7-161 keeps Tokyo intervention live. CAD shorts against NZD and GBP still lead, pullbacks only.",
  "allow": [
   {
    "symbol": "NZDCAD",
@@ -20,10 +20,6 @@
  "strength": [
   {
    "symbol": "USDJPY",
-   "dir": "LONG"
-  },
-  {
-   "symbol": "CADJPY",
    "dir": "LONG"
   }
  ],
@@ -84,6 +80,11 @@
    "status": "Excluded"
   },
   {
+   "symbol": "USDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "Excluded"
@@ -126,7 +127,7 @@
  ],
  "currency_strength": {
   "USD": 2,
-  "CAD": 2,
+  "CAD": 1,
   "CHF": 0,
   "EUR": -1,
   "GBP": -1,
@@ -134,5 +135,16 @@
   "NZD": -1,
   "JPY": -3
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-02T07:15:00Z",
+   "to": "2026-12-02T08:00:00Z",
+   "ccy": "CHF"
+  },
+  {
+   "from": "2026-12-02T08:25:00Z",
+   "to": "2026-12-02T09:10:00Z",
+   "ccy": "EUR"
+  }
+ ]
 }
