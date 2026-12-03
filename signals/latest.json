@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-03T03:55:28Z",
- "valid_until_utc": "2026-12-03T06:55:28Z",
+ "generated_utc": "2026-12-03T05:55:25Z",
+ "valid_until_utc": "2026-12-03T08:55:25Z",
  "mood": "mixed",
- "headline": "Asia is quiet: USDJPY sits near 160.8 after hitting 161.48 ahead of today's Katayama-Bessent yen talks, and US futures slip 0.5% on tech. CAD stays firm and CHF and JPY weakest; trade CAD and CHF crosses on pullbacks before US data.",
+ "headline": "The dollar holds a five-day rally with Fed hike bets and 5% 10-year yields, while USDJPY sits near 161 before today's Katayama-Bessent yen talks. Avoid USD and JPY pairs today; trade CAD strength against CHF and EUR on pullbacks.",
  "allow": [
   {
    "symbol": "CADCHF",
    "dir": "LONG"
   },
   {
-   "symbol": "NZDCAD",
+   "symbol": "EURCAD",
    "dir": "SHORT"
   },
   {
@@ -18,30 +18,55 @@
   }
  ],
  "backup": {
-  "symbol": "NZDCHF",
-  "dir": "LONG"
+  "symbol": "NZDCAD",
+  "dir": "SHORT"
  },
  "strength": [
+  {
+   "symbol": "EURUSD",
+   "dir": "SHORT"
+  },
   {
    "symbol": "USDCHF",
    "dir": "LONG"
   },
   {
-   "symbol": "USDJPY",
-   "dir": "LONG"
+   "symbol": "EURCAD",
+   "dir": "SHORT"
   },
   {
    "symbol": "CADCHF",
-   "dir": "LONG"
-  },
-  {
-   "symbol": "CADJPY",
    "dir": "LONG"
   }
  ],
  "bias": [
   {
+   "symbol": "GBPCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURAUD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -51,7 +76,27 @@
    "status": "No edge"
   },
   {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -61,37 +106,7 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
    "symbol": "NZDUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -106,12 +121,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPJPY",
+   "symbol": "XAUUSD",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "GBPJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -124,21 +139,6 @@
    "symbol": "NZDJPY",
    "dir": "LONG",
    "status": "Excluded"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "XAUUSD",
-   "dir": "LONG",
-   "status": "Excluded"
   }
  ],
  "currency_strength": {
@@ -146,8 +146,8 @@
   "CAD": 2,
   "AUD": 0,
   "NZD": -1,
-  "EUR": -1,
   "GBP": -1,
+  "EUR": -2,
   "CHF": -2,
   "JPY": -2
  },
