@@ -1,16 +1,20 @@
 {
-  "generated_utc": "2026-12-03T08:05:01Z",
-  "valid_until_utc": "2026-12-03T11:05:01Z",
+  "generated_utc": "2026-12-03T09:56:56Z",
+  "valid_until_utc": "2026-12-03T12:56:56Z",
   "mood": "mixed",
-  "headline": "The dollar sits at a 20-month high near DXY 105 on Fed hike bets, while the kiwi leads losses and USDJPY holds near 161 before today's yen talks. Avoid USD, JPY and EUR pairs; favour CAD over CHF and NZD on pullbacks.",
+  "headline": "The dollar holds a 21-month high near DXY 105 on Fed hike bets, while sterling and the kiwi lead losses and the yen firms before today's US-Japan talks. Avoid USD and JPY pairs; sell NZD and GBP against CAD on pullbacks.",
   "allow": [
-    {
-      "symbol": "CADCHF",
-      "dir": "LONG"
-    },
     {
       "symbol": "NZDCAD",
       "dir": "SHORT"
+    },
+    {
+      "symbol": "GBPCAD",
+      "dir": "SHORT"
+    },
+    {
+      "symbol": "EURNZD",
+      "dir": "LONG"
     }
   ],
   "backup": {
@@ -19,12 +23,8 @@
   },
   "strength": [
     {
-      "symbol": "EURUSD",
+      "symbol": "GBPUSD",
       "dir": "SHORT"
-    },
-    {
-      "symbol": "USDCHF",
-      "dir": "LONG"
     },
     {
       "symbol": "NZDUSD",
@@ -33,18 +33,28 @@
   ],
   "bias": [
     {
-      "symbol": "GBPNZD",
+      "symbol": "CADCHF",
       "dir": "LONG",
+      "status": "No edge"
+    },
+    {
+      "symbol": "EURGBP",
+      "dir": "LONG",
+      "status": "No edge"
+    },
+    {
+      "symbol": "GBPAUD",
+      "dir": "SHORT",
+      "status": "No edge"
+    },
+    {
+      "symbol": "NZDCHF",
+      "dir": "SHORT",
       "status": "No edge"
     },
     {
       "symbol": "GBPCHF",
-      "dir": "LONG",
-      "status": "No edge"
-    },
-    {
-      "symbol": "AUDCHF",
-      "dir": "LONG",
+      "dir": "SHORT",
       "status": "No edge"
     },
     {
@@ -53,24 +63,19 @@
       "status": "No edge"
     },
     {
-      "symbol": "GBPCAD",
+      "symbol": "EURCAD",
       "dir": "SHORT",
       "status": "No edge"
     },
     {
-      "symbol": "EURCAD",
+      "symbol": "EURCHF",
       "dir": "SHORT",
-      "status": "Excluded"
+      "status": "No edge"
     },
     {
-      "symbol": "EURGBP",
+      "symbol": "AUDCHF",
       "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURAUD",
-      "dir": "SHORT",
-      "status": "Excluded"
+      "status": "No edge"
     },
     {
       "symbol": "USDCHF",
@@ -78,12 +83,12 @@
       "status": "Excluded"
     },
     {
-      "symbol": "EURUSD",
+      "symbol": "NZDUSD",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "NZDUSD",
+      "symbol": "GBPUSD",
       "dir": "SHORT",
       "status": "Excluded"
     },
@@ -93,7 +98,7 @@
       "status": "Excluded"
     },
     {
-      "symbol": "GBPUSD",
+      "symbol": "EURUSD",
       "dir": "SHORT",
       "status": "Excluded"
     },
@@ -103,22 +108,17 @@
       "status": "Excluded"
     },
     {
-      "symbol": "USDJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "CADJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
       "symbol": "NZDJPY",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
-      "symbol": "CHFJPY",
+      "symbol": "GBPJPY",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "AUDJPY",
       "dir": "SHORT",
       "status": "Excluded"
     },
@@ -126,23 +126,27 @@
       "symbol": "EURJPY",
       "dir": "SHORT",
       "status": "Excluded"
+    },
+    {
+      "symbol": "CADJPY",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "CHFJPY",
+      "dir": "SHORT",
+      "status": "Excluded"
     }
   ],
   "currency_strength": {
     "USD": 2,
-    "CAD": 1,
-    "JPY": -1,
-    "GBP": -1,
+    "JPY": 1,
+    "CHF": 0,
+    "CAD": 0,
+    "EUR": -1,
     "AUD": -1,
-    "EUR": -2,
-    "CHF": -2,
+    "GBP": -2,
     "NZD": -2
   },
-  "blackouts": [
-    {
-      "from": "2026-12-03T08:45:00Z",
-      "to": "2026-12-03T09:30:00Z",
-      "ccy": "EUR"
-    }
-  ]
+  "blackouts": []
 }
