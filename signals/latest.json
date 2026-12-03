@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-03T17:54:56Z",
- "valid_until_utc": "2026-12-03T20:54:56Z",
+ "generated_utc": "2026-12-03T19:55:14Z",
+ "valid_until_utc": "2026-12-03T22:55:14Z",
  "mood": "risk-off",
- "headline": "The dollar holds a 21-month high after the ISM beat, with sterling under 1.30 and the kiwi at its lowest since 2009. No more data today: keep AUDNZD long and NZD/GBP shorts vs CAD on pullbacks, and stay out of USD and JPY pairs before Friday's payrolls.",
+ "headline": "The dollar sits at a 20-month high after ISM services hit 55.8 and claims fell to 181k, with sterling below 1.30 and the kiwi at a 17-year low. Trade only non-USD, non-CAD NZD crosses on pullbacks; payrolls and Canada jobs land Friday 15:30.",
  "allow": [
   {
    "symbol": "AUDNZD",
    "dir": "LONG"
   },
   {
-   "symbol": "NZDCAD",
-   "dir": "SHORT"
+   "symbol": "EURNZD",
+   "dir": "LONG"
   },
   {
-   "symbol": "GBPCAD",
+   "symbol": "NZDCHF",
    "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "EURNZD",
+  "symbol": "GBPNZD",
   "dir": "LONG"
  },
  "strength": [
@@ -33,13 +33,8 @@
  ],
  "bias": [
   {
-   "symbol": "GBPNZD",
+   "symbol": "EURGBP",
    "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -49,26 +44,6 @@
   },
   {
    "symbol": "GBPAUD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -93,14 +68,14 @@
    "status": "Avoid"
   },
   {
-   "symbol": "CADJPY",
+   "symbol": "CHFJPY",
    "dir": "SHORT",
    "status": "Avoid"
   },
   {
-   "symbol": "CHFJPY",
+   "symbol": "CADJPY",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "Excluded"
   },
   {
    "symbol": "NZDUSD",
@@ -123,12 +98,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "USDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -136,12 +111,22 @@
    "symbol": "XAUUSD",
    "dir": "LONG",
    "status": "Excluded"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
   }
  ],
  "currency_strength": {
   "USD": 3,
   "JPY": 1,
-  "CAD": 0,
+  "CAD": -1,
   "CHF": -1,
   "EUR": -1,
   "AUD": -1,
