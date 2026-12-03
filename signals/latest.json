@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-03T11:55:07Z",
-  "valid_until_utc": "2026-12-03T14:55:07Z",
+  "generated_utc": "2026-12-03T13:55:23Z",
+  "valid_until_utc": "2026-12-03T16:55:23Z",
   "mood": "risk-off",
-  "headline": "The dollar holds a 21-month high near DXY 105.1 on a priced-in Fed hike, while kiwi hits a 17-year low and sterling slips under 1.30. Stay off USD and JPY pairs into claims, the US-Japan talks and ISM; sell NZD and GBP against CAD on pullbacks.",
+  "headline": "US jobless claims fell to 181K, a 2026 low, keeping the dollar near a 21-month high with a Fed hike priced. Stay off USD and JPY pairs through the US-Japan talks and ISM; sell NZD and GBP against CAD on pullbacks.",
   "allow": [
     {
       "symbol": "NZDCAD",
@@ -58,11 +58,6 @@
       "status": "No edge"
     },
     {
-      "symbol": "CADCHF",
-      "dir": "LONG",
-      "status": "No edge"
-    },
-    {
       "symbol": "NZDCHF",
       "dir": "SHORT",
       "status": "Avoid"
@@ -71,6 +66,11 @@
       "symbol": "GBPCHF",
       "dir": "SHORT",
       "status": "Avoid"
+    },
+    {
+      "symbol": "CADCHF",
+      "dir": "LONG",
+      "status": "No edge"
     },
     {
       "symbol": "NZDUSD",
@@ -142,18 +142,13 @@
     "USD": 3,
     "JPY": 1,
     "CAD": 0,
-    "CHF": -1,
     "EUR": -1,
+    "CHF": -1,
     "AUD": -1,
     "GBP": -2,
     "NZD": -3
   },
   "blackouts": [
-    {
-      "from": "2026-12-03T13:15:00Z",
-      "to": "2026-12-03T14:00:00Z",
-      "ccy": "USD"
-    },
     {
       "from": "2026-12-03T13:45:00Z",
       "to": "2026-12-03T14:30:00Z",
