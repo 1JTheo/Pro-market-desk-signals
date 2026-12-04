@@ -1,20 +1,20 @@
 {
- "generated_utc": "2026-12-04T15:59:31Z",
- "valid_until_utc": "2026-12-04T18:59:31Z",
+ "generated_utc": "2026-12-04T17:54:25Z",
+ "valid_until_utc": "2026-12-04T20:54:25Z",
  "mood": "risk-off",
- "headline": "Payrolls fell 6K and chip stocks are sinking, so the yen holds its haven bid while AUD and NZD stay weakest. Late Friday with no more major data: only yen and AUD crosses on pullbacks, small size.",
+ "headline": "Payrolls fell 6K and chip stocks dragged the Nasdaq down about 2%, so the yen keeps its haven bid while AUD and NZD stay weakest. Late Friday with no data left: yen and AUD crosses on pullbacks only, small size, flat before the close.",
  "allow": [
   {
    "symbol": "AUDJPY",
    "dir": "SHORT"
   },
   {
-   "symbol": "EURAUD",
-   "dir": "LONG"
-  },
-  {
    "symbol": "NZDJPY",
    "dir": "SHORT"
+  },
+  {
+   "symbol": "EURAUD",
+   "dir": "LONG"
   }
  ],
  "backup": {
