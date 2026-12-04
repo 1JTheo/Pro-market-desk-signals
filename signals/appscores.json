@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-04T17:54:25Z",
-  "scored_utc": "2026-12-04T17:55:25Z",
+  "signal_generated_utc": "2026-12-04T20:00:16Z",
+  "scored_utc": "2026-12-04T20:01:24Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -41,15 +41,15 @@
       "pair": "EURAUD",
       "signal_dir": "LONG",
       "groups": [
-        "Top 3 LONG"
+        "Backup LONG"
       ],
-      "score": 45.7,
+      "score": 47.2,
       "recommendation": "HOLD",
       "components": {
         "technical": 45.9,
         "fundamental": 40.9,
         "sentiment": 55.1,
-        "momentum": 50
+        "momentum": 65
       },
       "cot": "EUR: speculators net short 122,904 contracts (-21% of their positions), COT index 10/100, 4-week change +20,990. AUD: speculators net short 184,828 contracts (-55% of their positions), COT index 0/100 - extreme, crowded, 4-week change -56,513. Positioning favours EUR by 10 points. CFTC report as of 24 Nov 2026"
     },
@@ -57,7 +57,7 @@
       "pair": "GBPJPY",
       "signal_dir": "SHORT",
       "groups": [
-        "Backup SHORT"
+        "Bias SHORT"
       ],
       "score": 47.6,
       "recommendation": "HOLD",
