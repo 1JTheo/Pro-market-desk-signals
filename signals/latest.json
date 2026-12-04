@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-04T09:54:54Z",
-  "valid_until_utc": "2026-12-04T12:54:54Z",
+  "generated_utc": "2026-12-04T11:56:26Z",
+  "valid_until_utc": "2026-12-04T14:56:26Z",
   "mood": "risk-off",
-  "headline": "The dollar sits at a 21-month high while an AI-led tech sell-off keeps risk-off and AUD, GBP and gold weak. Markets drift before US and Canada jobs at 15:30: trade only JPY and AUD crosses on pullbacks and stop new entries by 15:15.",
+  "headline": "The dollar hit a fresh YTD high (DXY 105.26) as an AI-led tech sell-off keeps risk-off and AUD, GBP and gold weak. US and Canada jobs land at 15:30: trade only JPY and AUD crosses on pullbacks and stop new entries by 15:15.",
   "allow": [
     {
       "symbol": "AUDJPY",
       "dir": "SHORT"
     },
     {
-      "symbol": "EURAUD",
-      "dir": "LONG"
-    },
-    {
       "symbol": "GBPJPY",
       "dir": "SHORT"
+    },
+    {
+      "symbol": "EURAUD",
+      "dir": "LONG"
     }
   ],
   "backup": {
@@ -23,11 +23,11 @@
   },
   "strength": [
     {
-      "symbol": "GBPUSD",
+      "symbol": "AUDUSD",
       "dir": "SHORT"
     },
     {
-      "symbol": "AUDUSD",
+      "symbol": "GBPUSD",
       "dir": "SHORT"
     },
     {
@@ -37,13 +37,13 @@
   ],
   "bias": [
     {
-      "symbol": "EURGBP",
-      "dir": "LONG",
+      "symbol": "AUDCHF",
+      "dir": "SHORT",
       "status": "No edge"
     },
     {
-      "symbol": "AUDCHF",
-      "dir": "SHORT",
+      "symbol": "EURGBP",
+      "dir": "LONG",
       "status": "No edge"
     },
     {
@@ -72,12 +72,12 @@
       "status": "No edge"
     },
     {
-      "symbol": "EURNZD",
+      "symbol": "GBPAUD",
       "dir": "LONG",
       "status": "No edge"
     },
     {
-      "symbol": "GBPAUD",
+      "symbol": "EURNZD",
       "dir": "LONG",
       "status": "No edge"
     },
@@ -156,11 +156,22 @@
     "USD": 3,
     "EUR": -1,
     "GBP": -2,
-    "JPY": 0,
-    "CHF": 0,
+    "JPY": 1,
+    "CHF": 1,
     "CAD": 0,
-    "AUD": -2,
+    "AUD": -3,
     "NZD": -2
   },
-  "blackouts": []
+  "blackouts": [
+    {
+      "from": "2026-12-04T13:15:00Z",
+      "to": "2026-12-04T14:00:00Z",
+      "ccy": "USD"
+    },
+    {
+      "from": "2026-12-04T13:15:00Z",
+      "to": "2026-12-04T14:00:00Z",
+      "ccy": "CAD"
+    }
+  ]
 }
