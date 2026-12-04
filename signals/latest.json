@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-04T11:56:26Z",
-  "valid_until_utc": "2026-12-04T14:56:26Z",
+  "generated_utc": "2026-12-04T13:55:34Z",
+  "valid_until_utc": "2026-12-04T16:55:34Z",
   "mood": "risk-off",
-  "headline": "The dollar hit a fresh YTD high (DXY 105.26) as an AI-led tech sell-off keeps risk-off and AUD, GBP and gold weak. US and Canada jobs land at 15:30: trade only JPY and AUD crosses on pullbacks and stop new entries by 15:15.",
+  "headline": "US payrolls fell 6K vs +80-90K expected, knocking the dollar off its YTD high, while Canada beat and AI-led tech selling keeps risk-off. Trade only yen and AUD crosses on pullbacks; leave USD and CAD alone until after 17:30.",
   "allow": [
     {
       "symbol": "AUDJPY",
       "dir": "SHORT"
     },
     {
-      "symbol": "GBPJPY",
-      "dir": "SHORT"
-    },
-    {
       "symbol": "EURAUD",
       "dir": "LONG"
+    },
+    {
+      "symbol": "GBPJPY",
+      "dir": "SHORT"
     }
   ],
   "backup": {
@@ -23,21 +23,32 @@
   },
   "strength": [
     {
-      "symbol": "AUDUSD",
+      "symbol": "AUDJPY",
       "dir": "SHORT"
     },
     {
-      "symbol": "GBPUSD",
-      "dir": "SHORT"
-    },
-    {
-      "symbol": "NZDUSD",
+      "symbol": "AUDCAD",
       "dir": "SHORT"
     }
   ],
   "bias": [
     {
       "symbol": "AUDCHF",
+      "dir": "SHORT",
+      "status": "No edge"
+    },
+    {
+      "symbol": "AUDNZD",
+      "dir": "SHORT",
+      "status": "No edge"
+    },
+    {
+      "symbol": "GBPAUD",
+      "dir": "LONG",
+      "status": "No edge"
+    },
+    {
+      "symbol": "EURJPY",
       "dir": "SHORT",
       "status": "No edge"
     },
@@ -52,12 +63,7 @@
       "status": "No edge"
     },
     {
-      "symbol": "EURJPY",
-      "dir": "SHORT",
-      "status": "No edge"
-    },
-    {
-      "symbol": "AUDNZD",
+      "symbol": "CHFJPY",
       "dir": "SHORT",
       "status": "No edge"
     },
@@ -67,27 +73,37 @@
       "status": "No edge"
     },
     {
-      "symbol": "EURCHF",
-      "dir": "SHORT",
-      "status": "No edge"
-    },
-    {
-      "symbol": "GBPAUD",
-      "dir": "LONG",
-      "status": "No edge"
-    },
-    {
       "symbol": "EURNZD",
       "dir": "LONG",
       "status": "No edge"
     },
     {
-      "symbol": "GBPUSD",
+      "symbol": "EURCHF",
+      "dir": "SHORT",
+      "status": "No edge"
+    },
+    {
+      "symbol": "AUDCAD",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
       "symbol": "AUDUSD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "USDCAD",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "USDJPY",
+      "dir": "SHORT",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "GBPUSD",
       "dir": "SHORT",
       "status": "Excluded"
     },
@@ -102,36 +118,6 @@
       "status": "Excluded"
     },
     {
-      "symbol": "USDCHF",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "XAUUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDCAD",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "NZDCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
       "symbol": "GBPCAD",
       "dir": "SHORT",
       "status": "Excluded"
@@ -142,35 +128,40 @@
       "status": "Excluded"
     },
     {
-      "symbol": "CADJPY",
+      "symbol": "NZDCAD",
       "dir": "SHORT",
       "status": "Excluded"
     },
     {
       "symbol": "CADCHF",
+      "dir": "LONG",
+      "status": "Excluded"
+    },
+    {
+      "symbol": "XAUUSD",
       "dir": "SHORT",
       "status": "Excluded"
     }
   ],
   "currency_strength": {
-    "USD": 3,
-    "EUR": -1,
-    "GBP": -2,
-    "JPY": 1,
+    "USD": 1,
+    "EUR": 0,
+    "GBP": -1,
+    "JPY": 2,
     "CHF": 1,
-    "CAD": 0,
-    "AUD": -3,
-    "NZD": -2
+    "CAD": 2,
+    "AUD": -2,
+    "NZD": -1
   },
   "blackouts": [
     {
-      "from": "2026-12-04T13:15:00Z",
-      "to": "2026-12-04T14:00:00Z",
+      "from": "2026-12-04T14:45:00Z",
+      "to": "2026-12-04T15:30:00Z",
       "ccy": "USD"
     },
     {
-      "from": "2026-12-04T13:15:00Z",
-      "to": "2026-12-04T14:00:00Z",
+      "from": "2026-12-04T14:45:00Z",
+      "to": "2026-12-04T15:30:00Z",
       "ccy": "CAD"
     }
   ]
