@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-07T15:54:29Z",
- "valid_until_utc": "2026-12-07T18:54:29Z",
+ "generated_utc": "2026-12-07T17:54:46Z",
+ "valid_until_utc": "2026-12-07T20:54:46Z",
  "mood": "risk-off",
- "headline": "The dollar gives back 0.3% today but stays near 21-month highs before Wednesday's Fed hike. Keep selling NZD and buying USD vs CHF on pullbacks only; stay out of AUD and JPY before Japan GDP and the RBA tonight.",
+ "headline": "The dollar holds a 0.2-0.3% dip but stays near 21-month highs before Wednesday's Fed hike. Sell NZD and buy USD and EUR against CHF on pullbacks only; stay out of AUD and JPY before Japan GDP and the RBA tonight.",
  "allow": [
   {
    "symbol": "NZDUSD",
@@ -13,22 +13,22 @@
    "dir": "LONG"
   },
   {
-   "symbol": "NZDCAD",
-   "dir": "SHORT"
+   "symbol": "EURCHF",
+   "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "EURCHF",
-  "dir": "LONG"
+  "symbol": "NZDCAD",
+  "dir": "SHORT"
  },
  "strength": [
   {
-   "symbol": "USDCHF",
-   "dir": "LONG"
-  },
-  {
    "symbol": "NZDUSD",
    "dir": "SHORT"
+  },
+  {
+   "symbol": "USDCHF",
+   "dir": "LONG"
   }
  ],
  "bias": [
@@ -38,12 +38,22 @@
    "status": "No edge"
   },
   {
+   "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "GBPNZD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "CADCHF",
+   "symbol": "EURGBP",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCHF",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -53,28 +63,8 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURUSD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "GBPCAD",
    "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -88,12 +78,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDCAD",
-   "dir": "SHORT",
+   "symbol": "AUDNZD",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "AUDNZD",
+   "symbol": "AUDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -103,8 +93,8 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDCHF",
-   "dir": "LONG",
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -135,7 +125,7 @@
  ],
  "currency_strength": {
   "USD": 2,
-  "EUR": 0,
+  "EUR": 1,
   "GBP": -1,
   "JPY": -1,
   "CHF": -2,
