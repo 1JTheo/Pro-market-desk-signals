@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-07T13:55:07Z",
- "valid_until_utc": "2026-12-07T16:55:07Z",
+ "generated_utc": "2026-12-07T15:54:29Z",
+ "valid_until_utc": "2026-12-07T18:54:29Z",
  "mood": "risk-off",
- "headline": "The dollar holds near year highs as markets wait for a Fed hike Wednesday; risk mood is soft after Friday's equity slide. Keep selling NZD and buying USD vs CHF on pullbacks, and stay away from AUD and JPY before the RBA and Japan GDP tonight.",
+ "headline": "The dollar gives back 0.3% today but stays near 21-month highs before Wednesday's Fed hike. Keep selling NZD and buying USD vs CHF on pullbacks only; stay out of AUD and JPY before Japan GDP and the RBA tonight.",
  "allow": [
   {
    "symbol": "NZDUSD",
@@ -23,12 +23,12 @@
  },
  "strength": [
   {
-   "symbol": "NZDUSD",
-   "dir": "SHORT"
-  },
-  {
    "symbol": "USDCHF",
    "dir": "LONG"
+  },
+  {
+   "symbol": "NZDUSD",
+   "dir": "SHORT"
   }
  ],
  "bias": [
