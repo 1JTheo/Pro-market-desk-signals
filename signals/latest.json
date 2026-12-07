@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-07T07:56:21Z",
- "valid_until_utc": "2026-12-07T10:56:21Z",
+ "generated_utc": "2026-12-07T09:55:15Z",
+ "valid_until_utc": "2026-12-07T12:55:15Z",
  "mood": "mixed",
- "headline": "The dollar holds near its year high ahead of Wednesday's expected Fed hike, and a big German orders miss keeps the euro near 1.083. Sell NZDUSD and buy USDCHF on pullbacks; GBP pairs stay out until Bailey speaks at 11:15.",
+ "headline": "The dollar holds firm two days before an expected Fed hike, and Bailey's speech passed without a policy signal. Keep selling NZD against USD and CAD and buying USDCHF on pullbacks; no top-tier data until the RBA early Tuesday.",
  "allow": [
   {
    "symbol": "NZDUSD",
@@ -18,8 +18,8 @@
   }
  ],
  "backup": {
-  "symbol": "EURUSD",
-  "dir": "SHORT"
+  "symbol": "GBPNZD",
+  "dir": "LONG"
  },
  "strength": [
   {
@@ -29,13 +29,13 @@
  ],
  "bias": [
   {
-   "symbol": "CADCHF",
-   "dir": "LONG",
+   "symbol": "EURUSD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
+   "symbol": "CADCHF",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -64,17 +64,37 @@
    "status": "No edge"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURAUD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "NZDJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -89,34 +109,14 @@
    "status": "Avoid"
   },
   {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPNZD",
+   "symbol": "EURJPY",
    "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
-   "status": "Excluded"
+   "status": "Avoid"
   }
  ],
  "currency_strength": {
   "USD": 2,
-  "EUR": -1,
+  "EUR": 0,
   "GBP": -1,
   "JPY": -1,
   "CHF": -1,
@@ -124,11 +124,5 @@
   "AUD": -1,
   "NZD": -2
  },
- "blackouts": [
-  {
-   "from": "2026-12-07T09:00:00Z",
-   "to": "2026-12-07T09:45:00Z",
-   "ccy": "GBP"
-  }
- ]
+ "blackouts": []
 }
