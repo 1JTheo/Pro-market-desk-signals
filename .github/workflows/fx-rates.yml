@@ -1,0 +1,46 @@
+name: FX rates for the weekly outlook
+
+# Every hour on weekdays (and Sunday evening for the open), save live FX rates to signals/rates/,
+# so the Market Desk Pro weekly call always has a Monday baseline and a Friday close to score against.
+on:
+  schedule:
+    - cron: '50 * * * 1-5'
+    - cron: '50 21-23 * * 0'
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Also score past weeks from signals/rates/backfill_in.json'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fx-rates
+  cancel-in-progress: false
+
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install yfinance pandas
+      - name: Save rates
+        run: python scripts/fx_rates.py
+      - name: Score past weeks (manual backfill)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.backfill }}
+        run: python scripts/weekly_backfill.py
+      - name: Commit
+        run: |
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add signals/rates
+          git diff --cached --quiet && exit 0
+          git commit -m "FX rates $(date -u +'%Y-%m-%d %H:%M') UTC"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done
+          exit 1
