@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-07T21:54:26Z",
-  "scored_utc": "2026-12-07T21:55:45Z",
+  "signal_generated_utc": "2026-12-07T23:54:54Z",
+  "scored_utc": "2026-12-07T23:56:05Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -140,10 +140,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 47.3,
-      "recommendation": "HOLD",
+      "score": 44.3,
+      "recommendation": "WEAK SELL",
       "components": {
-        "technical": 50.5,
+        "technical": 41.7,
         "fundamental": 44.7,
         "sentiment": 51.9,
         "momentum": 40
@@ -332,13 +332,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 39.5,
+      "score": 38.0,
       "recommendation": "SELL",
       "components": {
         "technical": 36.5,
         "fundamental": 53.4,
         "sentiment": 12.4,
-        "momentum": 35
+        "momentum": 20
       },
       "cot": "NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 75 points. CFTC report as of 01 Dec 2026"
     },
@@ -348,13 +348,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 44.8,
+      "score": 41.8,
       "recommendation": "WEAK SELL",
       "components": {
         "technical": 44.0,
         "fundamental": 56.8,
         "sentiment": 11.4,
-        "momentum": 50
+        "momentum": 20
       },
       "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 77 points. CFTC report as of 01 Dec 2026"
     },
