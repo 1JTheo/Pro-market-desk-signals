@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-07T09:55:15Z",
- "valid_until_utc": "2026-12-07T12:55:15Z",
+ "generated_utc": "2026-12-07T11:54:28Z",
+ "valid_until_utc": "2026-12-07T14:54:28Z",
  "mood": "mixed",
- "headline": "The dollar holds firm two days before an expected Fed hike, and Bailey's speech passed without a policy signal. Keep selling NZD against USD and CAD and buying USDCHF on pullbacks; no top-tier data until the RBA early Tuesday.",
+ "headline": "The dollar eases slightly as the euro firms on ECB hike talk, but a Fed hike Wednesday keeps USD on top. Keep selling NZD against USD and CAD and buying USDCHF on pullbacks; no top-tier data until the RBA early Tuesday.",
  "allow": [
   {
    "symbol": "NZDUSD",
@@ -18,7 +18,7 @@
   }
  ],
  "backup": {
-  "symbol": "GBPNZD",
+  "symbol": "EURNZD",
   "dir": "LONG"
  },
  "strength": [
@@ -29,17 +29,12 @@
  ],
  "bias": [
   {
-   "symbol": "EURUSD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADCHF",
+   "symbol": "GBPNZD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
+   "symbol": "CADCHF",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -69,13 +64,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
+   "symbol": "EURGBP",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "EURGBP",
-   "dir": "LONG",
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -116,7 +111,7 @@
  ],
  "currency_strength": {
   "USD": 2,
-  "EUR": 0,
+  "EUR": 1,
   "GBP": -1,
   "JPY": -1,
   "CHF": -1,
