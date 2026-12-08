@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-08T15:54:39Z",
- "valid_until_utc": "2026-12-08T18:54:39Z",
+ "generated_utc": "2026-12-08T17:54:52Z",
+ "valid_until_utc": "2026-12-08T20:54:52Z",
  "mood": "mixed",
- "headline": "FX sits still before RBNZ, BoC and a Fed hike. GBP holds firm while CHF and JPY lag, so buy GBP against both on pullbacks and leave USD, NZD and CAD alone.",
+ "headline": "FX drifts in a tight range before RBNZ, BoC and a Fed hike. GBP holds near 1.30 while CHF and JPY stay weakest, so buy GBP against both on pullbacks only and leave USD, NZD and CAD alone.",
  "allow": [
   {
    "symbol": "GBPCHF",
@@ -14,18 +14,28 @@
   }
  ],
  "backup": {
-  "symbol": "AUDCHF",
+  "symbol": "EURCHF",
   "dir": "LONG"
  },
  "strength": [],
  "bias": [
   {
-   "symbol": "GBPAUD",
+   "symbol": "EURJPY",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "EURCHF",
+   "symbol": "AUDCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPAUD",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -35,14 +45,14 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "EURAUD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "GBPCAD",
    "dir": "LONG",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
    "symbol": "CADJPY",
@@ -55,8 +65,8 @@
    "status": "Avoid"
   },
   {
-   "symbol": "GBPCAD",
-   "dir": "LONG",
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
    "status": "Avoid"
   },
   {
@@ -95,6 +105,11 @@
    "status": "Excluded"
   },
   {
+   "symbol": "GBPNZD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "EURNZD",
    "dir": "SHORT",
    "status": "Excluded"
@@ -112,11 +127,11 @@
  ],
  "currency_strength": {
   "USD": 1,
-  "EUR": -1,
+  "EUR": 0,
   "GBP": 1,
   "JPY": -2,
   "CHF": -2,
-  "CAD": -1,
+  "CAD": 0,
   "AUD": -1,
   "NZD": 0
  },
