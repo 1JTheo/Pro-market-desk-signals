@@ -1,49 +1,51 @@
 {
- "generated_utc": "2026-12-07T23:54:54Z",
- "valid_until_utc": "2026-12-08T02:54:54Z",
+ "generated_utc": "2026-12-08T01:55:31Z",
+ "valid_until_utc": "2026-12-08T04:55:31Z",
  "mood": "risk-off",
- "headline": "Quiet Asian open after a second day of tech-led stock losses; the dollar sits just off 21-month highs ahead of Wednesday's expected Fed hike. Keep buying USD and EUR against CHF and NZD on pullbacks; leave JPY and AUD pairs alone through Japan GDP and the RBA.",
+ "headline": "Risk-off after a tech-led selloff keeps the yen bid while AUD slides into the RBA at 05:30. Fed (Wed) and US CPI (Thu) cap conviction, so trade small and short JPY-cross risk only.",
  "allow": [
   {
-   "symbol": "USDCHF",
-   "dir": "LONG"
-  },
-  {
-   "symbol": "NZDUSD",
+   "symbol": "GBPJPY",
    "dir": "SHORT"
   },
   {
-   "symbol": "EURCHF",
-   "dir": "LONG"
+   "symbol": "EURJPY",
+   "dir": "SHORT"
+  },
+  {
+   "symbol": "NZDJPY",
+   "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "EURNZD",
-  "dir": "LONG"
+  "symbol": "EURCAD",
+  "dir": "SHORT"
  },
  "strength": [
   {
-   "symbol": "USDCHF",
-   "dir": "LONG"
-  },
-  {
-   "symbol": "AUDUSD",
-   "dir": "SHORT"
-  },
-  {
-   "symbol": "NZDUSD",
+   "symbol": "AUDJPY",
    "dir": "SHORT"
   }
  ],
  "bias": [
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
+   "symbol": "CADJPY",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "GBPCHF",
-   "dir": "LONG",
+   "symbol": "USDJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CHFJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -57,64 +59,39 @@
    "status": "No edge"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
+   "symbol": "NZDUSD",
+   "dir": "SHORT",
    "status": "Avoid"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADCHF",
-   "dir": "LONG",
-   "status": "No edge"
   },
   {
    "symbol": "NZDCAD",
    "dir": "SHORT",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
-   "symbol": "XAUUSD",
+   "symbol": "NZDCHF",
    "dir": "SHORT",
    "status": "Avoid"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "EURNZD",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "Avoid"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "GBPNZD",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "Avoid"
   },
   {
-   "symbol": "GBPJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "CHFJPY",
+   "symbol": "EURCHF",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
-   "symbol": "NZDJPY",
+   "symbol": "GBPCHF",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "AUDJPY",
@@ -124,16 +101,6 @@
   {
    "symbol": "AUDUSD",
    "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -148,34 +115,39 @@
   },
   {
    "symbol": "AUDCHF",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURAUD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPAUD",
    "dir": "LONG",
    "status": "Excluded"
   }
  ],
  "currency_strength": {
-  "USD": 2,
-  "EUR": 1,
+  "USD": 1,
+  "EUR": 0,
   "GBP": 0,
-  "JPY": -1,
-  "CHF": -2,
-  "CAD": 0,
+  "JPY": 2,
+  "CHF": 1,
+  "CAD": 1,
   "AUD": -2,
-  "NZD": -2
+  "NZD": -1
  },
  "blackouts": [
   {
-   "from": "2026-12-07T23:35:00Z",
-   "to": "2026-12-08T00:20:00Z",
-   "ccy": "JPY"
+   "from": "2026-12-08T03:15:00Z",
+   "to": "2026-12-08T04:00:00Z",
+   "ccy": "AUD"
   },
   {
-   "from": "2026-12-07T23:46:00Z",
-   "to": "2026-12-08T00:31:00Z",
-   "ccy": "GBP"
-  },
-  {
-   "from": "2026-12-08T00:15:00Z",
-   "to": "2026-12-08T01:00:00Z",
+   "from": "2026-12-08T04:15:00Z",
+   "to": "2026-12-08T05:00:00Z",
    "ccy": "AUD"
   }
  ]
