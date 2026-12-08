@@ -1,35 +1,45 @@
 {
- "generated_utc": "2026-12-08T05:55:26Z",
- "valid_until_utc": "2026-12-08T08:55:26Z",
+ "generated_utc": "2026-12-08T07:54:40Z",
+ "valid_until_utc": "2026-12-08T10:54:40Z",
  "mood": "risk-off",
- "headline": "AUD sits at a fresh one-year low near 0.6550 after the RBA hold, while AI-led stock losses keep risk soft. The dollar firmed in Asia ahead of Wednesday's Fed; favour the euro over the pound and franc, and the yen over the pound on pullbacks.",
+ "headline": "AUD stays the weakest currency after the RBA held at 4.85%, while Monday's AI-led stock drop keeps risk soft. The dollar is quiet before Wednesday's Fed hike; trade EUR and JPY against AUD on pullbacks and leave USD, CAD and NZD alone today.",
  "allow": [
+  {
+   "symbol": "EURAUD",
+   "dir": "LONG"
+  },
+  {
+   "symbol": "AUDJPY",
+   "dir": "SHORT"
+  },
   {
    "symbol": "EURGBP",
    "dir": "LONG"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "LONG"
-  },
-  {
-   "symbol": "GBPJPY",
-   "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "GBPCHF",
-  "dir": "SHORT"
+  "symbol": "GBPAUD",
+  "dir": "LONG"
  },
  "strength": [],
  "bias": [
   {
-   "symbol": "EURJPY",
+   "symbol": "AUDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "NZDJPY",
+   "symbol": "GBPJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDNZD",
    "dir": "SHORT",
    "status": "Avoid"
   },
@@ -44,47 +54,22 @@
    "status": "Avoid"
   },
   {
+   "symbol": "NZDJPY",
+   "dir": "SHORT",
+   "status": "Avoid"
+  },
+  {
    "symbol": "NZDCHF",
    "dir": "SHORT",
    "status": "Avoid"
   },
   {
-   "symbol": "AUDJPY",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURAUD",
+   "symbol": "EURUSD",
    "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "SHORT",
    "status": "Excluded"
   },
   {
    "symbol": "AUDUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -94,13 +79,13 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG",
+   "symbol": "NZDUSD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -110,6 +95,11 @@
   },
   {
    "symbol": "GBPCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -129,7 +119,7 @@
   "EUR": 1,
   "GBP": 0,
   "JPY": 0,
-  "CHF": 0,
+  "CHF": 1,
   "CAD": -1,
   "AUD": -2,
   "NZD": -1
