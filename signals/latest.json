@@ -1,41 +1,26 @@
 {
- "generated_utc": "2026-12-08T11:54:39Z",
- "valid_until_utc": "2026-12-08T14:54:39Z",
+ "generated_utc": "2026-12-08T13:54:56Z",
+ "valid_until_utc": "2026-12-08T16:54:56Z",
  "mood": "mixed",
- "headline": "FX is quiet before three central banks decide in two days. GBP is the steadiest; CHF, JPY and AUD are soft, so buy GBP against CHF and AUD on pullbacks and leave USD, CAD and NZD alone.",
+ "headline": "FX waits for the Fed, RBNZ and BoC. GBP stays firm while CHF and JPY lag, so buy GBP against CHF and JPY on pullbacks and leave USD, CAD and NZD alone.",
  "allow": [
   {
    "symbol": "GBPCHF",
    "dir": "LONG"
   },
   {
-   "symbol": "GBPAUD",
+   "symbol": "GBPJPY",
    "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "GBPJPY",
+  "symbol": "AUDCHF",
   "dir": "LONG"
  },
  "strength": [],
  "bias": [
   {
    "symbol": "EURCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CHFJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -50,9 +35,14 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURUSD",
+   "symbol": "EURJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURAUD",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "USDJPY",
@@ -62,6 +52,11 @@
   {
    "symbol": "USDCHF",
    "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURUSD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -80,18 +75,23 @@
    "status": "Excluded"
   },
   {
-   "symbol": "EURNZD",
+   "symbol": "GBPCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "GBPNZD",
+   "symbol": "CADJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "AUDNZD",
-   "dir": "SHORT",
+   "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -100,17 +100,22 @@
    "status": "Excluded"
   },
   {
-   "symbol": "EURCAD",
+   "symbol": "NZDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "GBPCAD",
+   "symbol": "NZDCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "CADJPY",
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPNZD",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -122,13 +127,13 @@
  ],
  "currency_strength": {
   "USD": 1,
-  "EUR": 0,
+  "EUR": -1,
   "GBP": 1,
   "JPY": -2,
-  "CHF": -1,
+  "CHF": -2,
   "CAD": -1,
-  "AUD": -1,
-  "NZD": -1
+  "AUD": 0,
+  "NZD": 0
  },
  "blackouts": [
   {
