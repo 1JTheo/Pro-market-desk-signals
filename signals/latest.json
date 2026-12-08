@@ -1,31 +1,31 @@
 {
- "generated_utc": "2026-12-08T09:55:03Z",
- "valid_until_utc": "2026-12-08T12:55:03Z",
- "mood": "risk-off",
- "headline": "The euro is the steadiest currency ahead of the Dec 17 ECB meeting, while AUD bounces off its lows after the RBA pause. USD, CAD and NZD pairs stay off-limits today; buy EUR against GBP and AUD on pullbacks only.",
+ "generated_utc": "2026-12-08T11:54:39Z",
+ "valid_until_utc": "2026-12-08T14:54:39Z",
+ "mood": "mixed",
+ "headline": "FX is quiet before three central banks decide in two days. GBP is the steadiest; CHF, JPY and AUD are soft, so buy GBP against CHF and AUD on pullbacks and leave USD, CAD and NZD alone.",
  "allow": [
   {
-   "symbol": "EURGBP",
+   "symbol": "GBPCHF",
    "dir": "LONG"
   },
   {
-   "symbol": "EURAUD",
+   "symbol": "GBPAUD",
    "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "EURCHF",
+  "symbol": "GBPJPY",
   "dir": "LONG"
  },
  "strength": [],
  "bias": [
   {
-   "symbol": "GBPAUD",
+   "symbol": "EURCHF",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "GBPCHF",
+   "symbol": "EURAUD",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -35,27 +35,37 @@
    "status": "No edge"
   },
   {
-   "symbol": "AUDNZD",
+   "symbol": "CHFJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "AUDUSD",
+   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "GBPUSD",
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -65,12 +75,27 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "EURNZD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDNZD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -83,17 +108,38 @@
    "symbol": "GBPCAD",
    "dir": "LONG",
    "status": "Excluded"
+  },
+  {
+   "symbol": "CADJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "XAUUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
   }
  ],
  "currency_strength": {
   "USD": 1,
-  "EUR": 1,
-  "GBP": 0,
-  "JPY": -1,
+  "EUR": 0,
+  "GBP": 1,
+  "JPY": -2,
   "CHF": -1,
   "CAD": -1,
   "AUD": -1,
   "NZD": -1
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-08T13:15:00Z",
+   "to": "2026-12-08T14:00:00Z",
+   "ccy": "USD"
+  },
+  {
+   "from": "2026-12-08T13:15:00Z",
+   "to": "2026-12-08T14:00:00Z",
+   "ccy": "CAD"
+  }
+ ]
 }
