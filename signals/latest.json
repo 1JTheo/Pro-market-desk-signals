@@ -1,31 +1,31 @@
 {
- "generated_utc": "2026-12-08T03:54:50Z",
- "valid_until_utc": "2026-12-08T06:54:50Z",
+ "generated_utc": "2026-12-08T05:55:26Z",
+ "valid_until_utc": "2026-12-08T08:55:26Z",
  "mood": "risk-off",
- "headline": "RBA held at 4.85% and AUD sits near its yearly low while AI jitters keep Asian stocks and risk under pressure. With the Fed and BoC on Wednesday, trade small: favour the yen and franc over sterling, and the euro over the pound.",
+ "headline": "AUD sits at a fresh one-year low near 0.6550 after the RBA hold, while AI-led stock losses keep risk soft. The dollar firmed in Asia ahead of Wednesday's Fed; favour the euro over the pound and franc, and the yen over the pound on pullbacks.",
  "allow": [
-  {
-   "symbol": "GBPJPY",
-   "dir": "SHORT"
-  },
   {
    "symbol": "EURGBP",
    "dir": "LONG"
   },
   {
-   "symbol": "GBPCHF",
+   "symbol": "EURCHF",
+   "dir": "LONG"
+  },
+  {
+   "symbol": "GBPJPY",
    "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "EURJPY",
+  "symbol": "GBPCHF",
   "dir": "SHORT"
  },
  "strength": [],
  "bias": [
   {
-   "symbol": "EURCHF",
-   "dir": "LONG",
+   "symbol": "EURJPY",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -89,13 +89,13 @@
    "status": "Excluded"
   },
   {
-   "symbol": "EURUSD",
-   "dir": "LONG",
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
+   "symbol": "USDCHF",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -109,6 +109,11 @@
    "status": "Excluded"
   },
   {
+   "symbol": "GBPCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "CADJPY",
    "dir": "SHORT",
    "status": "Excluded"
@@ -117,33 +122,17 @@
    "symbol": "CADCHF",
    "dir": "SHORT",
    "status": "Excluded"
-  },
-  {
-   "symbol": "NZDCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "XAUUSD",
-   "dir": "LONG",
-   "status": "Excluded"
   }
  ],
  "currency_strength": {
   "USD": 1,
   "EUR": 1,
   "GBP": 0,
-  "JPY": 1,
-  "CHF": 1,
-  "CAD": 0,
+  "JPY": 0,
+  "CHF": 0,
+  "CAD": -1,
   "AUD": -2,
   "NZD": -1
  },
- "blackouts": [
-  {
-   "from": "2026-12-08T04:15:00Z",
-   "to": "2026-12-08T05:00:00Z",
-   "ccy": "AUD"
-  }
- ]
+ "blackouts": []
 }
