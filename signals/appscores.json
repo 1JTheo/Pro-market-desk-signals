@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-09T09:54:00Z",
-  "scored_utc": "2026-12-09T09:55:34Z",
+  "signal_generated_utc": "2026-12-09T11:53:00Z",
+  "scored_utc": "2026-12-09T11:55:58Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -91,10 +91,10 @@
       "groups": [
         "Backup SHORT"
       ],
-      "score": 52.4,
+      "score": 53.0,
       "recommendation": "HOLD",
       "components": {
-        "technical": 57.8,
+        "technical": 59.3,
         "fundamental": 53.4,
         "sentiment": 49.0,
         "momentum": 35
@@ -107,13 +107,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 45.3,
+      "score": 46.3,
       "recommendation": "HOLD",
       "components": {
         "technical": 48.8,
         "fundamental": 53.4,
         "sentiment": 12.4,
-        "momentum": 50
+        "momentum": 60
       },
       "cot": "NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 75 points. CFTC report as of 01 Dec 2026"
     },
@@ -123,13 +123,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 57.7,
+      "score": 59.2,
       "recommendation": "WEAK BUY",
       "components": {
         "technical": 51.9,
         "fundamental": 50.8,
         "sentiment": 84.8,
-        "momentum": 65
+        "momentum": 80
       },
       "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. Positioning favours GBP by 70 points. CFTC report as of 01 Dec 2026"
     },
@@ -155,10 +155,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 37.1,
+      "score": 36.5,
       "recommendation": "SELL",
       "components": {
-        "technical": 36.5,
+        "technical": 35.0,
         "fundamental": 41.5,
         "sentiment": 18.0,
         "momentum": 50
@@ -187,10 +187,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 45.2,
-      "recommendation": "HOLD",
+      "score": 44.7,
+      "recommendation": "WEAK SELL",
       "components": {
-        "technical": 41.5,
+        "technical": 40.1,
         "fundamental": 44.7,
         "sentiment": 51.9,
         "momentum": 50
