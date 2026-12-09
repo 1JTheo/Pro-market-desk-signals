@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-09T21:54:00Z",
- "valid_until_utc": "2026-12-10T00:54:00Z",
+ "generated_utc": "2026-12-09T23:54:00Z",
+ "valid_until_utc": "2026-12-10T02:54:00Z",
  "mood": "mixed",
- "headline": "The Fed hiked 25bp to 4.00-4.25% and pencilled in two more 2027 hikes; the dollar held gains while gold fell. Thursday's SNB and US CPI exclude USD and CHF pairs, so NZDCAD, EURCAD and EURJPY (pullback only) are the picks.",
+ "headline": "The Fed hiked to 4.00-4.25% and signalled more, but the dollar gave back its gains in Warsh's press conference. With SNB and US CPI ahead, NZDCAD, EURCAD and NZDJPY (pullback only) are the picks.",
  "allow": [
   {
    "symbol": "NZDCAD",
@@ -13,7 +13,7 @@
    "dir": "LONG"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "NZDJPY",
    "dir": "LONG"
   }
  ],
@@ -23,22 +23,22 @@
  },
  "strength": [
   {
-   "symbol": "USDJPY",
+   "symbol": "NZDJPY",
    "dir": "LONG"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "NZDCAD",
    "dir": "LONG"
   }
  ],
  "bias": [
   {
-   "symbol": "AUDJPY",
+   "symbol": "EURJPY",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "NZDJPY",
+   "symbol": "AUDJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -58,11 +58,6 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURAUD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "GBPJPY",
    "dir": "LONG",
    "status": "Excluded"
@@ -70,6 +65,11 @@
   {
    "symbol": "GBPCAD",
    "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -88,23 +88,13 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
    "symbol": "AUDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
    "symbol": "NZDUSD",
-   "dir": "SHORT",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -114,11 +104,6 @@
   },
   {
    "symbol": "USDJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "USDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -146,22 +131,17 @@
    "symbol": "CHFJPY",
    "dir": "LONG",
    "status": "Excluded"
-  },
-  {
-   "symbol": "XAUUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
   }
  ],
  "currency_strength": {
-  "USD": 2,
+  "USD": 1,
   "EUR": 0,
   "GBP": 1,
-  "JPY": -3,
+  "JPY": -2,
   "CHF": 0,
   "CAD": -2,
   "AUD": 0,
-  "NZD": 1
+  "NZD": 2
  },
  "blackouts": []
 }
