@@ -1,146 +1,142 @@
 {
-  "generated_utc": "2026-12-09T03:54:54Z",
-  "valid_until_utc": "2026-12-09T06:54:54Z",
-  "mood": "risk-off",
-  "headline": "The dollar holds near a 21-month high and Asian stocks slip before tonight's expected Fed hike (21:00 Kyiv). Stay out of USD, CAD and EUR; GBPJPY and GBPCHF longs and an AUDNZD short (pullbacks) qualify.",
-  "allow": [
-    {
-      "symbol": "GBPJPY",
-      "dir": "LONG"
-    },
-    {
-      "symbol": "AUDNZD",
-      "dir": "SHORT"
-    },
-    {
-      "symbol": "GBPCHF",
-      "dir": "LONG"
-    }
-  ],
-  "backup": {
-    "symbol": "GBPAUD",
-    "dir": "LONG"
+ "generated_utc": "2026-12-09T05:54:51Z",
+ "valid_until_utc": "2026-12-09T08:54:51Z",
+ "mood": "risk-off",
+ "headline": "Asian stocks slip and the dollar holds near a 21-month high before tonight's expected Fed hike (21:00 Kyiv); the RBNZ hiked to 3.00% overnight. Stay out of USD, CAD and EUR; GBPJPY and GBPCHF longs and an AUDNZD short (pullbacks) qualify.",
+ "allow": [
+  {
+   "symbol": "GBPJPY",
+   "dir": "LONG"
   },
-  "strength": [
-    {
-      "symbol": "AUDUSD",
-      "dir": "SHORT"
-    },
-    {
-      "symbol": "USDCHF",
-      "dir": "LONG"
-    },
-    {
-      "symbol": "USDJPY",
-      "dir": "LONG"
-    }
-  ],
-  "bias": [
-    {
-      "symbol": "NZDJPY",
-      "dir": "LONG",
-      "status": "No edge"
-    },
-    {
-      "symbol": "NZDCHF",
-      "dir": "LONG",
-      "status": "No edge"
-    },
-    {
-      "symbol": "EURGBP",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURCHF",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURAUD",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURNZD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDCHF",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "GBPUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "NZDUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "USDCAD",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "XAUUSD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "AUDCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "CADJPY",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "CADCHF",
-      "dir": "LONG",
-      "status": "Excluded"
-    },
-    {
-      "symbol": "EURCAD",
-      "dir": "SHORT",
-      "status": "Excluded"
-    }
-  ],
-  "currency_strength": {
-    "USD": 2,
-    "GBP": 1,
-    "NZD": 1,
-    "CAD": 0,
-    "EUR": -1,
-    "AUD": -2,
-    "CHF": -2,
-    "JPY": -2
+  {
+   "symbol": "GBPCHF",
+   "dir": "LONG"
   },
-  "blackouts": []
+  {
+   "symbol": "AUDNZD",
+   "dir": "SHORT"
+  }
+ ],
+ "backup": {
+  "symbol": "NZDCHF",
+  "dir": "LONG"
+ },
+ "strength": [
+  {
+   "symbol": "USDCHF",
+   "dir": "LONG"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG"
+  }
+ ],
+ "bias": [
+  {
+   "symbol": "NZDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPAUD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  }
+ ],
+ "currency_strength": {
+  "USD": 2,
+  "GBP": 1,
+  "NZD": 1,
+  "CAD": 0,
+  "EUR": -1,
+  "AUD": -1,
+  "CHF": -2,
+  "JPY": -2
+ },
+ "blackouts": []
 }
