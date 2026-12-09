@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-09T07:54:25Z",
- "valid_until_utc": "2026-12-09T10:54:25Z",
+ "generated_utc": "2026-12-09T09:54:00Z",
+ "valid_until_utc": "2026-12-09T12:54:00Z",
  "mood": "mixed",
- "headline": "The dollar is firm into Europe and USDJPY hit 161.25 before tonight's Fed hike (21:00 Kyiv); the RBNZ's overnight pop has faded. Stay out of USD, CAD and EUR; GBPJPY, GBPCHF and NZDCHF longs on pullbacks qualify.",
+ "headline": "FX is quiet before tonight's Fed hike (21:00 Kyiv) and the BoC (16:45); USDJPY holds near 161.2 and the dollar index sits near 104.80. GBPJPY, GBPCHF and NZDCHF longs on 30m pullbacks still qualify; stay out of USD, CAD and EUR.",
  "allow": [
   {
    "symbol": "GBPJPY",
@@ -138,11 +138,5 @@
   "CHF": -2,
   "JPY": -2
  },
- "blackouts": [
-  {
-   "from": "2026-12-09T08:55:00Z",
-   "to": "2026-12-09T09:40:00Z",
-   "ccy": "EUR"
-  }
- ]
+ "blackouts": []
 }
