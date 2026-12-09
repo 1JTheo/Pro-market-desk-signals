@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-09T11:53:00Z",
- "valid_until_utc": "2026-12-09T14:53:00Z",
+ "generated_utc": "2026-12-09T13:54:45Z",
+ "valid_until_utc": "2026-12-09T16:54:45Z",
  "mood": "mixed",
- "headline": "FX stays quiet into the BoC (16:45 Kyiv) and tonight's Fed hike (21:00); USDJPY holds 161.25 and EURUSD 1.087. GBPJPY, GBPCHF and NZDCHF longs on 30m pullbacks still qualify; stay out of USD and CAD.",
+ "headline": "FX holds tight ranges before the BoC (16:45 Kyiv) and tonight's expected Fed hike (21:00); yen stays weakest with USDJPY at 161.2. GBPJPY, GBPCHF and NZDCHF longs on 30m pullbacks still qualify; keep away from USD and CAD.",
  "allow": [
   {
    "symbol": "GBPJPY",
@@ -43,6 +43,26 @@
    "status": "No edge"
   },
   {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Excluded"
@@ -68,33 +88,8 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
    "symbol": "USDCAD",
    "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURNZD",
-   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -131,12 +126,12 @@
  "currency_strength": {
   "USD": 2,
   "GBP": 1,
-  "NZD": 0,
+  "NZD": 1,
   "CAD": 0,
   "EUR": -1,
   "AUD": -1,
   "CHF": -2,
-  "JPY": -2
+  "JPY": -3
  },
  "blackouts": [
   {
@@ -148,6 +143,11 @@
    "from": "2026-12-09T14:45:00Z",
    "to": "2026-12-09T15:30:00Z",
    "ccy": "USD"
+  },
+  {
+   "from": "2026-12-09T15:15:00Z",
+   "to": "2026-12-09T16:00:00Z",
+   "ccy": "CAD"
   }
  ]
 }
