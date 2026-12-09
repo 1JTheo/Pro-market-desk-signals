@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-09T09:54:00Z",
- "valid_until_utc": "2026-12-09T12:54:00Z",
+ "generated_utc": "2026-12-09T11:53:00Z",
+ "valid_until_utc": "2026-12-09T14:53:00Z",
  "mood": "mixed",
- "headline": "FX is quiet before tonight's Fed hike (21:00 Kyiv) and the BoC (16:45); USDJPY holds near 161.2 and the dollar index sits near 104.80. GBPJPY, GBPCHF and NZDCHF longs on 30m pullbacks still qualify; stay out of USD, CAD and EUR.",
+ "headline": "FX stays quiet into the BoC (16:45 Kyiv) and tonight's Fed hike (21:00); USDJPY holds 161.25 and EURUSD 1.087. GBPJPY, GBPCHF and NZDCHF longs on 30m pullbacks still qualify; stay out of USD and CAD.",
  "allow": [
   {
    "symbol": "GBPJPY",
@@ -138,5 +138,16 @@
   "CHF": -2,
   "JPY": -2
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-09T14:30:00Z",
+   "to": "2026-12-09T15:15:00Z",
+   "ccy": "CAD"
+  },
+  {
+   "from": "2026-12-09T14:45:00Z",
+   "to": "2026-12-09T15:30:00Z",
+   "ccy": "USD"
+  }
+ ]
 }
