@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-09T05:54:51Z",
- "valid_until_utc": "2026-12-09T08:54:51Z",
- "mood": "risk-off",
- "headline": "Asian stocks slip and the dollar holds near a 21-month high before tonight's expected Fed hike (21:00 Kyiv); the RBNZ hiked to 3.00% overnight. Stay out of USD, CAD and EUR; GBPJPY and GBPCHF longs and an AUDNZD short (pullbacks) qualify.",
+ "generated_utc": "2026-12-09T07:54:25Z",
+ "valid_until_utc": "2026-12-09T10:54:25Z",
+ "mood": "mixed",
+ "headline": "The dollar is firm into Europe and USDJPY hit 161.25 before tonight's Fed hike (21:00 Kyiv); the RBNZ's overnight pop has faded. Stay out of USD, CAD and EUR; GBPJPY, GBPCHF and NZDCHF longs on pullbacks qualify.",
  "allow": [
   {
    "symbol": "GBPJPY",
@@ -13,21 +13,21 @@
    "dir": "LONG"
   },
   {
-   "symbol": "AUDNZD",
-   "dir": "SHORT"
+   "symbol": "NZDCHF",
+   "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "NZDCHF",
-  "dir": "LONG"
+  "symbol": "AUDNZD",
+  "dir": "SHORT"
  },
  "strength": [
   {
-   "symbol": "USDCHF",
+   "symbol": "USDJPY",
    "dir": "LONG"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "USDCHF",
    "dir": "LONG"
   }
  ],
@@ -131,12 +131,18 @@
  "currency_strength": {
   "USD": 2,
   "GBP": 1,
-  "NZD": 1,
+  "NZD": 0,
   "CAD": 0,
   "EUR": -1,
   "AUD": -1,
   "CHF": -2,
   "JPY": -2
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-09T08:55:00Z",
+   "to": "2026-12-09T09:40:00Z",
+   "ccy": "EUR"
+  }
+ ]
 }
