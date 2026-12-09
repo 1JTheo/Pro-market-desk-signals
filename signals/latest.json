@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-09T19:54:00Z",
- "valid_until_utc": "2026-12-09T22:54:00Z",
- "mood": "risk-off",
- "headline": "The Fed hiked 25bp to 4.00-4.25% and its dots show two more hikes in 2027; the dollar rose 0.4% while stocks and gold fell. Yen and CAD stay weakest; GBPCAD, NZDCAD and GBPJPY longs qualify only after Warsh finishes speaking.",
+ "generated_utc": "2026-12-09T21:54:00Z",
+ "valid_until_utc": "2026-12-10T00:54:00Z",
+ "mood": "mixed",
+ "headline": "The Fed hiked 25bp to 4.00-4.25% and pencilled in two more 2027 hikes; the dollar held gains while gold fell. Thursday's SNB and US CPI exclude USD and CHF pairs, so NZDCAD, EURCAD and EURJPY (pullback only) are the picks.",
  "allow": [
-  {
-   "symbol": "GBPCAD",
-   "dir": "LONG"
-  },
   {
    "symbol": "NZDCAD",
    "dir": "LONG"
   },
   {
-   "symbol": "GBPJPY",
+   "symbol": "EURCAD",
+   "dir": "LONG"
+  },
+  {
+   "symbol": "EURJPY",
    "dir": "LONG"
   }
  ],
@@ -33,17 +33,12 @@
  ],
  "bias": [
   {
-   "symbol": "NZDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "AUDJPY",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "NZDJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -53,12 +48,7 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPNZD",
+   "symbol": "AUDNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -69,56 +59,41 @@
   },
   {
    "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CHFJPY",
    "dir": "LONG",
-   "status": "Avoid"
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPAUD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "Excluded"
   },
   {
    "symbol": "GBPCHF",
    "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "CADCHF",
-   "dir": "SHORT",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "USDJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "USDCAD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURUSD",
-   "dir": "SHORT",
    "status": "Excluded"
   },
   {
    "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -128,7 +103,47 @@
    "status": "Excluded"
   },
   {
+   "symbol": "NZDUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CHFJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -140,19 +155,13 @@
  ],
  "currency_strength": {
   "USD": 2,
-  "EUR": -1,
-  "GBP": 0,
+  "EUR": 0,
+  "GBP": 1,
   "JPY": -3,
   "CHF": 0,
   "CAD": -2,
   "AUD": 0,
   "NZD": 1
  },
- "blackouts": [
-  {
-   "from": "2026-12-09T19:15:00Z",
-   "to": "2026-12-09T20:00:00Z",
-   "ccy": "USD"
-  }
- ]
+ "blackouts": []
 }
