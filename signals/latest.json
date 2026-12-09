@@ -1,15 +1,15 @@
 {
- "generated_utc": "2026-12-08T23:54:25Z",
- "valid_until_utc": "2026-12-09T02:54:25Z",
+ "generated_utc": "2026-12-09T01:54:39Z",
+ "valid_until_utc": "2026-12-09T04:54:39Z",
  "mood": "mixed",
- "headline": "Dollar holds near 20-month highs ahead of the Fed's expected hike at 19:00 UTC; RBNZ (01:00 UTC) and BoC (14:45 UTC) also decide. USD, CAD and NZD pairs are shut; GBPCHF, GBPAUD and GBPJPY (pullbacks) longs qualify.",
+ "headline": "RBNZ hiked to 3.00% and signalled more, lifting NZD to a one-week high; the dollar holds firm before the Fed's expected hike at 21:00 Kyiv. USD, CAD and NZD pairs stay shut; GBPAUD, GBPCHF and GBPJPY (pullbacks) longs qualify.",
  "allow": [
   {
-   "symbol": "GBPCHF",
+   "symbol": "GBPAUD",
    "dir": "LONG"
   },
   {
-   "symbol": "GBPAUD",
+   "symbol": "GBPCHF",
    "dir": "LONG"
   },
   {
@@ -18,7 +18,7 @@
   }
  ],
  "backup": {
-  "symbol": "EURCHF",
+  "symbol": "EURAUD",
   "dir": "LONG"
  },
  "strength": [
@@ -37,7 +37,7 @@
  ],
  "bias": [
   {
-   "symbol": "EURAUD",
+   "symbol": "EURCHF",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -92,16 +92,6 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPCAD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
    "symbol": "AUDNZD",
    "dir": "SHORT",
    "status": "Excluded"
@@ -122,11 +112,6 @@
    "status": "Excluded"
   },
   {
-   "symbol": "NZDCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
    "symbol": "CADJPY",
    "dir": "LONG",
    "status": "Excluded"
@@ -140,29 +125,24 @@
    "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "Excluded"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "Excluded"
   }
  ],
  "currency_strength": {
   "USD": 2,
   "GBP": 1,
   "CAD": 0,
+  "NZD": 0,
   "EUR": -1,
-  "NZD": -1,
   "AUD": -2,
   "CHF": -2,
   "JPY": -2
  },
  "blackouts": [
-  {
-   "from": "2026-12-09T00:45:00Z",
-   "to": "2026-12-09T01:30:00Z",
-   "ccy": "NZD"
-  },
-  {
-   "from": "2026-12-09T01:15:00Z",
-   "to": "2026-12-09T02:00:00Z",
-   "ccy": "AUD"
-  },
   {
    "from": "2026-12-09T01:45:00Z",
    "to": "2026-12-09T02:30:00Z",
