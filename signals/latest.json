@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-10T07:54:26Z",
- "valid_until_utc": "2026-12-10T10:54:26Z",
+ "generated_utc": "2026-12-10T09:55:52Z",
+ "valid_until_utc": "2026-12-10T12:55:52Z",
  "mood": "mixed",
- "headline": "FX is quiet after the Fed hike: dollar slightly softer, USDJPY near 160.9, Euro Stoxx futures -0.4% on Iran tanker news and tech worries. SNB at 10:30 and US CPI at 15:30 set the day; NZDCAD, NZDJPY (pullback only) and EURCAD stay the picks.",
+ "headline": "SNB held at 0% and called policy expansive, so the franc fell; the dollar is steady before US CPI at 15:30. NZDCAD, NZDJPY (pullback only) and EURCAD stay the picks.",
  "allow": [
   {
    "symbol": "NZDCAD",
@@ -24,6 +24,10 @@
  "strength": [
   {
    "symbol": "NZDCAD",
+   "dir": "LONG"
+  },
+  {
+   "symbol": "NZDCHF",
    "dir": "LONG"
   },
   {
@@ -124,45 +128,30 @@
   },
   {
    "symbol": "AUDCHF",
-   "dir": "SHORT",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
    "symbol": "NZDCHF",
    "dir": "LONG",
    "status": "Excluded"
-  },
-  {
-   "symbol": "CADCHF",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "CHFJPY",
-   "dir": "LONG",
-   "status": "Excluded"
   }
  ],
  "currency_strength": {
+  "NZD": 2,
   "USD": 1,
   "EUR": 1,
   "GBP": 0,
-  "JPY": -2,
-  "CHF": 0,
-  "CAD": -2,
   "AUD": -1,
-  "NZD": 2
+  "CAD": -2,
+  "CHF": -2,
+  "JPY": -2
  },
  "blackouts": [
   {
-   "from": "2026-12-10T08:15:00Z",
-   "to": "2026-12-10T09:00:00Z",
-   "ccy": "CHF"
-  },
-  {
-   "from": "2026-12-10T08:45:00Z",
-   "to": "2026-12-10T09:30:00Z",
-   "ccy": "CHF"
+   "from": "2026-12-10T13:15:00Z",
+   "to": "2026-12-10T14:00:00Z",
+   "ccy": "USD"
   }
  ]
 }
