@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-10T03:54:21Z",
-  "scored_utc": "2026-12-10T03:55:18Z",
+  "signal_generated_utc": "2026-12-10T05:54:45Z",
+  "scored_utc": "2026-12-10T05:56:03Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -158,10 +158,10 @@
       "score": 52.9,
       "recommendation": "HOLD",
       "components": {
-        "technical": 59.1,
+        "technical": 57.6,
         "fundamental": 53.4,
         "sentiment": 49.0,
-        "momentum": 35
+        "momentum": 40
       },
       "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. Positioning favours NZD by 2 points. CFTC report as of 01 Dec 2026"
     },
@@ -203,10 +203,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 45.6,
+      "score": 46.1,
       "recommendation": "HOLD",
       "components": {
-        "technical": 42.3,
+        "technical": 43.8,
         "fundamental": 40.9,
         "sentiment": 56.0,
         "momentum": 60
@@ -251,13 +251,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 56.9,
+      "score": 55.4,
       "recommendation": "WEAK BUY",
       "components": {
         "technical": 53.9,
         "fundamental": 62.2,
         "sentiment": 44.4,
-        "momentum": 65
+        "momentum": 50
       },
       "cot": "USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 11 points. CFTC report as of 01 Dec 2026"
     },
@@ -283,10 +283,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 51.3,
+      "score": 47.3,
       "recommendation": "HOLD",
       "components": {
-        "technical": 53.7,
+        "technical": 42.5,
         "fundamental": 46.7,
         "sentiment": 51.9,
         "momentum": 60
@@ -363,10 +363,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 52.8,
+      "score": 53.3,
       "recommendation": "HOLD",
       "components": {
-        "technical": 50.5,
+        "technical": 52.0,
         "fundamental": 69.2,
         "sentiment": 9.5,
         "momentum": 60
