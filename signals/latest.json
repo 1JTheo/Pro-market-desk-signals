@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-10T03:54:21Z",
- "valid_until_utc": "2026-12-10T06:54:21Z",
- "mood": "risk-on",
- "headline": "Asia stocks rally after the Fed's hike while USDJPY holds near 161 and NZD gives back a little. SNB at 10:30 and US CPI at 15:30 decide the day; NZDCAD, NZDJPY (pullback only) and EURCAD stay the picks.",
+ "generated_utc": "2026-12-10T05:54:45Z",
+ "valid_until_utc": "2026-12-10T08:54:45Z",
+ "mood": "mixed",
+ "headline": "Asia stocks rose after the Fed hike, but US futures slipped about 0.7% on AI-funding worries; FX stays quiet with USDJPY at 161.08. SNB at 10:30 and US CPI at 15:30 decide the day; NZDCAD, NZDJPY (pullback only) and EURCAD stay the picks.",
  "allow": [
   {
    "symbol": "NZDCAD",
@@ -148,5 +148,16 @@
   "CAD": -2,
   "JPY": -2
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-10T08:15:00Z",
+   "to": "2026-12-10T09:00:00Z",
+   "ccy": "CHF"
+  },
+  {
+   "from": "2026-12-10T08:45:00Z",
+   "to": "2026-12-10T09:30:00Z",
+   "ccy": "CHF"
+  }
+ ]
 }
