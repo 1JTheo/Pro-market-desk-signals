@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-10T05:54:45Z",
- "valid_until_utc": "2026-12-10T08:54:45Z",
+ "generated_utc": "2026-12-10T07:54:26Z",
+ "valid_until_utc": "2026-12-10T10:54:26Z",
  "mood": "mixed",
- "headline": "Asia stocks rose after the Fed hike, but US futures slipped about 0.7% on AI-funding worries; FX stays quiet with USDJPY at 161.08. SNB at 10:30 and US CPI at 15:30 decide the day; NZDCAD, NZDJPY (pullback only) and EURCAD stay the picks.",
+ "headline": "FX is quiet after the Fed hike: dollar slightly softer, USDJPY near 160.9, Euro Stoxx futures -0.4% on Iran tanker news and tech worries. SNB at 10:30 and US CPI at 15:30 set the day; NZDCAD, NZDJPY (pullback only) and EURCAD stay the picks.",
  "allow": [
   {
    "symbol": "NZDCAD",
@@ -123,6 +123,11 @@
    "status": "Excluded"
   },
   {
+   "symbol": "AUDCHF",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
    "symbol": "NZDCHF",
    "dir": "LONG",
    "status": "Excluded"
@@ -139,14 +144,14 @@
   }
  ],
  "currency_strength": {
-  "NZD": 2,
   "USD": 1,
   "EUR": 1,
   "GBP": 0,
-  "AUD": -1,
-  "CHF": -1,
+  "JPY": -2,
+  "CHF": 0,
   "CAD": -2,
-  "JPY": -2
+  "AUD": -1,
+  "NZD": 2
  },
  "blackouts": [
   {
