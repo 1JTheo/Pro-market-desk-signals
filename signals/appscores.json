@@ -1,25 +1,8 @@
 {
-  "signal_generated_utc": "2026-12-10T15:54:21Z",
-  "scored_utc": "2026-12-10T15:56:22Z",
+  "signal_generated_utc": "2026-12-10T17:54:59Z",
+  "scored_utc": "2026-12-10T17:57:24Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
-    {
-      "pair": "USDJPY",
-      "signal_dir": "LONG",
-      "groups": [
-        "Strength LONG",
-        "Bias LONG"
-      ],
-      "score": 55.7,
-      "recommendation": "WEAK BUY",
-      "components": {
-        "technical": 51.7,
-        "fundamental": 61.0,
-        "sentiment": 44.4,
-        "momentum": 65
-      },
-      "cot": "USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 11 points. CFTC report as of 01 Dec 2026"
-    },
     {
       "pair": "USDCHF",
       "signal_dir": "LONG",
@@ -38,122 +21,27 @@
       "cot": "USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 17 points. CFTC report as of 01 Dec 2026"
     },
     {
-      "pair": "NZDCHF",
-      "signal_dir": "LONG",
+      "pair": "AUDUSD",
+      "signal_dir": "SHORT",
       "groups": [
-        "Top 3 LONG"
+        "Strength SHORT",
+        "Bias SHORT"
       ],
-      "score": 50.6,
-      "recommendation": "HOLD",
+      "score": 36.8,
+      "recommendation": "SELL",
       "components": {
-        "technical": 50.5,
-        "fundamental": 62.5,
-        "sentiment": 9.5,
-        "momentum": 65
+        "technical": 41.6,
+        "fundamental": 44.1,
+        "sentiment": 17.0,
+        "momentum": 20
       },
-      "cot": "NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 81 points. CFTC report as of 01 Dec 2026"
-    },
-    {
-      "pair": "EURCHF",
-      "signal_dir": "LONG",
-      "groups": [
-        "Top 3 LONG"
-      ],
-      "score": 50.9,
-      "recommendation": "HOLD",
-      "components": {
-        "technical": 52.0,
-        "fundamental": 60.1,
-        "sentiment": 14.5,
-        "momentum": 65
-      },
-      "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 71 points. CFTC report as of 01 Dec 2026"
-    },
-    {
-      "pair": "NZDCAD",
-      "signal_dir": "LONG",
-      "groups": [
-        "Top 3 LONG"
-      ],
-      "score": 50.8,
-      "recommendation": "HOLD",
-      "components": {
-        "technical": 45.4,
-        "fundamental": 53.3,
-        "sentiment": null,
-        "momentum": 60
-      },
-      "cot": "COT: no recent CFTC data for CAD - left out of the score"
-    },
-    {
-      "pair": "EURCAD",
-      "signal_dir": "LONG",
-      "groups": [
-        "Backup LONG"
-      ],
-      "score": 46.7,
-      "recommendation": "HOLD",
-      "components": {
-        "technical": 38.1,
-        "fundamental": 50.9,
-        "sentiment": null,
-        "momentum": 60
-      },
-      "cot": "COT: no recent CFTC data for CAD - left out of the score"
-    },
-    {
-      "pair": "GBPCHF",
-      "signal_dir": "LONG",
-      "groups": [
-        "Bias LONG"
-      ],
-      "score": 61.3,
-      "recommendation": "BUY",
-      "components": {
-        "technical": 61.7,
-        "fundamental": 66.7,
-        "sentiment": 43.4,
-        "momentum": 65
-      },
-      "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 13 points. CFTC report as of 01 Dec 2026"
-    },
-    {
-      "pair": "AUDCHF",
-      "signal_dir": "LONG",
-      "groups": [
-        "Bias LONG"
-      ],
-      "score": 52.2,
-      "recommendation": "HOLD",
-      "components": {
-        "technical": 56.0,
-        "fundamental": 65.9,
-        "sentiment": 8.5,
-        "momentum": 50
-      },
-      "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 83 points. CFTC report as of 01 Dec 2026"
-    },
-    {
-      "pair": "CADCHF",
-      "signal_dir": "LONG",
-      "groups": [
-        "Bias LONG"
-      ],
-      "score": 56.1,
-      "recommendation": "WEAK BUY",
-      "components": {
-        "technical": 51.4,
-        "fundamental": 59.2,
-        "sentiment": null,
-        "momentum": 60
-      },
-      "cot": "COT: no recent CFTC data for CAD - left out of the score"
+      "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 66 points. CFTC report as of 01 Dec 2026"
     },
     {
       "pair": "AUDNZD",
       "signal_dir": "SHORT",
       "groups": [
-        "Bias SHORT"
+        "Top 3 SHORT"
       ],
       "score": 52.9,
       "recommendation": "HOLD",
@@ -166,84 +54,52 @@
       "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. Positioning favours NZD by 2 points. CFTC report as of 01 Dec 2026"
     },
     {
-      "pair": "GBPCAD",
-      "signal_dir": "LONG",
-      "groups": [
-        "Bias LONG"
-      ],
-      "score": 52.8,
-      "recommendation": "HOLD",
-      "components": {
-        "technical": 45.4,
-        "fundamental": 57.5,
-        "sentiment": null,
-        "momentum": 60
-      },
-      "cot": "COT: no recent CFTC data for CAD - left out of the score"
-    },
-    {
-      "pair": "EURNZD",
-      "signal_dir": "SHORT",
-      "groups": [
-        "Bias SHORT"
-      ],
-      "score": 51.1,
-      "recommendation": "HOLD",
-      "components": {
-        "technical": 53.7,
-        "fundamental": 47.6,
-        "sentiment": 55.0,
-        "momentum": 50
-      },
-      "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. Positioning favours EUR by 10 points. CFTC report as of 01 Dec 2026"
-    },
-    {
-      "pair": "GBPNZD",
-      "signal_dir": "SHORT",
-      "groups": [
-        "Bias SHORT"
-      ],
-      "score": 60.4,
-      "recommendation": "BUY",
-      "components": {
-        "technical": 56.0,
-        "fundamental": 54.2,
-        "sentiment": 83.8,
-        "momentum": 65
-      },
-      "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. Positioning favours GBP by 68 points. CFTC report as of 01 Dec 2026"
-    },
-    {
-      "pair": "EURGBP",
-      "signal_dir": "LONG",
-      "groups": [
-        "Bias LONG"
-      ],
-      "score": 40.9,
-      "recommendation": "WEAK SELL",
-      "components": {
-        "technical": 44.0,
-        "fundamental": 43.4,
-        "sentiment": 21.1,
-        "momentum": 50
-      },
-      "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. Positioning favours GBP by 58 points. CFTC report as of 01 Dec 2026"
-    },
-    {
       "pair": "EURAUD",
       "signal_dir": "LONG",
       "groups": [
-        "Bias LONG"
+        "Top 3 LONG"
       ],
-      "score": 46.9,
+      "score": 48.9,
       "recommendation": "HOLD",
       "components": {
         "technical": 42.3,
         "fundamental": 44.2,
         "sentiment": 56.0,
-        "momentum": 60
+        "momentum": 80
       },
       "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. Positioning favours EUR by 12 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "AUDJPY",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Top 3 SHORT"
+      ],
+      "score": 42.7,
+      "recommendation": "WEAK SELL",
+      "components": {
+        "technical": 46.5,
+        "fundamental": 56.8,
+        "sentiment": 11.4,
+        "momentum": 20
+      },
+      "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 77 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "EURCAD",
+      "signal_dir": "LONG",
+      "groups": [
+        "Backup LONG"
+      ],
+      "score": 44.6,
+      "recommendation": "WEAK SELL",
+      "components": {
+        "technical": 38.1,
+        "fundamental": 50.9,
+        "sentiment": 32.8,
+        "momentum": 60
+      },
+      "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. Positioning favours CAD by 34 points. CFTC report as of 01 Dec 2026"
     },
     {
       "pair": "GBPAUD",
@@ -262,26 +118,58 @@
       "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. Positioning favours GBP by 70 points. CFTC report as of 01 Dec 2026"
     },
     {
-      "pair": "NZDJPY",
-      "signal_dir": "LONG",
+      "pair": "AUDCAD",
+      "signal_dir": "SHORT",
       "groups": [
-        "Bias LONG"
+        "Bias SHORT"
       ],
-      "score": 44.0,
+      "score": 48.5,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 50.9,
+        "fundamental": 56.7,
+        "sentiment": 26.8,
+        "momentum": 40
+      },
+      "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. Positioning favours CAD by 46 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "NZDJPY",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Bias SHORT"
+      ],
+      "score": 43.0,
       "recommendation": "WEAK SELL",
       "components": {
-        "technical": 45.0,
+        "technical": 46.5,
         "fundamental": 53.4,
         "sentiment": 12.4,
-        "momentum": 50
+        "momentum": 35
       },
       "cot": "NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 75 points. CFTC report as of 01 Dec 2026"
     },
     {
-      "pair": "EURJPY",
-      "signal_dir": "LONG",
+      "pair": "CADJPY",
+      "signal_dir": "SHORT",
       "groups": [
-        "Bias LONG"
+        "Bias SHORT"
+      ],
+      "score": 45.9,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 47.5,
+        "fundamental": 50.1,
+        "sentiment": 34.6,
+        "momentum": 40
+      },
+      "cot": "CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 31 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "EURJPY",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Bias SHORT"
       ],
       "score": 43.8,
       "recommendation": "WEAK SELL",
@@ -294,10 +182,58 @@
       "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 65 points. CFTC report as of 01 Dec 2026"
     },
     {
-      "pair": "GBPJPY",
+      "pair": "EURNZD",
       "signal_dir": "LONG",
       "groups": [
         "Bias LONG"
+      ],
+      "score": 52.6,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 53.7,
+        "fundamental": 47.6,
+        "sentiment": 55.0,
+        "momentum": 65
+      },
+      "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. Positioning favours EUR by 10 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "NZDCAD",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 47.9,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 46.8,
+        "fundamental": 53.3,
+        "sentiment": 27.8,
+        "momentum": 60
+      },
+      "cot": "NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. Positioning favours CAD by 44 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "GBPCAD",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 54.1,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 45.3,
+        "fundamental": 57.5,
+        "sentiment": 61.6,
+        "momentum": 60
+      },
+      "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. Positioning favours GBP by 23 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "GBPJPY",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Bias SHORT"
       ],
       "score": 52.2,
       "recommendation": "HOLD",
@@ -310,36 +246,20 @@
       "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 8 points. CFTC report as of 01 Dec 2026"
     },
     {
-      "pair": "USDCAD",
+      "pair": "GBPNZD",
       "signal_dir": "LONG",
       "groups": [
         "Bias LONG"
       ],
-      "score": 56.1,
-      "recommendation": "WEAK BUY",
+      "score": 60.4,
+      "recommendation": "BUY",
       "components": {
-        "technical": 47.9,
-        "fundamental": 61.0,
-        "sentiment": null,
+        "technical": 56.0,
+        "fundamental": 54.2,
+        "sentiment": 83.8,
         "momentum": 65
       },
-      "cot": "COT: no recent CFTC data for CAD - left out of the score"
-    },
-    {
-      "pair": "AUDUSD",
-      "signal_dir": "SHORT",
-      "groups": [
-        "Bias SHORT"
-      ],
-      "score": 40.7,
-      "recommendation": "WEAK SELL",
-      "components": {
-        "technical": 52.9,
-        "fundamental": 44.1,
-        "sentiment": 17.0,
-        "momentum": 20
-      },
-      "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 66 points. CFTC report as of 01 Dec 2026"
+      "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. Positioning favours GBP by 68 points. CFTC report as of 01 Dec 2026"
     },
     {
       "pair": "NZDUSD",
@@ -347,31 +267,15 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 34.1,
+      "score": 37.1,
       "recommendation": "SELL",
       "components": {
-        "technical": 36.5,
+        "technical": 45.2,
         "fundamental": 41.5,
         "sentiment": 18.0,
         "momentum": 20
       },
       "cot": "NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 64 points. CFTC report as of 01 Dec 2026"
-    },
-    {
-      "pair": "GBPUSD",
-      "signal_dir": "SHORT",
-      "groups": [
-        "Bias SHORT"
-      ],
-      "score": 42.2,
-      "recommendation": "WEAK SELL",
-      "components": {
-        "technical": 41.4,
-        "fundamental": 44.7,
-        "sentiment": 51.9,
-        "momentum": 20
-      },
-      "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours GBP by 4 points. CFTC report as of 01 Dec 2026"
     },
     {
       "pair": "EURUSD",
@@ -390,6 +294,38 @@
       "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 54 points. CFTC report as of 01 Dec 2026"
     },
     {
+      "pair": "GBPUSD",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Bias SHORT"
+      ],
+      "score": 42.2,
+      "recommendation": "WEAK SELL",
+      "components": {
+        "technical": 41.4,
+        "fundamental": 44.7,
+        "sentiment": 51.9,
+        "momentum": 20
+      },
+      "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours GBP by 4 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "USDCAD",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 56.6,
+      "recommendation": "WEAK BUY",
+      "components": {
+        "technical": 47.9,
+        "fundamental": 61.0,
+        "sentiment": 59.8,
+        "momentum": 65
+      },
+      "cot": "USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. Positioning favours USD by 20 points. CFTC report as of 01 Dec 2026"
+    },
+    {
       "pair": "XAUUSD",
       "signal_dir": "SHORT",
       "groups": [
@@ -404,6 +340,86 @@
         "momentum": 20
       },
       "cot": "XAU: speculators net long 151,238 contracts (+58% of their positions), COT index 0/100 - extreme, crowded, 4-week change -28,310. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 72 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "EURCHF",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 50.9,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 52.0,
+        "fundamental": 60.1,
+        "sentiment": 14.5,
+        "momentum": 65
+      },
+      "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 71 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "GBPCHF",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 61.3,
+      "recommendation": "BUY",
+      "components": {
+        "technical": 61.7,
+        "fundamental": 66.7,
+        "sentiment": 43.4,
+        "momentum": 65
+      },
+      "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 13 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "NZDCHF",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 50.1,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 50.5,
+        "fundamental": 62.5,
+        "sentiment": 9.5,
+        "momentum": 60
+      },
+      "cot": "NZD: speculators net short 58,758 contracts (-62% of their positions), COT index 8/100 - extreme, crowded, 4-week change +1,257. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 81 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "CADCHF",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 52.4,
+      "recommendation": "HOLD",
+      "components": {
+        "technical": 51.4,
+        "fundamental": 59.2,
+        "sentiment": 31.8,
+        "momentum": 60
+      },
+      "cot": "CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 36 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "CHFJPY",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Bias SHORT"
+      ],
+      "score": 39.9,
+      "recommendation": "SELL",
+      "components": {
+        "technical": 38.8,
+        "fundamental": 40.9,
+        "sentiment": 52.9,
+        "momentum": 20
+      },
+      "cot": "CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours CHF by 6 points. CFTC report as of 01 Dec 2026"
     }
   ]
 }
