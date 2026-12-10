@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-10T13:55:17Z",
- "valid_until_utc": "2026-12-10T16:55:17Z",
+ "generated_utc": "2026-12-10T15:54:21Z",
+ "valid_until_utc": "2026-12-10T18:54:21Z",
  "mood": "risk-off",
- "headline": "US CPI matched forecasts (3.7% y/y, core 2.9%) and the dollar firmed back above 105 DXY a day after the Fed hiked to 4.00-4.25%. Franc and yen are the weak links; stick to non-USD crosses on pullbacks.",
+ "headline": "The dollar rallied to a 20-month high (DXY ~105.3) after US CPI held at 3.7% and cemented January hike bets; Dow fell 1.1%. Franc and yen stay weakest; trade only non-USD crosses on pullbacks.",
  "allow": [
   {
    "symbol": "NZDCHF",
@@ -150,8 +150,8 @@
  },
  "blackouts": [
   {
-   "from": "2026-12-10T13:15:00Z",
-   "to": "2026-12-10T14:00:00Z",
+   "from": "2026-12-10T17:45:00Z",
+   "to": "2026-12-10T18:30:00Z",
    "ccy": "USD"
   }
  ]
