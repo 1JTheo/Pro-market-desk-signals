@@ -1,25 +1,8 @@
 {
-  "signal_generated_utc": "2026-12-11T11:54:10Z",
-  "scored_utc": "2026-12-11T11:59:07Z",
+  "signal_generated_utc": "2026-12-11T13:54:47Z",
+  "scored_utc": "2026-12-11T13:59:32Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
-    {
-      "pair": "AUDUSD",
-      "signal_dir": "SHORT",
-      "groups": [
-        "Strength SHORT",
-        "Bias SHORT"
-      ],
-      "score": 40.8,
-      "recommendation": "WEAK SELL",
-      "components": {
-        "technical": 52.8,
-        "fundamental": 44.3,
-        "sentiment": 17.0,
-        "momentum": 20
-      },
-      "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 66 points. CFTC report as of 01 Dec 2026"
-    },
     {
       "pair": "AUDJPY",
       "signal_dir": "SHORT",
@@ -170,10 +153,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 41.8,
+      "score": 40.9,
       "recommendation": "WEAK SELL",
       "components": {
-        "technical": 46.4,
+        "technical": 43.9,
         "fundamental": 43.4,
         "sentiment": 21.1,
         "momentum": 50
@@ -186,13 +169,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 44.8,
+      "score": 43.8,
       "recommendation": "WEAK SELL",
       "components": {
         "technical": 45.0,
         "fundamental": 51.0,
         "sentiment": 17.4,
-        "momentum": 60
+        "momentum": 50
       },
       "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. JPY: speculators net long 90,615 contracts (+24% of their positions), COT index 84/100, 4-week change -11,706. Positioning favours JPY by 65 points. CFTC report as of 01 Dec 2026"
     },
@@ -234,13 +217,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 60.8,
+      "score": 61.3,
       "recommendation": "BUY",
       "components": {
         "technical": 61.7,
         "fundamental": 66.7,
         "sentiment": 43.4,
-        "momentum": 60
+        "momentum": 65
       },
       "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 13 points. CFTC report as of 01 Dec 2026"
     },
@@ -275,6 +258,22 @@
         "momentum": 50
       },
       "cot": "CAD: speculators net short 65,095 contracts (-32% of their positions), COT index 53/100, 4-week change -23,320. CHF: speculators net short 8,252 contracts (-14% of their positions), COT index 90/100, 4-week change +8,337. Positioning favours CHF by 36 points. CFTC report as of 01 Dec 2026"
+    },
+    {
+      "pair": "AUDUSD",
+      "signal_dir": "SHORT",
+      "groups": [
+        "Bias SHORT"
+      ],
+      "score": 40.8,
+      "recommendation": "WEAK SELL",
+      "components": {
+        "technical": 52.8,
+        "fundamental": 44.3,
+        "sentiment": 17.0,
+        "momentum": 20
+      },
+      "cot": "AUD: speculators net short 167,381 contracts (-58% of their positions), COT index 6/100 - extreme, crowded, 4-week change -37,924. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 66 points. CFTC report as of 01 Dec 2026"
     },
     {
       "pair": "NZDUSD",
@@ -314,10 +313,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 63.5,
+      "score": 60.5,
       "recommendation": "BUY",
       "components": {
-        "technical": 63.5,
+        "technical": 54.8,
         "fundamental": 67.7,
         "sentiment": 41.5,
         "momentum": 80
@@ -330,13 +329,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 39.8,
+      "score": 38.3,
       "recommendation": "SELL",
       "components": {
         "technical": 44.0,
         "fundamental": 39.9,
         "sentiment": 23.0,
-        "momentum": 50
+        "momentum": 35
       },
       "cot": "EUR: speculators net short 95,094 contracts (-17% of their positions), COT index 18/100, 4-week change +62,697. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 54 points. CFTC report as of 01 Dec 2026"
     },
@@ -346,13 +345,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 42.4,
+      "score": 40.9,
       "recommendation": "WEAK SELL",
       "components": {
         "technical": 37.6,
         "fundamental": 44.9,
         "sentiment": 51.9,
-        "momentum": 35
+        "momentum": 20
       },
       "cot": "GBP: speculators net short 36,015 contracts (-22% of their positions), COT index 76/100, 4-week change +23,806. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours GBP by 4 points. CFTC report as of 01 Dec 2026"
     },
@@ -362,13 +361,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 39.3,
+      "score": 37.3,
       "recommendation": "SELL",
       "components": {
         "technical": 47.5,
         "fundamental": 41.6,
         "sentiment": 13.8,
-        "momentum": 40
+        "momentum": 20
       },
       "cot": "XAU: speculators net long 151,238 contracts (+58% of their positions), COT index 0/100 - extreme, crowded, 4-week change -28,310. USD (US dollar index): speculators net long 12,502 contracts (+23% of their positions), COT index 72/100, 4-week change -1,688. Positioning favours USD by 72 points. CFTC report as of 01 Dec 2026"
     }
