@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-11T03:54:35Z",
- "valid_until_utc": "2026-12-11T06:54:35Z",
+ "generated_utc": "2026-12-11T05:54:56Z",
+ "valid_until_utc": "2026-12-11T08:54:56Z",
  "mood": "risk-off",
- "headline": "Risk-off after the hawkish Fed hike and a 3% Wall Street drop: Asia stocks fall 3-5%, the dollar holds 21-month highs and JPY is the firmest currency. Avoid USD and GBP today; sell NZD and AUD against EUR and JPY on pullbacks only.",
+ "headline": "Risk-off holds after Wall Street's 3% drop: the dollar sits near 21-month highs and JPY is the firmest of the rest. Skip USD and GBP pairs today; sell AUD and NZD against JPY and EUR on pullbacks only.",
  "allow": [
   {
-   "symbol": "NZDJPY",
+   "symbol": "AUDJPY",
    "dir": "SHORT"
   },
   {
-   "symbol": "EURNZD",
-   "dir": "LONG"
+   "symbol": "NZDJPY",
+   "dir": "SHORT"
   },
   {
    "symbol": "EURAUD",
@@ -18,42 +18,27 @@
   }
  ],
  "backup": {
-  "symbol": "AUDJPY",
-  "dir": "SHORT"
+  "symbol": "EURNZD",
+  "dir": "LONG"
  },
  "strength": [
   {
-   "symbol": "NZDUSD",
+   "symbol": "AUDUSD",
    "dir": "SHORT"
   },
   {
-   "symbol": "AUDUSD",
+   "symbol": "NZDUSD",
    "dir": "SHORT"
   }
  ],
  "bias": [
   {
-   "symbol": "NZDCAD",
+   "symbol": "CADJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCAD",
+   "symbol": "CHFJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -63,13 +48,33 @@
    "status": "No edge"
   },
   {
-   "symbol": "CADJPY",
+   "symbol": "AUDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "CHFJPY",
+   "symbol": "NZDCHF",
    "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -98,6 +103,11 @@
    "status": "Excluded"
   },
   {
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "Excluded"
@@ -108,8 +118,8 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
+   "symbol": "GBPJPY",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -118,8 +128,8 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPJPY",
-   "dir": "SHORT",
+   "symbol": "GBPNZD",
+   "dir": "LONG",
    "status": "Excluded"
   }
  ],
@@ -131,7 +141,7 @@
   "CHF": -1,
   "CAD": -1,
   "AUD": -2,
-  "NZD": -3
+  "NZD": -2
  },
  "blackouts": [
   {
