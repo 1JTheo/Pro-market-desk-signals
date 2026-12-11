@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-11T09:54:58Z",
- "valid_until_utc": "2026-12-11T12:54:58Z",
+ "generated_utc": "2026-12-11T11:54:10Z",
+ "valid_until_utc": "2026-12-11T14:54:10Z",
  "mood": "risk-off",
- "headline": "Risk-off after Wall Street's 3% slide keeps USD and JPY firm, though the dollar is easing this morning. Sell AUD on pullbacks against JPY, NZD and EUR; skip USD pairs until the Fed speakers are done.",
+ "headline": "Risk-off holds after Wall Street's 3% slide, but the dollar is giving back ground into the weekend. AUD is still the weakest: sell it on pullbacks against JPY, NZD and EUR, and leave USD pairs until the Fed speakers are done.",
  "allow": [
   {
    "symbol": "AUDJPY",
@@ -54,23 +54,18 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURJPY",
-   "dir": "SHORT",
+   "symbol": "EURGBP",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "CHFJPY",
+   "symbol": "EURJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "GBPJPY",
    "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -132,12 +127,18 @@
  "currency_strength": {
   "USD": 2,
   "JPY": 1,
-  "CHF": 0,
-  "EUR": 0,
+  "CHF": 1,
+  "EUR": 1,
+  "NZD": 0,
   "GBP": -1,
   "CAD": -1,
-  "NZD": -1,
   "AUD": -2
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-11T14:25:00Z",
+   "to": "2026-12-11T15:10:00Z",
+   "ccy": "USD"
+  }
+ ]
 }
