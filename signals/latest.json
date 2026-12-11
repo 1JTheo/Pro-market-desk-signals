@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-11T11:54:10Z",
- "valid_until_utc": "2026-12-11T14:54:10Z",
- "mood": "risk-off",
- "headline": "Risk-off holds after Wall Street's 3% slide, but the dollar is giving back ground into the weekend. AUD is still the weakest: sell it on pullbacks against JPY, NZD and EUR, and leave USD pairs until the Fed speakers are done.",
+ "generated_utc": "2026-12-11T13:54:47Z",
+ "valid_until_utc": "2026-12-11T16:54:47Z",
+ "mood": "mixed",
+ "headline": "The dollar is pulling back from a 21-month high and US futures are slightly green, but AUD stays the weakest. Sell AUD on pullbacks against JPY, NZD and EUR; keep away from USD pairs until Goolsbee and Barkin are done.",
  "allow": [
   {
    "symbol": "AUDJPY",
@@ -21,12 +21,7 @@
   "symbol": "CADJPY",
   "dir": "SHORT"
  },
- "strength": [
-  {
-   "symbol": "AUDUSD",
-   "dir": "SHORT"
-  }
- ],
+ "strength": [],
  "bias": [
   {
    "symbol": "GBPAUD",
@@ -125,10 +120,10 @@
   }
  ],
  "currency_strength": {
-  "USD": 2,
-  "JPY": 1,
-  "CHF": 1,
+  "USD": 1,
   "EUR": 1,
+  "JPY": 1,
+  "CHF": 0,
   "NZD": 0,
   "GBP": -1,
   "CAD": -1,
