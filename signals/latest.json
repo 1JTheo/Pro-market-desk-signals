@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-13T21:54:10Z",
- "valid_until_utc": "2026-12-14T00:54:10Z",
+ "generated_utc": "2026-12-13T23:54:41Z",
+ "valid_until_utc": "2026-12-14T02:54:41Z",
  "mood": "mixed",
- "headline": "The dollar opens the week strong after the Fed's hike, and the franc is the weakest major. Monday's clean plays are USDCHF and NZDCHF longs and EURUSD shorts on pullbacks; skip JPY and CAD pairs.",
+ "headline": "The dollar starts a heavy central-bank week near seven-week highs while the franc stays the weakest major. Favour USDCHF and NZDCHF longs and EURUSD shorts on pullbacks; leave JPY pairs around the Tankan and CAD pairs before Canada CPI.",
  "allow": [
   {
    "symbol": "USDCHF",
@@ -52,7 +52,7 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPUSD",
+   "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -62,13 +62,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "NZDUSD",
+   "symbol": "GBPUSD",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
-   "dir": "SHORT",
+   "symbol": "GBPAUD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -77,8 +77,8 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
+   "symbol": "EURNZD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
