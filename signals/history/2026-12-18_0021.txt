@@ -1,0 +1,17 @@
+version=1
+generated_utc=2026-12-18T00:21:15Z
+valid_until_utc=2026-12-18T03:21:15Z
+mood=mixed
+max_trades=2
+allow=AUDCHF,LONG
+allow=CADCHF,LONG
+backup=AUDNZD,LONG
+bias=NZDCAD,SHORT
+bias=AUDJPY,LONG
+bias=GBPAUD,SHORT
+bias=XAUUSD,LONG
+bias=USDCHF,LONG
+bias=GBPCAD,SHORT
+bias=NZDJPY,LONG
+blackout=2026-12-18T02:15:00Z,2026-12-18T04:00:00Z,JPY
+end=1
