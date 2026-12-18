@@ -1,0 +1,24 @@
+{
+ "at": "2026-12-18T20:53:52Z",
+ "at_ms": 1797627232928,
+ "source": "Yahoo Finance (5-min bars) via GitHub Actions",
+ "quotes": {
+  "EURUSD": 1.067464,
+  "GBPUSD": 1.277384,
+  "AUDUSD": 0.646705,
+  "NZDUSD": 0.535791,
+  "USDJPY": 161.779999,
+  "USDCHF": 0.86896,
+  "USDCAD": 1.44249
+ },
+ "usd_per": {
+  "USD": 1.0,
+  "EUR": 1.06746376,
+  "GBP": 1.27738392,
+  "AUD": 0.64670503,
+  "NZD": 0.5357908,
+  "JPY": 0.00618123,
+  "CHF": 1.15080093,
+  "CAD": 0.69324572
+ }
+}
