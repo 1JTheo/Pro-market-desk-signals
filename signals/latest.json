@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-21T08:57:46Z",
- "valid_until_utc": "2026-12-21T11:57:46Z",
+ "generated_utc": "2026-12-21T10:05:55Z",
+ "valid_until_utc": "2026-12-21T13:05:55Z",
  "mood": "risk-on",
- "headline": "The dollar holds near a 21-month high and sterling stays weakest, but the UK, US and euro area all have medium-impact data today, so those pairs are excluded. Only quiet franc crosses qualify; thin Christmas-week trading argues for small size or standing aside.",
+ "headline": "The dollar holds just below its 21-month high and sterling stays the weakest major, but UK, US and euro data today exclude those pairs. Only the quiet franc crosses qualify, on pullbacks and in small size; standing aside is fine in Christmas-week trading.",
  "allow": [
   {
    "symbol": "CADCHF",
