@@ -1,46 +1,41 @@
 {
- "generated_utc": "2026-12-21T19:59:51Z",
- "valid_until_utc": "2026-12-21T22:59:51Z",
+ "generated_utc": "2026-12-21T23:54:50Z",
+ "valid_until_utc": "2026-12-22T02:54:50Z",
  "mood": "mixed",
- "headline": "Markets are quiet into the US close: sterling stays weakest near one-week lows and USDCAD holds below 1.4400. No pair passes the filter, so stand aside tonight; RBA minutes are due at 02:30 (Tue).",
+ "headline": "Quiet Asian open after a soft-dollar Monday; sterling stays weakest and the yen sits near 162. Every pair but NZDJPY faces news today and that one sits near its highs, so stand aside; RBA minutes come at 02:30.",
  "allow": [],
  "backup": null,
  "strength": [],
  "bias": [
-  {
-   "symbol": "AUDCHF",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
   {
    "symbol": "NZDJPY",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
+   "symbol": "AUDCHF",
    "dir": "LONG",
-   "status": "No edge"
+   "status": "Excluded"
   },
   {
-   "symbol": "AUDCAD",
+   "symbol": "CADJPY",
    "dir": "LONG",
-   "status": "Avoid"
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
   },
   {
    "symbol": "AUDJPY",
    "dir": "LONG",
-   "status": "Avoid"
+   "status": "Excluded"
   },
   {
    "symbol": "GBPCAD",
@@ -124,14 +119,20 @@
   }
  ],
  "currency_strength": {
-  "USD": 1,
+  "USD": 0,
   "EUR": 0,
   "GBP": -2,
   "JPY": -1,
-  "CHF": 0,
+  "CHF": 1,
   "CAD": 1,
   "AUD": 1,
   "NZD": 0
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-22T00:15:00Z",
+   "to": "2026-12-22T01:00:00Z",
+   "ccy": "AUD"
+  }
+ ]
 }
