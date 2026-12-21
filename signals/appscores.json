@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-21T18:00:03Z",
-  "scored_utc": "2026-12-21T18:05:11Z",
+  "signal_generated_utc": "2026-12-21T19:59:51Z",
+  "scored_utc": "2026-12-21T20:04:43Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -25,11 +25,11 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 50.8,
+      "score": 52.0,
       "recommendation": "HOLD",
       "components": {
         "technical": 41.0,
-        "fundamental": 61.9,
+        "fundamental": 65.0,
         "sentiment": 34.5,
         "momentum": 65
       },
@@ -105,10 +105,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 53.1,
-      "recommendation": "HOLD",
+      "score": 57.1,
+      "recommendation": "WEAK BUY",
       "components": {
-        "technical": 37.5,
+        "technical": 48.8,
         "fundamental": 70.0,
         "sentiment": 40.0,
         "momentum": 60
@@ -233,11 +233,11 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 43.7,
+      "score": 43.4,
       "recommendation": "WEAK SELL",
       "components": {
         "technical": 45.7,
-        "fundamental": 45.8,
+        "fundamental": 45.0,
         "sentiment": 49.1,
         "momentum": 20
       },
@@ -313,11 +313,11 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 36.6,
+      "score": 37.3,
       "recommendation": "SELL",
       "components": {
         "technical": 36.5,
-        "fundamental": 43.4,
+        "fundamental": 45.0,
         "sentiment": 19.9,
         "momentum": 35
       },
@@ -345,10 +345,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 62.0,
-      "recommendation": "BUY",
+      "score": 58.9,
+      "recommendation": "WEAK BUY",
       "components": {
-        "technical": 67.0,
+        "technical": 58.2,
         "fundamental": 60.0,
         "sentiment": 63.8,
         "momentum": 50
