@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-21T16:00:15Z",
- "valid_until_utc": "2026-12-21T19:00:15Z",
+ "generated_utc": "2026-12-21T18:00:03Z",
+ "valid_until_utc": "2026-12-21T21:00:03Z",
  "mood": "risk-on",
- "headline": "Sterling slides to one-week lows against AUD, NZD, CAD and CHF, and the euro's bounce faded even after a confidence beat. No pair passes the filter now: stand aside this evening, with RBA minutes due at 02:30 (Tue).",
+ "headline": "Sterling hits new one-week lows against AUD and CAD, and the loonie leads the evening with USDCAD below 1.4400. No pair passes the filter: stand aside tonight, with RBA minutes due at 02:30 (Tue).",
  "allow": [],
  "backup": null,
  "strength": [],
@@ -10,25 +10,10 @@
   {
    "symbol": "AUDCHF",
    "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCAD",
-   "dir": "LONG",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
    "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -38,14 +23,29 @@
    "status": "No edge"
   },
   {
+   "symbol": "NZDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "NZDCHF",
    "dir": "LONG",
    "status": "No edge"
   },
   {
+   "symbol": "AUDCAD",
+   "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
    "symbol": "AUDJPY",
    "dir": "LONG",
    "status": "Avoid"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
   },
   {
    "symbol": "GBPAUD",
@@ -63,11 +63,6 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
    "symbol": "EURGBP",
    "dir": "LONG",
    "status": "Excluded"
@@ -79,6 +74,26 @@
   },
   {
    "symbol": "GBPJPY",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURAUD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURNZD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -103,31 +118,6 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURNZD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
    "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "Excluded"
@@ -139,7 +129,7 @@
   "GBP": -2,
   "JPY": -1,
   "CHF": 0,
-  "CAD": 0,
+  "CAD": 1,
   "AUD": 1,
   "NZD": 0
  },
