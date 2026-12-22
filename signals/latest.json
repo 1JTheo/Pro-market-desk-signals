@@ -1,17 +1,20 @@
 {
- "generated_utc": "2026-12-21T23:54:50Z",
- "valid_until_utc": "2026-12-22T02:54:50Z",
+ "generated_utc": "2026-12-22T01:55:50Z",
+ "valid_until_utc": "2026-12-22T04:55:50Z",
  "mood": "mixed",
- "headline": "Quiet Asian open after a soft-dollar Monday; sterling stays weakest and the yen sits near 162. Every pair but NZDJPY faces news today and that one sits near its highs, so stand aside; RBA minutes come at 02:30.",
- "allow": [],
- "backup": null,
+ "headline": "Quiet holiday Asia: RBA minutes kept a two-way stance and AUDJPY slipped to 104.94, while Breman's hawkish words lifted NZDUSD to 0.5371. AUDJPY long on a pullback is the only setup; sterling stays weakest.",
+ "allow": [
+  {
+   "symbol": "AUDJPY",
+   "dir": "LONG"
+  }
+ ],
+ "backup": {
+  "symbol": "NZDJPY",
+  "dir": "LONG"
+ },
  "strength": [],
  "bias": [
-  {
-   "symbol": "NZDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
   {
    "symbol": "AUDCHF",
    "dir": "LONG",
@@ -29,11 +32,6 @@
   },
   {
    "symbol": "NZDCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "AUDJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -130,9 +128,9 @@
  },
  "blackouts": [
   {
-   "from": "2026-12-22T00:15:00Z",
-   "to": "2026-12-22T01:00:00Z",
-   "ccy": "AUD"
+   "from": "2026-12-22T04:45:00Z",
+   "to": "2026-12-22T05:30:00Z",
+   "ccy": "EUR"
   }
  ]
 }
