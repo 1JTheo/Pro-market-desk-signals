@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-22T03:54:35Z",
- "valid_until_utc": "2026-12-22T06:54:35Z",
+ "generated_utc": "2026-12-22T05:54:54Z",
+ "valid_until_utc": "2026-12-22T08:54:54Z",
  "mood": "mixed",
- "headline": "Thin pre-Christmas Asia: majors flat, USDJPY 161.70 under intervention watch and the 10-year US yield above 5%. AUDJPY long on a pullback stays the only clean setup; sterling remains the laggard before UK GDP at 09:00.",
+ "headline": "Asia turned cautious on US AI-chip export curbs while FX stayed flat: USDJPY 161.6 under intervention watch, US 10-year at 5.02%. AUDJPY long on a pullback is still the only clean setup; UK GDP at 09:00 is the next test for weak sterling.",
  "allow": [
   {
    "symbol": "AUDJPY",
@@ -133,14 +133,14 @@
  },
  "blackouts": [
   {
-   "from": "2026-12-22T04:45:00Z",
-   "to": "2026-12-22T05:30:00Z",
-   "ccy": "EUR"
-  },
-  {
    "from": "2026-12-22T06:45:00Z",
    "to": "2026-12-22T07:30:00Z",
    "ccy": "GBP"
+  },
+  {
+   "from": "2026-12-22T07:45:00Z",
+   "to": "2026-12-22T08:30:00Z",
+   "ccy": "CHF"
   }
  ]
 }
