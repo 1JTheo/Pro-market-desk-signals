@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-22T17:54:16Z",
- "valid_until_utc": "2026-12-22T20:54:16Z",
+ "generated_utc": "2026-12-22T19:55:02Z",
+ "valid_until_utc": "2026-12-22T22:55:02Z",
  "mood": "risk-off",
- "headline": "Dollar barely moved after US confidence slumped to 92.2; chip curbs and $93 Brent keep a risk-off tone. Thin pre-Christmas trade: stick to EUR and GBP shorts against AUD, CAD and CHF on pullbacks.",
+ "headline": "FX is flat into the close: the dollar holds near 106.2 ahead of Wednesday's PCE while chip curbs and $85 oil keep tone risk-off. Next session: short EUR and GBP vs AUD and CHF on pullbacks; skip USD and CAD pairs until after 13:30 UTC data.",
  "allow": [
   {
    "symbol": "EURAUD",
@@ -13,26 +13,16 @@
    "dir": "SHORT"
   },
   {
-   "symbol": "EURCAD",
+   "symbol": "EURCHF",
    "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "EURCHF",
+  "symbol": "GBPAUD",
   "dir": "SHORT"
  },
  "strength": [],
  "bias": [
-  {
-   "symbol": "GBPAUD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
   {
    "symbol": "AUDNZD",
    "dir": "LONG",
@@ -59,19 +49,29 @@
    "status": "No edge"
   },
   {
-   "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "EURNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "NZDCAD",
    "dir": "SHORT",
-   "status": "No edge"
+   "status": "Excluded"
   },
   {
    "symbol": "USDCHF",
