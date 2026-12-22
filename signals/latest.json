@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-22T13:55:03Z",
- "valid_until_utc": "2026-12-22T16:55:03Z",
- "mood": "mixed",
- "headline": "Quiet pre-holiday trade: the euro is the day's weakest major and CHF, AUD and CAD hold firm. Fade EUR and GBP against AUD and CHF on pullbacks; leave USD pairs until US confidence at 17:00.",
+ "generated_utc": "2026-12-22T15:57:03Z",
+ "valid_until_utc": "2026-12-22T18:57:03Z",
+ "mood": "risk-off",
+ "headline": "US consumer confidence slumped to 92.2 (forecast 101.6) as tech stocks fall, but the dollar barely moved ahead of tomorrow's PCE. Havens and commodity currencies lead; fade EUR and GBP on pullbacks.",
  "allow": [
   {
    "symbol": "EURAUD",
@@ -13,8 +13,8 @@
    "dir": "SHORT"
   },
   {
-   "symbol": "AUDNZD",
-   "dir": "LONG"
+   "symbol": "EURCAD",
+   "dir": "SHORT"
   }
  ],
  "backup": {
@@ -29,33 +29,18 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "GBPCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "NZDCAD",
-   "dir": "SHORT",
+   "symbol": "AUDNZD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "NZDCHF",
    "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADJPY",
-   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -74,18 +59,38 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPUSD",
+   "symbol": "CADJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "USDCHF",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "EURUSD",
+   "symbol": "USDJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "NZDUSD",
+   "symbol": "USDCAD",
    "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDUSD",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -95,20 +100,14 @@
   }
  ],
  "currency_strength": {
-  "USD": 1,
+  "USD": 0,
   "EUR": -1,
   "GBP": -1,
-  "JPY": 0,
+  "JPY": 1,
   "CHF": 1,
   "CAD": 1,
   "AUD": 1,
-  "NZD": -1
+  "NZD": 0
  },
- "blackouts": [
-  {
-   "from": "2026-12-22T14:45:00Z",
-   "to": "2026-12-22T15:30:00Z",
-   "ccy": "USD"
-  }
- ]
+ "blackouts": []
 }
