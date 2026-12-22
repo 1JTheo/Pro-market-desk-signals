@@ -1,103 +1,106 @@
 {
- "generated_utc": "2026-12-22T05:54:54Z",
- "valid_until_utc": "2026-12-22T08:54:54Z",
+ "generated_utc": "2026-12-22T07:55:14Z",
+ "valid_until_utc": "2026-12-22T10:55:14Z",
  "mood": "mixed",
- "headline": "Asia turned cautious on US AI-chip export curbs while FX stayed flat: USDJPY 161.6 under intervention watch, US 10-year at 5.02%. AUDJPY long on a pullback is still the only clean setup; UK GDP at 09:00 is the next test for weak sterling.",
+ "headline": "Sterling slipped after UK Q3 GDP was cut to 0.6% while CAD leads on oil near $90 Brent; the dollar holds near 106.25 with US yields above 5%. GBPCAD short on a pullback is the cleanest setup; US confidence at 17:00 is the next test.",
  "allow": [
   {
+   "symbol": "GBPCAD",
+   "dir": "SHORT"
+  },
+  {
    "symbol": "AUDJPY",
+   "dir": "LONG"
+  },
+  {
+   "symbol": "CADJPY",
    "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "NZDJPY",
-  "dir": "LONG"
+  "symbol": "GBPCHF",
+  "dir": "SHORT"
  },
- "strength": [],
+ "strength": [
+  {
+   "symbol": "GBPCAD",
+   "dir": "SHORT"
+  }
+ ],
  "bias": [
+  {
+   "symbol": "GBPAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
   {
    "symbol": "AUDNZD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "AUDCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "NZDCAD",
+   "symbol": "GBPJPY",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "Avoid"
   },
   {
    "symbol": "CHFJPY",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
-   "symbol": "GBPCAD",
+   "symbol": "NZDCAD",
    "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPNZD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPCHF",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPJPY",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "EURAUD",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "EURCHF",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
-   "symbol": "NZDUSD",
+   "symbol": "EURNZD",
    "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -106,13 +109,18 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG",
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
-   "dir": "LONG",
+   "symbol": "USDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDUSD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -123,24 +131,13 @@
  ],
  "currency_strength": {
   "USD": 1,
-  "EUR": 0,
+  "EUR": -1,
   "GBP": -2,
   "JPY": -1,
   "CHF": 1,
-  "CAD": 1,
+  "CAD": 2,
   "AUD": 1,
-  "NZD": -1
+  "NZD": 0
  },
- "blackouts": [
-  {
-   "from": "2026-12-22T06:45:00Z",
-   "to": "2026-12-22T07:30:00Z",
-   "ccy": "GBP"
-  },
-  {
-   "from": "2026-12-22T07:45:00Z",
-   "to": "2026-12-22T08:30:00Z",
-   "ccy": "CHF"
-  }
- ]
+ "blackouts": []
 }
