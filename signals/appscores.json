@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-22T15:57:03Z",
-  "scored_utc": "2026-12-22T15:59:07Z",
+  "signal_generated_utc": "2026-12-22T17:54:16Z",
+  "scored_utc": "2026-12-22T17:56:21Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -105,10 +105,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 51.9,
+      "score": 52.4,
       "recommendation": "HOLD",
       "components": {
-        "technical": 46.0,
+        "technical": 47.5,
         "fundamental": 53.8,
         "sentiment": 55.0,
         "momentum": 60
