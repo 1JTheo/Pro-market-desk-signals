@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-22T03:54:35Z",
-  "scored_utc": "2026-12-22T03:55:54Z",
+  "signal_generated_utc": "2026-12-22T05:54:54Z",
+  "scored_utc": "2026-12-22T05:56:07Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -233,10 +233,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 58.2,
+      "score": 59.0,
       "recommendation": "WEAK BUY",
       "components": {
-        "technical": 49.2,
+        "technical": 51.4,
         "fundamental": 66.6,
         "sentiment": 72.2,
         "momentum": 35
@@ -329,10 +329,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 61.7,
+      "score": 64.7,
       "recommendation": "BUY",
       "components": {
-        "technical": 54.8,
+        "technical": 63.5,
         "fundamental": 70.4,
         "sentiment": 62.4,
         "momentum": 50
@@ -345,10 +345,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 59.4,
+      "score": 59.0,
       "recommendation": "WEAK BUY",
       "components": {
-        "technical": 54.9,
+        "technical": 53.9,
         "fundamental": 64.0,
         "sentiment": 63.8,
         "momentum": 50
@@ -361,13 +361,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 37.0,
+      "score": 39.0,
       "recommendation": "SELL",
       "components": {
         "technical": 46.5,
         "fundamental": 40.3,
         "sentiment": 17.1,
-        "momentum": 20
+        "momentum": 40
       },
       "cot": "XAU: speculators net long 168,557 contracts (+63% of their positions), COT index 17/100, 4-week change +11,208. USD (US dollar index): speculators net long 17,617 contracts (+35% of their positions), COT index 83/100, 4-week change +4,466. Positioning favours USD by 66 points. CFTC report as of 16 Dec 2026"
     }
