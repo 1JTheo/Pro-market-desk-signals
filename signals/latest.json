@@ -1,45 +1,55 @@
 {
- "generated_utc": "2026-12-22T09:54:53Z",
- "valid_until_utc": "2026-12-22T12:54:53Z",
+ "generated_utc": "2026-12-22T11:54:17Z",
+ "valid_until_utc": "2026-12-22T14:54:17Z",
  "mood": "mixed",
- "headline": "Sterling is the weakest major after UK Q3 GDP was cut to 0.6%, while hawkish RBA minutes keep AUD firm. Holiday trade is thin; GBPAUD short on a pullback leads, with USD and CAD pairs sidelined for today's data.",
+ "headline": "Sterling stays the weakest major after the UK GDP downgrade, while CHF and JPY firm on haven demand and Japan's smaller bond plan. Holiday trade is thin; GBP shorts against CHF and AUD lead, USD and CAD pairs sit out today's data.",
  "allow": [
   {
-   "symbol": "GBPAUD",
+   "symbol": "GBPCHF",
    "dir": "SHORT"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "LONG"
   },
   {
    "symbol": "EURGBP",
    "dir": "LONG"
-  }
- ],
- "backup": {
-  "symbol": "GBPCHF",
-  "dir": "SHORT"
- },
- "strength": [
+  },
   {
    "symbol": "GBPAUD",
    "dir": "SHORT"
   }
  ],
+ "backup": {
+  "symbol": "GBPJPY",
+  "dir": "SHORT"
+ },
+ "strength": [],
  "bias": [
+  {
+   "symbol": "AUDNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
   {
    "symbol": "GBPNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "GBPJPY",
+   "symbol": "EURJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURAUD",
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -54,38 +64,23 @@
    "status": "No edge"
   },
   {
+   "symbol": "EURAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "EURNZD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDJPY",
+   "symbol": "GBPUSD",
    "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
+   "status": "Excluded"
   },
   {
    "symbol": "AUDUSD",
    "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -104,13 +99,13 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPCAD",
+   "symbol": "USDJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "AUDCAD",
-   "dir": "LONG",
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -123,11 +118,17 @@
   "USD": 1,
   "EUR": 0,
   "GBP": -2,
-  "JPY": 0,
+  "JPY": 1,
   "CHF": 1,
   "CAD": 1,
-  "AUD": 2,
+  "AUD": 1,
   "NZD": -1
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-22T13:15:00Z",
+   "to": "2026-12-22T14:00:00Z",
+   "ccy": "CAD"
+  }
+ ]
 }
