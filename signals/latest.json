@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-23T09:55:11Z",
- "valid_until_utc": "2026-12-23T12:55:11Z",
+ "generated_utc": "2026-12-23T11:53:31Z",
+ "valid_until_utc": "2026-12-23T14:53:31Z",
  "mood": "mixed",
- "headline": "The dollar holds near a 21-month high in thin pre-Christmas trade, with EUR and NZD weakest ahead of US core PCE and GDP at 15:30 Kiev. Favour short NZD and EUR against CHF and long AUDNZD on pullbacks; leave USD, CAD and gold until after the data.",
+ "headline": "The dollar is firm and NZD is weakest in quiet pre-Christmas trade, with US core PCE and GDP at 15:30 Kiev set to move everything. Favour short NZD and EUR against CHF and long AUDNZD on pullbacks; leave USD, CAD and gold until after the data.",
  "allow": [
   {
    "symbol": "NZDCHF",
@@ -18,14 +18,10 @@
   }
  ],
  "backup": {
-  "symbol": "EURAUD",
-  "dir": "SHORT"
+  "symbol": "GBPNZD",
+  "dir": "LONG"
  },
  "strength": [
-  {
-   "symbol": "EURUSD",
-   "dir": "SHORT"
-  },
   {
    "symbol": "NZDUSD",
    "dir": "SHORT"
@@ -33,13 +29,8 @@
  ],
  "bias": [
   {
-   "symbol": "GBPNZD",
+   "symbol": "EURNZD",
    "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -49,6 +40,11 @@
   },
   {
    "symbol": "AUDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURAUD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -63,11 +59,6 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "NZDJPY",
    "dir": "SHORT",
    "status": "No edge"
@@ -78,12 +69,12 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURUSD",
+   "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "NZDUSD",
+   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -113,12 +104,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "EURCAD",
+   "symbol": "NZDCAD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "NZDCAD",
+   "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -140,7 +131,7 @@
  ],
  "currency_strength": {
   "USD": 2,
-  "EUR": -2,
+  "EUR": -1,
   "GBP": -1,
   "JPY": -1,
   "CHF": 1,
@@ -148,5 +139,16 @@
   "AUD": 0,
   "NZD": -2
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-23T13:15:00Z",
+   "to": "2026-12-23T14:00:00Z",
+   "ccy": "USD"
+  },
+  {
+   "from": "2026-12-23T13:15:00Z",
+   "to": "2026-12-23T14:00:00Z",
+   "ccy": "CAD"
+  }
+ ]
 }
