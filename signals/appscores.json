@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-22T23:59:39Z",
-  "scored_utc": "2026-12-23T00:02:02Z",
+  "signal_generated_utc": "2026-12-23T01:53:40Z",
+  "scored_utc": "2026-12-23T01:55:32Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -153,10 +153,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 55.0,
+      "score": 55.8,
       "recommendation": "WEAK BUY",
       "components": {
-        "technical": 45.4,
+        "technical": 47.6,
         "fundamental": 56.1,
         "sentiment": 87.7,
         "momentum": 35
@@ -188,7 +188,7 @@
       "score": 56.0,
       "recommendation": "WEAK BUY",
       "components": {
-        "technical": 50.2,
+        "technical": 50.3,
         "fundamental": 56.3,
         "sentiment": 79.2,
         "momentum": 40
