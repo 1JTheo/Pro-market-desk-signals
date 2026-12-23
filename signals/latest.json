@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-23T17:55:07Z",
- "valid_until_utc": "2026-12-23T20:55:07Z",
+ "generated_utc": "2026-12-23T19:54:00Z",
+ "valid_until_utc": "2026-12-23T22:54:00Z",
  "mood": "mixed",
- "headline": "The dollar holds near 21-month highs after sticky US inflation kept January Fed hike bets above 80%, though it eased slightly in the last hour. The kiwi stays the weakest major; holiday liquidity is thin.",
+ "headline": "The dollar holds near 21-month highs after core PCE rose to 3.4%, keeping January Fed hike bets above 80%. Sterling and the kiwi are the day's weakest; holiday liquidity is thin and the next real risk is Ueda overnight.",
  "allow": [
   {
    "symbol": "AUDNZD",
@@ -33,23 +33,13 @@
  ],
  "bias": [
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "GBPAUD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
+   "symbol": "EURGBP",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -58,8 +48,8 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURGBP",
-   "dir": "LONG",
+   "symbol": "EURCHF",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -108,11 +98,6 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDCAD",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
    "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "Excluded"
@@ -138,12 +123,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "EURJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "AUDJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -160,8 +145,8 @@
   "JPY": 1,
   "CHF": 1,
   "CAD": 0,
-  "AUD": -1,
-  "NZD": -3
+  "AUD": 0,
+  "NZD": -2
  },
  "blackouts": []
 }
