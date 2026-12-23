@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-23T11:53:31Z",
- "valid_until_utc": "2026-12-23T14:53:31Z",
+ "generated_utc": "2026-12-23T14:01:06Z",
+ "valid_until_utc": "2026-12-23T17:01:06Z",
  "mood": "mixed",
- "headline": "The dollar is firm and NZD is weakest in quiet pre-Christmas trade, with US core PCE and GDP at 15:30 Kiev set to move everything. Favour short NZD and EUR against CHF and long AUDNZD on pullbacks; leave USD, CAD and gold until after the data.",
+ "headline": "US PCE matched forecasts (core 3.4% y/y) and the dollar holds near 21-month highs; NZD stays the weakest major as liquidity thins into Christmas Eve.",
  "allow": [
   {
    "symbol": "NZDCHF",
@@ -54,21 +54,6 @@
    "status": "No edge"
   },
   {
-   "symbol": "CHFJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "Excluded"
@@ -89,12 +74,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "USDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
+   "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -104,28 +89,43 @@
    "status": "Excluded"
   },
   {
+   "symbol": "USDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "NZDCAD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "EURCAD",
+   "symbol": "NZDJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "GBPCAD",
+   "symbol": "GBPJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "AUDCAD",
+   "symbol": "EURJPY",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
    "symbol": "CADJPY",
-   "dir": "LONG",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "SHORT",
    "status": "Excluded"
   }
  ],
@@ -133,22 +133,17 @@
   "USD": 2,
   "EUR": -1,
   "GBP": -1,
-  "JPY": -1,
-  "CHF": 1,
-  "CAD": 1,
-  "AUD": 0,
+  "JPY": 0,
+  "CHF": 0,
+  "CAD": -1,
+  "AUD": -1,
   "NZD": -2
  },
  "blackouts": [
   {
-   "from": "2026-12-23T13:15:00Z",
-   "to": "2026-12-23T14:00:00Z",
+   "from": "2026-12-23T14:45:00Z",
+   "to": "2026-12-23T15:30:00Z",
    "ccy": "USD"
-  },
-  {
-   "from": "2026-12-23T13:15:00Z",
-   "to": "2026-12-23T14:00:00Z",
-   "ccy": "CAD"
   }
  ]
 }
