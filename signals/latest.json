@@ -1,35 +1,35 @@
 {
- "generated_utc": "2026-12-22T19:55:02Z",
- "valid_until_utc": "2026-12-22T22:55:02Z",
+ "generated_utc": "2026-12-22T23:59:39Z",
+ "valid_until_utc": "2026-12-23T02:59:39Z",
  "mood": "risk-off",
- "headline": "FX is flat into the close: the dollar holds near 106.2 ahead of Wednesday's PCE while chip curbs and $85 oil keep tone risk-off. Next session: short EUR and GBP vs AUD and CHF on pullbacks; skip USD and CAD pairs until after 13:30 UTC data.",
+ "headline": "Asia opens quiet: the dollar holds near 106.1 before today's PCE, while chip curbs and $85 oil keep tone risk-off. Favour short EUR and GBP vs CHF and AUD on pullbacks; leave USD and CAD pairs until after 13:30 UTC data.",
  "allow": [
   {
    "symbol": "EURAUD",
    "dir": "SHORT"
   },
   {
-   "symbol": "GBPCHF",
+   "symbol": "EURCHF",
    "dir": "SHORT"
   },
   {
-   "symbol": "EURCHF",
+   "symbol": "GBPCHF",
    "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "GBPAUD",
+  "symbol": "EURNZD",
   "dir": "SHORT"
  },
  "strength": [],
  "bias": [
   {
-   "symbol": "AUDNZD",
-   "dir": "LONG",
+   "symbol": "GBPAUD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
+   "symbol": "GBPNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -40,16 +40,6 @@
   },
   {
    "symbol": "GBPJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -69,7 +59,7 @@
    "status": "Excluded"
   },
   {
-   "symbol": "NZDCAD",
+   "symbol": "USDCAD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -79,13 +69,8 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
-   "dir": "SHORT",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "USDCAD",
-   "dir": "SHORT",
+   "symbol": "NZDUSD",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -103,11 +88,11 @@
   "USD": 0,
   "EUR": -1,
   "GBP": -1,
-  "JPY": 1,
+  "JPY": 0,
   "CHF": 1,
   "CAD": 1,
   "AUD": 1,
-  "NZD": 0
+  "NZD": 1
  },
  "blackouts": []
 }
