@@ -1,40 +1,39 @@
 {
- "generated_utc": "2026-12-23T14:01:06Z",
- "valid_until_utc": "2026-12-23T17:01:06Z",
+ "generated_utc": "2026-12-23T15:55:26Z",
+ "valid_until_utc": "2026-12-23T18:55:26Z",
  "mood": "mixed",
- "headline": "US PCE matched forecasts (core 3.4% y/y) and the dollar holds near 21-month highs; NZD stays the weakest major as liquidity thins into Christmas Eve.",
+ "headline": "The dollar holds near 21-month highs after sticky US inflation kept January Fed hike bets near 85%. The kiwi sits at a 17-year low and sterling near a 20-month low; pre-Christmas liquidity is thinning fast.",
  "allow": [
   {
    "symbol": "NZDCHF",
    "dir": "SHORT"
   },
   {
-   "symbol": "AUDNZD",
-   "dir": "LONG"
+   "symbol": "GBPCHF",
+   "dir": "SHORT"
   },
   {
-   "symbol": "EURCHF",
-   "dir": "SHORT"
+   "symbol": "AUDNZD",
+   "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "GBPNZD",
+  "symbol": "EURNZD",
   "dir": "LONG"
  },
  "strength": [
   {
    "symbol": "NZDUSD",
    "dir": "SHORT"
+  },
+  {
+   "symbol": "GBPUSD",
+   "dir": "SHORT"
   }
  ],
  "bias": [
   {
-   "symbol": "EURNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCHF",
+   "symbol": "EURCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -44,8 +43,8 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
+   "symbol": "GBPNZD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -54,17 +53,27 @@
    "status": "No edge"
   },
   {
+   "symbol": "EURAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "EURUSD",
+   "symbol": "GBPUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "GBPUSD",
+   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -79,7 +88,7 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -89,13 +98,33 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "NZDCAD",
+   "symbol": "GBPCAD",
    "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -109,12 +138,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "AUDJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "EURJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -122,28 +151,17 @@
    "symbol": "CADJPY",
    "dir": "SHORT",
    "status": "Excluded"
-  },
-  {
-   "symbol": "CADCHF",
-   "dir": "SHORT",
-   "status": "Excluded"
   }
  ],
  "currency_strength": {
-  "USD": 2,
+  "USD": 3,
   "EUR": -1,
-  "GBP": -1,
-  "JPY": 0,
-  "CHF": 0,
-  "CAD": -1,
+  "GBP": -2,
+  "JPY": 1,
+  "CHF": 1,
+  "CAD": 0,
   "AUD": -1,
-  "NZD": -2
+  "NZD": -3
  },
- "blackouts": [
-  {
-   "from": "2026-12-23T14:45:00Z",
-   "to": "2026-12-23T15:30:00Z",
-   "ccy": "USD"
-  }
- ]
+ "blackouts": []
 }
