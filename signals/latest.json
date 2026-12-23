@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-23T05:54:02Z",
- "valid_until_utc": "2026-12-23T08:54:02Z",
+ "generated_utc": "2026-12-23T07:55:17Z",
+ "valid_until_utc": "2026-12-23T10:55:17Z",
  "mood": "mixed",
- "headline": "The dollar firms across the board in thin pre-Christmas trade, with NZD weakest near 0.537, ahead of US core PCE and GDP at 15:30 Kiev. Favour short NZD and short EUR against CHF and AUD on pullbacks; leave USD and CAD pairs until after the data.",
+ "headline": "The dollar holds near a 21-month high in thin pre-Christmas trade, with NZD weakest near 0.537, ahead of US core PCE and GDP at 15:30 Kiev. Favour short NZD and short EUR against CHF on pullbacks; leave USD, CAD and gold until after the data.",
  "allow": [
   {
    "symbol": "NZDCHF",
@@ -29,8 +29,23 @@
  ],
  "bias": [
   {
+   "symbol": "GBPNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "CHFJPY",
    "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCHF",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -44,33 +59,18 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "EURJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "AUDCHF",
+   "symbol": "NZDJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "AUDJPY",
    "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDJPY",
-   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -94,12 +94,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "USDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
+   "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
