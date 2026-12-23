@@ -1,9 +1,13 @@
 {
- "generated_utc": "2026-12-23T15:55:26Z",
- "valid_until_utc": "2026-12-23T18:55:26Z",
+ "generated_utc": "2026-12-23T17:55:07Z",
+ "valid_until_utc": "2026-12-23T20:55:07Z",
  "mood": "mixed",
- "headline": "The dollar holds near 21-month highs after sticky US inflation kept January Fed hike bets near 85%. The kiwi sits at a 17-year low and sterling near a 20-month low; pre-Christmas liquidity is thinning fast.",
+ "headline": "The dollar holds near 21-month highs after sticky US inflation kept January Fed hike bets above 80%, though it eased slightly in the last hour. The kiwi stays the weakest major; holiday liquidity is thin.",
  "allow": [
+  {
+   "symbol": "AUDNZD",
+   "dir": "LONG"
+  },
   {
    "symbol": "NZDCHF",
    "dir": "SHORT"
@@ -11,10 +15,6 @@
   {
    "symbol": "GBPCHF",
    "dir": "SHORT"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "LONG"
   }
  ],
  "backup": {
@@ -33,22 +33,22 @@
  ],
  "bias": [
   {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "GBPNZD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "GBPAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -154,7 +154,7 @@
   }
  ],
  "currency_strength": {
-  "USD": 3,
+  "USD": 2,
   "EUR": -1,
   "GBP": -2,
   "JPY": 1,
