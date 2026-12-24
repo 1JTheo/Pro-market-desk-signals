@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-24T11:54:03Z",
-  "scored_utc": "2026-12-24T11:57:07Z",
+  "signal_generated_utc": "2026-12-24T13:54:11Z",
+  "scored_utc": "2026-12-24T13:57:10Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -138,13 +138,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 44.9,
+      "score": 44.4,
       "recommendation": "WEAK SELL",
       "components": {
         "technical": 48.7,
         "fundamental": 41.8,
         "sentiment": 47.8,
-        "momentum": 40
+        "momentum": 35
       },
       "cot": "EUR: speculators net short 83,079 contracts (-16% of their positions), COT index 22/100, 4-week change +12,015. NZD: speculators net short 45,021 contracts (-48% of their positions), COT index 27/100, 4-week change +13,737. Positioning favours NZD by 4 points. CFTC report as of 21 Dec 2026"
     },
@@ -170,13 +170,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 61.8,
+      "score": 60.8,
       "recommendation": "BUY",
       "components": {
         "technical": 53.8,
         "fundamental": 70.5,
         "sentiment": 65.2,
-        "momentum": 50
+        "momentum": 40
       },
       "cot": "USD (US dollar index): speculators net long 18,371 contracts (+39% of their positions), COT index 86/100, 4-week change +5,869. CHF: speculators net short 21,578 contracts (-50% of their positions), COT index 55/100, 4-week change -13,326. Positioning favours USD by 30 points. CFTC report as of 21 Dec 2026"
     },
@@ -330,10 +330,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 46.0,
+      "score": 46.9,
       "recommendation": "HOLD",
       "components": {
-        "technical": 46.2,
+        "technical": 48.8,
         "fundamental": 41.6,
         "sentiment": 47.8,
         "momentum": 60
