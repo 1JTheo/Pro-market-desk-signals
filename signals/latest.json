@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-23T23:54:00Z",
- "valid_until_utc": "2026-12-24T02:54:00Z",
+ "generated_utc": "2026-12-24T01:53:56Z",
+ "valid_until_utc": "2026-12-24T04:53:56Z",
  "mood": "mixed",
- "headline": "The dollar holds near 21-month highs after hot core PCE and strong Q3 GDP, with January Fed hike odds near 85%. Christmas Eve brings no US data; the only real risk before London is Ueda's speech, so the kiwi short and euro short lead, pullback-only and small.",
+ "headline": "The dollar holds near 21-month highs after hot core PCE, with January Fed hike odds near 85%. Christmas Eve has no US data; Ueda's speech is the only real risk before London, so the kiwi and euro shorts lead, pullback-only and small.",
  "allow": [
   {
    "symbol": "NZDUSD",
@@ -104,6 +104,11 @@
    "status": "No edge"
   },
   {
+   "symbol": "XAUUSD",
+   "dir": "SHORT",
+   "status": "Avoid"
+  },
+  {
    "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Excluded"
@@ -138,7 +143,7 @@
   "USD": 2,
   "EUR": -1,
   "GBP": -1,
-  "JPY": 1,
+  "JPY": 0,
   "CHF": 1,
   "CAD": 0,
   "AUD": 0,
@@ -146,7 +151,7 @@
  },
  "blackouts": [
   {
-   "from": "2026-12-24T02:30:00Z",
+   "from": "2026-12-24T03:15:00Z",
    "to": "2026-12-24T04:30:00Z",
    "ccy": "JPY"
   }
