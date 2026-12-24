@@ -1,15 +1,11 @@
 {
- "generated_utc": "2026-12-24T13:54:11Z",
- "valid_until_utc": "2026-12-24T16:54:11Z",
+ "generated_utc": "2026-12-24T15:53:54Z",
+ "valid_until_utc": "2026-12-24T18:53:54Z",
  "mood": "mixed",
- "headline": "Christmas Eve trade is dead flat: majors moved under 10 pips since midday and no US data is due before the 20:00 early close. The Fed hike edge keeps USD firm; NZDUSD, EURUSD and AUDNZD still lead, pullbacks only, half size.",
+ "headline": "The dollar is slipping into the Christmas Eve close: EURUSD back above 1.0700 and USDCAD down about 45 pips since midday. With two hours of thin US trade left, only NZDUSD short and AUDNZD long stay on, pullbacks only, half size.",
  "allow": [
   {
    "symbol": "NZDUSD",
-   "dir": "SHORT"
-  },
-  {
-   "symbol": "EURUSD",
    "dir": "SHORT"
   },
   {
@@ -18,28 +14,18 @@
   }
  ],
  "backup": {
-  "symbol": "USDCAD",
+  "symbol": "GBPNZD",
   "dir": "LONG"
  },
- "strength": [
-  {
-   "symbol": "NZDUSD",
-   "dir": "SHORT"
-  }
- ],
+ "strength": [],
  "bias": [
   {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
+   "symbol": "EURNZD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "NZDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -49,23 +35,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "USDCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "LONG",
+   "symbol": "EURUSD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -76,6 +52,11 @@
   {
    "symbol": "GBPAUD",
    "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -120,12 +101,12 @@
   }
  ],
  "currency_strength": {
-  "USD": 2,
-  "EUR": -1,
-  "GBP": -1,
+  "USD": 1,
+  "EUR": 0,
+  "GBP": 0,
   "JPY": -1,
   "CHF": 1,
-  "CAD": -1,
+  "CAD": 0,
   "AUD": 1,
   "NZD": -2
  },
