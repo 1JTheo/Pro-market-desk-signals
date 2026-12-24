@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-24T07:54:07Z",
-  "scored_utc": "2026-12-24T07:56:46Z",
+  "signal_generated_utc": "2026-12-24T09:54:23Z",
+  "scored_utc": "2026-12-24T09:56:10Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -74,13 +74,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 47.6,
+      "score": 46.1,
       "recommendation": "HOLD",
       "components": {
         "technical": 48.7,
         "fundamental": 48.3,
         "sentiment": 51.5,
-        "momentum": 35
+        "momentum": 20
       },
       "cot": "GBP: speculators net short 20,938 contracts (-10% of their positions), COT index 89/100, 4-week change +15,077. USD (US dollar index): speculators net long 18,371 contracts (+39% of their positions), COT index 86/100, 4-week change +5,869. Positioning favours GBP by 3 points. CFTC report as of 21 Dec 2026"
     },
@@ -266,13 +266,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 59.3,
+      "score": 59.8,
       "recommendation": "WEAK BUY",
       "components": {
-        "technical": 62.9,
+        "technical": 61.4,
         "fundamental": 68.9,
         "sentiment": 31.7,
-        "momentum": 50
+        "momentum": 60
       },
       "cot": "CAD: speculators net short 138,684 contracts (-62% of their positions), COT index 19/100, 4-week change -73,589. CHF: speculators net short 21,578 contracts (-50% of their positions), COT index 55/100, 4-week change -13,326. Positioning favours CHF by 37 points. CFTC report as of 21 Dec 2026"
     },
@@ -282,10 +282,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 39.3,
+      "score": 38.4,
       "recommendation": "SELL",
       "components": {
-        "technical": 45.0,
+        "technical": 42.5,
         "fundamental": 40.1,
         "sentiment": 16.5,
         "momentum": 50
