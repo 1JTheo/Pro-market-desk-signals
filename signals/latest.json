@@ -1,24 +1,27 @@
 {
- "generated_utc": "2026-12-24T15:53:54Z",
- "valid_until_utc": "2026-12-24T18:53:54Z",
+ "generated_utc": "2026-12-24T17:53:50Z",
+ "valid_until_utc": "2026-12-24T20:53:50Z",
  "mood": "mixed",
- "headline": "The dollar is slipping into the Christmas Eve close: EURUSD back above 1.0700 and USDCAD down about 45 pips since midday. With two hours of thin US trade left, only NZDUSD short and AUDNZD long stay on, pullbacks only, half size.",
- "allow": [
+ "headline": "The dollar is flat-to-soft as US stocks head into the 20:00 early close; liquidity is draining. Stand aside tonight: no new trades, with Tokyo CPI at 01:30 and Christmas closures next.",
+ "allow": [],
+ "backup": null,
+ "strength": [],
+ "bias": [
   {
    "symbol": "NZDUSD",
-   "dir": "SHORT"
+   "dir": "SHORT",
+   "status": "Avoid"
   },
   {
    "symbol": "AUDNZD",
-   "dir": "LONG"
-  }
- ],
- "backup": {
-  "symbol": "GBPNZD",
-  "dir": "LONG"
- },
- "strength": [],
- "bias": [
+   "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
   {
    "symbol": "EURNZD",
    "dir": "LONG",
@@ -45,6 +48,11 @@
    "status": "No edge"
   },
   {
+   "symbol": "AUDCAD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "EURAUD",
    "dir": "SHORT",
    "status": "No edge"
@@ -52,11 +60,6 @@
   {
    "symbol": "GBPAUD",
    "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -106,7 +109,7 @@
   "GBP": 0,
   "JPY": -1,
   "CHF": 1,
-  "CAD": 0,
+  "CAD": -1,
   "AUD": 1,
   "NZD": -2
  },
