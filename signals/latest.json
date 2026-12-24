@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-24T05:54:41Z",
- "valid_until_utc": "2026-12-24T08:54:41Z",
+ "generated_utc": "2026-12-24T07:54:07Z",
+ "valid_until_utc": "2026-12-24T10:54:07Z",
  "mood": "mixed",
- "headline": "Ueda passed with no hike timing; the dollar stays firm on hot core PCE and 5% yields. NZDUSD, EURUSD and AUDNZD lead, pullback-only and half size in Christmas Eve liquidity.",
+ "headline": "Christmas Eve is quiet: no US data today, since jobless claims came out Wednesday at 181k. The dollar is steady near 106.25 on 86% odds of a January Fed hike. NZDUSD, EURUSD and AUDNZD still lead, but trade pullbacks only and at half size.",
  "allow": [
   {
    "symbol": "NZDUSD",
@@ -64,26 +64,6 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "AUDCAD",
    "dir": "LONG",
    "status": "No edge"
@@ -99,6 +79,21 @@
    "status": "No edge"
   },
   {
+   "symbol": "EURCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "XAUUSD",
    "dir": "LONG",
    "status": "Avoid"
@@ -106,22 +101,22 @@
   {
    "symbol": "USDJPY",
    "dir": "LONG",
-   "status": "Avoid"
+   "status": "Excluded"
   },
   {
    "symbol": "NZDJPY",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "Excluded"
   },
   {
    "symbol": "CHFJPY",
    "dir": "LONG",
-   "status": "Avoid"
+   "status": "Excluded"
   },
   {
    "symbol": "AUDJPY",
    "dir": "LONG",
-   "status": "Avoid"
+   "status": "Excluded"
   }
  ],
  "currency_strength": {
@@ -131,7 +126,7 @@
   "JPY": -1,
   "CHF": 1,
   "CAD": -1,
-  "AUD": 0,
+  "AUD": 1,
   "NZD": -2
  },
  "blackouts": []
