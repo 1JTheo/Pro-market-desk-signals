@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-24T01:53:56Z",
- "valid_until_utc": "2026-12-24T04:53:56Z",
+ "generated_utc": "2026-12-24T03:53:57Z",
+ "valid_until_utc": "2026-12-24T06:53:57Z",
  "mood": "mixed",
- "headline": "The dollar holds near 21-month highs after hot core PCE, with January Fed hike odds near 85%. Christmas Eve has no US data; Ueda's speech is the only real risk before London, so the kiwi and euro shorts lead, pullback-only and small.",
+ "headline": "The dollar holds near 21-month highs on hot core PCE and 5% US yields, while the kiwi sits near an 18-year low. Christmas Eve brings no US data; Ueda's speech is the only real risk, so NZDUSD, EURUSD and AUDNZD lead, pullback-only and half size.",
  "allow": [
   {
    "symbol": "NZDUSD",
@@ -18,8 +18,8 @@
   }
  ],
  "backup": {
-  "symbol": "NZDCHF",
-  "dir": "SHORT"
+  "symbol": "USDCAD",
+  "dir": "LONG"
  },
  "strength": [
   {
@@ -29,17 +29,22 @@
  ],
  "bias": [
   {
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "GBPUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
+   "symbol": "AUDUSD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "AUDUSD",
+   "symbol": "NZDCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -54,13 +59,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "NZDCAD",
-   "dir": "SHORT",
+   "symbol": "USDCHF",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG",
+   "symbol": "CADCHF",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -74,23 +79,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "CADCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "AUDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
+   "symbol": "AUDCAD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -105,7 +100,7 @@
   },
   {
    "symbol": "XAUUSD",
-   "dir": "SHORT",
+   "dir": "LONG",
    "status": "Avoid"
   },
   {
@@ -129,13 +124,13 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "CADJPY",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "CADJPY",
-   "dir": "SHORT",
+   "symbol": "CHFJPY",
+   "dir": "LONG",
    "status": "Excluded"
   }
  ],
@@ -145,7 +140,7 @@
   "GBP": -1,
   "JPY": 0,
   "CHF": 1,
-  "CAD": 0,
+  "CAD": -1,
   "AUD": 0,
   "NZD": -2
  },
