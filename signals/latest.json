@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-25T01:53:43Z",
- "valid_until_utc": "2026-12-25T04:53:43Z",
+ "generated_utc": "2026-12-25T03:54:16Z",
+ "valid_until_utc": "2026-12-25T06:54:16Z",
  "mood": "mixed",
- "headline": "Christmas Day: only Tokyo trades and FX is frozen. Nikkei opened 0.2% lower after Tokyo core CPI hit 3.1% (3.2% expected); USDJPY holds just under 162. Stand aside: no new trades.",
+ "headline": "Christmas Day: London, New York, Sydney and Zurich are shut and FX is frozen. Tokyo core CPI came in at 3.1% (3.2% expected); USDJPY sits just under 162. Stand aside: no new trades.",
  "allow": [],
  "backup": null,
  "strength": [],
@@ -13,73 +13,73 @@
    "status": "Avoid"
   },
   {
+   "symbol": "GBPNZD",
+   "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
    "symbol": "AUDNZD",
    "dir": "LONG",
    "status": "Avoid"
   },
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "NZDCHF",
    "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "USDCAD",
-   "dir": "LONG",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
    "symbol": "EURUSD",
    "dir": "SHORT",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
-   "symbol": "AUDCAD",
+   "symbol": "USDCAD",
    "dir": "LONG",
-   "status": "No edge"
+   "status": "Avoid"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "Avoid"
   },
   {
    "symbol": "EURAUD",
    "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "SHORT",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
    "symbol": "EURCHF",
    "dir": "SHORT",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
-   "symbol": "GBPCHF",
-   "dir": "SHORT",
-   "status": "No edge"
+   "symbol": "GBPCAD",
+   "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "LONG",
+   "status": "Avoid"
   },
   {
    "symbol": "CADCHF",
    "dir": "SHORT",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
    "symbol": "XAUUSD",
    "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
    "status": "Avoid"
   },
   {
@@ -88,8 +88,13 @@
    "status": "Excluded"
   },
   {
-   "symbol": "NZDJPY",
-   "dir": "SHORT",
+   "symbol": "GBPJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -98,15 +103,15 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
+   "symbol": "NZDJPY",
+   "dir": "SHORT",
    "status": "Excluded"
   }
  ],
  "currency_strength": {
   "USD": 1,
-  "EUR": 0,
-  "GBP": 0,
+  "EUR": -1,
+  "GBP": 1,
   "JPY": -1,
   "CHF": 1,
   "CAD": -1,
