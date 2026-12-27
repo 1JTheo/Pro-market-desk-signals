@@ -1,114 +1,110 @@
 {
- "generated_utc": "2026-12-25T19:52:33Z",
- "valid_until_utc": "2026-12-25T22:52:33Z",
+ "generated_utc": "2026-12-27T23:55:37Z",
+ "valid_until_utc": "2026-12-28T02:55:37Z",
  "mood": "mixed",
- "headline": "Christmas evening: London and New York stay shut and FX is flat. USDJPY holds near 161.80 under the 162 cap. Stand aside until markets reopen Sunday night.",
- "allow": [],
- "backup": null,
- "strength": [],
- "bias": [
-  {
-   "symbol": "AUDNZD",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "NZDUSD",
-   "dir": "SHORT",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "Avoid"
-  },
+ "headline": "Holiday-thin Asia open with UK closed: the dollar keeps its yield edge (US 10y ~5.0%, January Fed hike ~85% priced) while the yen sits near 162 and faces BoJ opinions and Japan data at the open. Trade small; stand aside on JPY pairs today.",
+ "allow": [
   {
    "symbol": "EURUSD",
-   "dir": "SHORT",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
-   "status": "Avoid"
+   "dir": "SHORT"
   },
   {
    "symbol": "USDCAD",
-   "dir": "LONG",
-   "status": "Avoid"
+   "dir": "LONG"
   },
   {
-   "symbol": "XAUUSD",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
+   "symbol": "AUDNZD",
+   "dir": "SHORT"
+  }
+ ],
+ "backup": {
+  "symbol": "GBPUSD",
+  "dir": "SHORT"
+ },
+ "strength": [
   {
-   "symbol": "EURGBP",
+   "symbol": "USDJPY",
+   "dir": "LONG"
+  }
+ ],
+ "bias": [
+  {
+   "symbol": "NZDUSD",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
-   "dir": "LONG",
-   "status": "Avoid"
+   "symbol": "AUDUSD",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
    "symbol": "EURCHF",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
    "symbol": "GBPAUD",
    "dir": "SHORT",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
-   "status": "Avoid"
+   "status": "No edge"
   },
   {
    "symbol": "GBPCAD",
-   "dir": "LONG",
-   "status": "Avoid"
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
    "symbol": "AUDCHF",
-   "dir": "LONG",
-   "status": "Avoid"
-  },
-  {
-   "symbol": "NZDCAD",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "No edge"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG",
-   "status": "Avoid"
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
    "symbol": "CADCHF",
    "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "XAUUSD",
+   "dir": "SHORT",
    "status": "Avoid"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "EURJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -118,8 +114,18 @@
    "status": "Excluded"
   },
   {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "NZDJPY",
-   "dir": "SHORT",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "CADJPY",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -129,14 +135,20 @@
   }
  ],
  "currency_strength": {
-  "USD": 1,
+  "USD": 2,
   "EUR": -1,
-  "GBP": 0,
-  "JPY": -1,
-  "CHF": 0,
-  "CAD": -1,
-  "AUD": 1,
-  "NZD": -2
+  "GBP": -1,
+  "JPY": -2,
+  "CHF": 1,
+  "CAD": 0,
+  "AUD": 0,
+  "NZD": 0
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-27T23:35:00Z",
+   "to": "2026-12-28T00:20:00Z",
+   "ccy": "JPY"
+  }
+ ]
 }
