@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-28T07:55:34Z",
- "valid_until_utc": "2026-12-28T10:55:34Z",
+ "generated_utc": "2026-12-28T09:54:18Z",
+ "valid_until_utc": "2026-12-28T12:54:18Z",
  "mood": "mixed",
- "headline": "Thin holiday Monday: the dollar holds near a 21-month high on Fed hike bets while USDJPY sits at 162.5, right on the intervention line. Sell EUR and NZD rallies against USD; leave JPY alone.",
+ "headline": "Thin holiday Monday: the dollar stays firm on Fed hike bets and USDJPY has pushed to 162.85, deeper into intervention territory. Keep selling EUR and NZD rallies against USD; leave JPY alone.",
  "allow": [
   {
    "symbol": "EURUSD",
@@ -79,11 +79,6 @@
    "status": "No edge"
   },
   {
-   "symbol": "CADCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "Avoid"
@@ -129,7 +124,7 @@
   "EUR": -1,
   "GBP": -1,
   "JPY": -2,
-  "CHF": 1,
+  "CHF": 0,
   "CAD": 0,
   "AUD": -1,
   "NZD": -1
