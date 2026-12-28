@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-28T05:53:33Z",
- "valid_until_utc": "2026-12-28T08:53:33Z",
+ "generated_utc": "2026-12-28T07:55:34Z",
+ "valid_until_utc": "2026-12-28T10:55:34Z",
  "mood": "mixed",
- "headline": "Holiday-thin Monday with the dollar near a 21-month high on Fed hike bets and the yen pinned near the 162 intervention line. Sell EUR and NZD rallies against USD; leave JPY alone.",
+ "headline": "Thin holiday Monday: the dollar holds near a 21-month high on Fed hike bets while USDJPY sits at 162.5, right on the intervention line. Sell EUR and NZD rallies against USD; leave JPY alone.",
  "allow": [
   {
    "symbol": "EURUSD",
@@ -34,6 +34,11 @@
    "status": "No edge"
   },
   {
+   "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "NZDCHF",
    "dir": "SHORT",
    "status": "No edge"
@@ -44,12 +49,17 @@
    "status": "No edge"
   },
   {
+   "symbol": "GBPCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "EURCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "GBPCHF",
+   "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -64,17 +74,12 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
+   "symbol": "GBPCAD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCAD",
+   "symbol": "CADCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
