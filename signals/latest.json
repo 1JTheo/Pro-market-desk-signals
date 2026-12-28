@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-28T15:54:59Z",
- "valid_until_utc": "2026-12-28T18:54:59Z",
+ "generated_utc": "2026-12-28T17:55:18Z",
+ "valid_until_utc": "2026-12-28T20:55:18Z",
  "mood": "risk-off",
- "headline": "A US strike on Cuba and new US curbs on AI chips for China push US futures down and the VIX up in thin holiday trade. The dollar stays bid on Fed hike bets: sell EUR and AUD on rallies, buy USDCHF on dips, and leave yen crosses alone near 162.6.",
+ "headline": "A US strike on Cuba, a tanker hit near Hormuz and the China AI-chip law keep US stocks lower and the dollar bid in thin holiday trade. Sell EURUSD and NZDUSD on rallies, buy USDCHF on dips, and leave yen pairs alone near the 162-163 intervention zone.",
  "allow": [
   {
    "symbol": "EURUSD",
@@ -13,13 +13,13 @@
    "dir": "LONG"
   },
   {
-   "symbol": "AUDUSD",
+   "symbol": "NZDUSD",
    "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "NZDUSD",
-  "dir": "SHORT"
+  "symbol": "USDCAD",
+  "dir": "LONG"
  },
  "strength": [
   {
@@ -29,12 +29,17 @@
  ],
  "bias": [
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
+   "symbol": "AUDUSD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -44,12 +49,22 @@
    "status": "Avoid"
   },
   {
-   "symbol": "XAUUSD",
+   "symbol": "EURGBP",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURGBP",
+   "symbol": "GBPNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURAUD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -64,28 +79,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "CADCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "NZDCAD",
    "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -126,7 +126,7 @@
   "JPY": -2,
   "CHF": -1,
   "CAD": 0,
-  "AUD": -1,
+  "AUD": 0,
   "NZD": -1
  },
  "blackouts": []
