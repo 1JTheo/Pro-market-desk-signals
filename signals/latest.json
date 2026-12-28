@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-28T11:55:12Z",
- "valid_until_utc": "2026-12-28T14:55:12Z",
- "mood": "mixed",
- "headline": "Thin holiday Monday with London, Toronto and Sydney shut: the dollar stays bid on Fed hike bets and USDJPY holds near 162.6, inside intervention territory. Keep selling EUR and NZD rallies against USD; leave JPY crosses alone.",
+ "generated_utc": "2026-12-28T13:55:35Z",
+ "valid_until_utc": "2026-12-28T16:55:35Z",
+ "mood": "risk-off",
+ "headline": "A US strike on Cuba and new AI-chip curbs push US futures lower into a thin holiday session; the dollar is up against all majors since Friday. Keep selling EUR and NZD rallies, buy USDCHF on dips, and leave JPY crosses alone near 162.6.",
  "allow": [
   {
    "symbol": "EURUSD",
@@ -13,13 +13,13 @@
    "dir": "SHORT"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "USDCHF",
    "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "AUDUSD",
-  "dir": "SHORT"
+  "symbol": "USDCAD",
+  "dir": "LONG"
  },
  "strength": [
   {
@@ -29,13 +29,13 @@
  ],
  "bias": [
   {
-   "symbol": "GBPUSD",
+   "symbol": "AUDUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG",
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -47,6 +47,11 @@
    "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Avoid"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
    "symbol": "EURCAD",
@@ -64,33 +69,23 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "GBPCHF",
-   "dir": "SHORT",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
+   "symbol": "CADCHF",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
+   "symbol": "GBPAUD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
@@ -99,12 +94,12 @@
    "status": "Avoid"
   },
   {
-   "symbol": "EURJPY",
+   "symbol": "GBPJPY",
    "dir": "LONG",
    "status": "Avoid"
   },
   {
-   "symbol": "GBPJPY",
+   "symbol": "EURJPY",
    "dir": "LONG",
    "status": "Avoid"
   },
@@ -127,9 +122,9 @@
  "currency_strength": {
   "USD": 2,
   "EUR": -1,
-  "GBP": -1,
+  "GBP": 0,
   "JPY": -2,
-  "CHF": 0,
+  "CHF": -1,
   "CAD": 0,
   "AUD": -1,
   "NZD": -1
