@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-28T09:54:18Z",
- "valid_until_utc": "2026-12-28T12:54:18Z",
+ "generated_utc": "2026-12-28T11:55:12Z",
+ "valid_until_utc": "2026-12-28T14:55:12Z",
  "mood": "mixed",
- "headline": "Thin holiday Monday: the dollar stays firm on Fed hike bets and USDJPY has pushed to 162.85, deeper into intervention territory. Keep selling EUR and NZD rallies against USD; leave JPY alone.",
+ "headline": "Thin holiday Monday with London, Toronto and Sydney shut: the dollar stays bid on Fed hike bets and USDJPY holds near 162.6, inside intervention territory. Keep selling EUR and NZD rallies against USD; leave JPY crosses alone.",
  "allow": [
   {
    "symbol": "EURUSD",
@@ -39,24 +39,14 @@
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
+   "symbol": "XAUUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Avoid"
   },
   {
    "symbol": "EURCAD",
@@ -79,44 +69,59 @@
    "status": "No edge"
   },
   {
-   "symbol": "XAUUSD",
+   "symbol": "EURGBP",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "No edge"
   },
   {
-   "symbol": "USDJPY",
-   "dir": "LONG",
-   "status": "Excluded"
+   "symbol": "EURCHF",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
-   "symbol": "EURJPY",
-   "dir": "LONG",
-   "status": "Excluded"
+   "symbol": "GBPCHF",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
-   "symbol": "GBPJPY",
-   "dir": "LONG",
-   "status": "Excluded"
+   "symbol": "AUDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
-   "symbol": "CHFJPY",
-   "dir": "LONG",
-   "status": "Excluded"
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
   },
   {
    "symbol": "CADJPY",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "Avoid"
+  },
+  {
+   "symbol": "EURJPY",
+   "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "GBPJPY",
+   "dir": "LONG",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "CHFJPY",
+   "dir": "LONG",
+   "status": "Avoid"
   },
   {
    "symbol": "AUDJPY",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "Avoid"
   },
   {
    "symbol": "NZDJPY",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "Avoid"
   }
  ],
  "currency_strength": {
