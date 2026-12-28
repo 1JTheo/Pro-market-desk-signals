@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-28T01:59:22Z",
- "valid_until_utc": "2026-12-28T04:59:22Z",
- "mood": "mixed",
- "headline": "Asia opens the last week of 2026 a little risk-off: S&P futures -0.4%, Kospi -1.3%, while USDJPY holds near 162 after a split BoJ summary and soft Japan retail sales. The dollar keeps its yield edge; trade small and skip JPY pairs today.",
+ "generated_utc": "2026-12-28T04:00:24Z",
+ "valid_until_utc": "2026-12-28T07:00:24Z",
+ "mood": "risk-off",
+ "headline": "Thin year-end Asia trade leans risk-off: US-China chip tensions push S&P futures -0.3% and Kospi -1.4%, while the dollar holds near a 21-month high. Sell AUD and NZD rallies against USD; leave JPY alone near 162.",
  "allow": [
   {
    "symbol": "EURUSD",
    "dir": "SHORT"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG"
+   "symbol": "NZDUSD",
+   "dir": "SHORT"
   },
   {
-   "symbol": "AUDNZD",
-   "dir": "SHORT"
+   "symbol": "USDCAD",
+   "dir": "LONG"
   }
  ],
  "backup": {
-  "symbol": "GBPUSD",
+  "symbol": "AUDUSD",
   "dir": "SHORT"
  },
  "strength": [
@@ -29,12 +29,17 @@
  ],
  "bias": [
   {
-   "symbol": "NZDUSD",
+   "symbol": "GBPUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "AUDUSD",
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -49,37 +54,27 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURAUD",
+   "symbol": "AUDCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
+   "symbol": "NZDCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "GBPNZD",
-   "dir": "SHORT",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "GBPAUD",
-   "dir": "SHORT",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADCHF",
+   "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -104,12 +99,7 @@
    "status": "Excluded"
   },
   {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "NZDJPY",
+   "symbol": "CHFJPY",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -119,7 +109,12 @@
    "status": "Excluded"
   },
   {
-   "symbol": "CHFJPY",
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "NZDJPY",
    "dir": "LONG",
    "status": "Excluded"
   }
@@ -131,8 +126,8 @@
   "JPY": -2,
   "CHF": 1,
   "CAD": 0,
-  "AUD": 0,
-  "NZD": 0
+  "AUD": -1,
+  "NZD": -1
  },
  "blackouts": []
 }
