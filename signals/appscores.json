@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2026-12-28T04:00:24Z",
-  "scored_utc": "2026-12-28T04:01:59Z",
+  "signal_generated_utc": "2026-12-28T05:53:33Z",
+  "scored_utc": "2026-12-28T05:56:29Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -10,10 +10,10 @@
         "Strength LONG",
         "Bias LONG"
       ],
-      "score": 58.3,
-      "recommendation": "WEAK BUY",
+      "score": 62.2,
+      "recommendation": "BUY",
       "components": {
-        "technical": 47.8,
+        "technical": 59.0,
         "fundamental": 64.1,
         "sentiment": 63.0,
         "momentum": 65
@@ -154,10 +154,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 63.0,
+      "score": 62.5,
       "recommendation": "BUY",
       "components": {
-        "technical": 54.3,
+        "technical": 52.8,
         "fundamental": 75.0,
         "sentiment": 66.7,
         "momentum": 40
@@ -218,10 +218,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 53.5,
+      "score": 53.0,
       "recommendation": "HOLD",
       "components": {
-        "technical": 54.8,
+        "technical": 53.3,
         "fundamental": 46.4,
         "sentiment": 78.7,
         "momentum": 40
@@ -234,13 +234,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 44.8,
+      "score": 44.3,
       "recommendation": "WEAK SELL",
       "components": {
         "technical": 39.9,
         "fundamental": 47.7,
         "sentiment": 51.6,
-        "momentum": 40
+        "momentum": 35
       },
       "cot": "EUR: speculators net short 83,079 contracts (-16% of their positions), COT index 22/100, 4-week change +12,015. CAD: speculators net short 138,684 contracts (-62% of their positions), COT index 19/100, 4-week change -73,589. Positioning favours EUR by 3 points. CFTC report as of 21 Dec 2026"
     },
@@ -250,13 +250,13 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 32.0,
+      "score": 37.4,
       "recommendation": "SELL",
       "components": {
-        "technical": 32.8,
+        "technical": 44.0,
         "fundamental": 40.1,
         "sentiment": 16.5,
-        "momentum": 20
+        "momentum": 35
       },
       "cot": "XAU: speculators net long 169,813 contracts (+63% of their positions), COT index 19/100, 4-week change +18,575. USD (US dollar index): speculators net long 18,371 contracts (+39% of their positions), COT index 86/100, 4-week change +5,869. Positioning favours USD by 67 points. CFTC report as of 21 Dec 2026"
     },
@@ -266,10 +266,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 47.0,
+      "score": 51.0,
       "recommendation": "HOLD",
       "components": {
-        "technical": 37.5,
+        "technical": 48.8,
         "fundamental": 58.1,
         "sentiment": 31.2,
         "momentum": 60
@@ -282,13 +282,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 55.4,
+      "score": 56.8,
       "recommendation": "WEAK BUY",
       "components": {
-        "technical": 40.3,
+        "technical": 41.3,
         "fundamental": 66.6,
         "sentiment": 64.5,
-        "momentum": 50
+        "momentum": 60
       },
       "cot": "GBP: speculators net short 20,938 contracts (-10% of their positions), COT index 89/100, 4-week change +15,077. JPY: speculators net long 17,512 contracts (+6% of their positions), COT index 60/100, 4-week change -73,103. Positioning favours GBP by 29 points. CFTC report as of 21 Dec 2026"
     },
@@ -346,13 +346,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 52.8,
+      "score": 53.3,
       "recommendation": "HOLD",
       "components": {
         "technical": 43.5,
         "fundamental": 66.3,
         "sentiment": 33.5,
-        "momentum": 60
+        "momentum": 65
       },
       "cot": "NZD: speculators net short 45,021 contracts (-48% of their positions), COT index 27/100, 4-week change +13,737. JPY: speculators net long 17,512 contracts (+6% of their positions), COT index 60/100, 4-week change -73,103. Positioning favours JPY by 33 points. CFTC report as of 21 Dec 2026"
     }
