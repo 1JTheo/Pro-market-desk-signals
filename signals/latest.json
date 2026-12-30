@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30T01:54:43Z",
- "valid_until_utc": "2026-12-30T04:54:43Z",
+ "generated_utc": "2026-12-30T03:54:44Z",
+ "valid_until_utc": "2026-12-30T06:54:44Z",
  "mood": "mixed",
- "headline": "The dollar holds near 22-month highs with US 10-year yields at 5.06% before FOMC minutes at 21:00. Leave USD pairs alone; sell EUR and CHF against AUD in thin year-end trade.",
+ "headline": "The dollar sits near a 22-month high with 84% odds of a January Fed hike before FOMC minutes at 19:00 UTC. Leave USD pairs and gold alone; sell EUR and keep AUD over CHF in thin year-end trade.",
  "allow": [
   {
    "symbol": "AUDCHF",
@@ -18,25 +18,16 @@
   }
  ],
  "backup": {
-  "symbol": "GBPCHF",
-  "dir": "LONG"
+  "symbol": "EURCAD",
+  "dir": "SHORT"
  },
  "strength": [
   {
    "symbol": "EURUSD",
    "dir": "SHORT"
-  },
-  {
-   "symbol": "USDCHF",
-   "dir": "LONG"
   }
  ],
  "bias": [
-  {
-   "symbol": "CADCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
   {
    "symbol": "EURGBP",
    "dir": "SHORT",
@@ -48,13 +39,8 @@
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
+   "symbol": "AUDNZD",
    "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -68,13 +54,28 @@
    "status": "No edge"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "NZDCHF",
    "dir": "LONG",
-   "status": "Avoid"
+   "status": "No edge"
   },
   {
-   "symbol": "CHFJPY",
+   "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCHF",
    "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
    "status": "Avoid"
   },
   {
@@ -123,7 +124,7 @@
   "EUR": -2,
   "GBP": -1,
   "JPY": -1,
-  "CHF": -2,
+  "CHF": -1,
   "CAD": -1,
   "AUD": 0,
   "NZD": -1
