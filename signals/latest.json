@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30T16:00:05Z",
- "valid_until_utc": "2026-12-30T19:00:05Z",
+ "generated_utc": "2026-12-30T17:54:08Z",
+ "valid_until_utc": "2026-12-30T20:54:08Z",
  "mood": "mixed",
- "headline": "The dollar holds near a 22-month high before FOMC minutes at 21:00, but a weak Chicago PMI (53.9) took a little off it. The yen and franc lead; sell euro and CAD against them on pullbacks only.",
+ "headline": "The dollar sits near a 22-month high an hour before the FOMC minutes at 21:00. The yen leads and AUD and EUR lag; sell EUR and AUD against yen and franc on pullbacks only, and stay out of USD pairs and gold until the minutes pass.",
  "allow": [
   {
    "symbol": "EURJPY",
@@ -13,28 +13,27 @@
    "dir": "SHORT"
   },
   {
-   "symbol": "CADJPY",
+   "symbol": "AUDJPY",
    "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "CADCHF",
+  "symbol": "GBPJPY",
   "dir": "SHORT"
  },
  "strength": [
   {
    "symbol": "EURUSD",
    "dir": "SHORT"
+  },
+  {
+   "symbol": "AUDUSD",
+   "dir": "SHORT"
   }
  ],
  "bias": [
   {
-   "symbol": "GBPJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDJPY",
+   "symbol": "AUDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -44,32 +43,7 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURNZD",
+   "symbol": "CADJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -79,17 +53,52 @@
    "status": "No edge"
   },
   {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "GBPAUD",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "EURUSD",
+   "symbol": "EURNZD",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
-   "symbol": "GBPUSD",
+   "symbol": "AUDNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CHFJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
@@ -99,17 +108,22 @@
    "status": "Excluded"
   },
   {
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
    "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "USDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
@@ -124,9 +138,9 @@
   "EUR": -2,
   "GBP": -1,
   "JPY": 1,
-  "CHF": 1,
+  "CHF": 0,
   "CAD": -1,
-  "AUD": -1,
+  "AUD": -2,
   "NZD": -1
  },
  "blackouts": [
