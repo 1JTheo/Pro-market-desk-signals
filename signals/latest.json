@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30T05:54:54Z",
- "valid_until_utc": "2026-12-30T08:54:54Z",
- "mood": "risk-off",
- "headline": "The dollar sits at 2026 highs on Fed hike bets and haven demand, while the euro trades at fresh yearly lows. Thin year-end trade; FOMC minutes at 21:00 Kiev are the only big event, so USD pairs are off-limits today.",
+ "generated_utc": "2026-12-30T07:54:57Z",
+ "valid_until_utc": "2026-12-30T10:54:57Z",
+ "mood": "mixed",
+ "headline": "The dollar sits near a 22-month high on Fed hike bets and 10-year yields above 5%, with EUR and GBP at 2026 lows. Holiday liquidity is thin and FOMC minutes at 21:00 Kyiv are the only big event, so trade non-USD crosses on pullbacks only.",
  "allow": [
   {
    "symbol": "EURAUD",
@@ -29,12 +29,12 @@
  ],
  "bias": [
   {
-   "symbol": "EURCAD",
+   "symbol": "EURNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
+   "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -59,6 +59,21 @@
    "status": "No edge"
   },
   {
+   "symbol": "NZDCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDCAD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "GBPCHF",
    "dir": "LONG",
    "status": "No edge"
@@ -69,12 +84,12 @@
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
+   "symbol": "AUDJPY",
    "dir": "LONG",
-   "status": "No edge"
+   "status": "Avoid"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "NZDJPY",
    "dir": "LONG",
    "status": "Avoid"
   },
@@ -127,7 +142,7 @@
   "CHF": -1,
   "CAD": -1,
   "AUD": 1,
-  "NZD": -1
+  "NZD": 0
  },
  "blackouts": []
 }
