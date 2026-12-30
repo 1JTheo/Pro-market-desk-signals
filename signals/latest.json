@@ -1,24 +1,24 @@
 {
- "generated_utc": "2026-12-30T19:55:57Z",
- "valid_until_utc": "2026-12-30T22:55:57Z",
+ "generated_utc": "2026-12-30T23:54:26Z",
+ "valid_until_utc": "2026-12-31T02:54:26Z",
  "mood": "mixed",
- "headline": "The Fed minutes came out hawkish: all members backed the December hike and most said inflation progress has stalled, but the dollar barely moved and holds near a 22-month high. Liquidity is thin before New Year; sell the euro on pullbacks only, and stay out of AUD and NZD before China's PMIs at 03:30.",
+ "headline": "The dollar holds near a 22-month high after hawkish Fed minutes, with EURUSD at 1.0602 and the yen the only currency gaining on it. It is New Year's Eve: sell the euro against JPY and CHF on pullbacks only, and keep out of USD pairs before jobless claims at 15:30 and AUD/NZD before China's PMIs at 03:30.",
  "allow": [
-  {
-   "symbol": "EURUSD",
-   "dir": "SHORT"
-  },
   {
    "symbol": "EURJPY",
    "dir": "SHORT"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG"
+   "symbol": "EURCHF",
+   "dir": "SHORT"
+  },
+  {
+   "symbol": "GBPJPY",
+   "dir": "SHORT"
   }
  ],
  "backup": {
-  "symbol": "GBPJPY",
+  "symbol": "EURCAD",
   "dir": "SHORT"
  },
  "strength": [
@@ -33,37 +33,12 @@
  ],
  "bias": [
   {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "USDCAD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "EURGBP",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "CADJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CHFJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -78,9 +53,34 @@
    "status": "No edge"
   },
   {
+   "symbol": "CHFJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "XAUUSD",
    "dir": "SHORT",
-   "status": "Avoid"
+   "status": "Excluded"
   },
   {
    "symbol": "AUDUSD",
@@ -148,5 +148,11 @@
   "AUD": -2,
   "NZD": -1
  },
- "blackouts": []
+ "blackouts": [
+  {
+   "from": "2026-12-31T01:15:00Z",
+   "to": "2026-12-31T02:00:00Z",
+   "ccy": "AUD"
+  }
+ ]
 }
