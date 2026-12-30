@@ -1,16 +1,16 @@
 {
- "generated_utc": "2026-12-30T03:54:44Z",
- "valid_until_utc": "2026-12-30T06:54:44Z",
- "mood": "mixed",
- "headline": "The dollar sits near a 22-month high with 84% odds of a January Fed hike before FOMC minutes at 19:00 UTC. Leave USD pairs and gold alone; sell EUR and keep AUD over CHF in thin year-end trade.",
+ "generated_utc": "2026-12-30T05:54:54Z",
+ "valid_until_utc": "2026-12-30T08:54:54Z",
+ "mood": "risk-off",
+ "headline": "The dollar sits at 2026 highs on Fed hike bets and haven demand, while the euro trades at fresh yearly lows. Thin year-end trade; FOMC minutes at 21:00 Kiev are the only big event, so USD pairs are off-limits today.",
  "allow": [
-  {
-   "symbol": "AUDCHF",
-   "dir": "LONG"
-  },
   {
    "symbol": "EURAUD",
    "dir": "SHORT"
+  },
+  {
+   "symbol": "AUDCHF",
+   "dir": "LONG"
   },
   {
    "symbol": "EURJPY",
@@ -18,8 +18,8 @@
   }
  ],
  "backup": {
-  "symbol": "EURCAD",
-  "dir": "SHORT"
+  "symbol": "AUDNZD",
+  "dir": "LONG"
  },
  "strength": [
   {
@@ -29,7 +29,7 @@
  ],
  "bias": [
   {
-   "symbol": "EURGBP",
+   "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -39,8 +39,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "AUDNZD",
-   "dir": "LONG",
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -54,7 +59,7 @@
    "status": "No edge"
   },
   {
-   "symbol": "NZDCHF",
+   "symbol": "GBPCHF",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -64,13 +69,8 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPCHF",
+   "symbol": "NZDCHF",
    "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -89,13 +89,13 @@
    "status": "Excluded"
   },
   {
-   "symbol": "GBPUSD",
-   "dir": "SHORT",
+   "symbol": "USDCAD",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
@@ -120,13 +120,13 @@
   }
  ],
  "currency_strength": {
-  "USD": 3,
+  "USD": 2,
   "EUR": -2,
   "GBP": -1,
   "JPY": -1,
   "CHF": -1,
   "CAD": -1,
-  "AUD": 0,
+  "AUD": 1,
   "NZD": -1
  },
  "blackouts": []
