@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-30T07:54:57Z",
- "valid_until_utc": "2026-12-30T10:54:57Z",
+ "generated_utc": "2026-12-30T10:00:28Z",
+ "valid_until_utc": "2026-12-30T13:00:28Z",
  "mood": "mixed",
- "headline": "The dollar sits near a 22-month high on Fed hike bets and 10-year yields above 5%, with EUR and GBP at 2026 lows. Holiday liquidity is thin and FOMC minutes at 21:00 Kyiv are the only big event, so trade non-USD crosses on pullbacks only.",
+ "headline": "The dollar holds near a 22-month high and EUR/USD hit a 21-month low of 1.0607 after a soft Spain CPI. Holiday trade is thin until FOMC minutes at 21:00, so trade non-USD crosses on pullbacks only.",
  "allow": [
   {
    "symbol": "EURAUD",
@@ -84,12 +84,22 @@
    "status": "No edge"
   },
   {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
+   "symbol": "CHFJPY",
+   "dir": "SHORT",
    "status": "Avoid"
   },
   {
-   "symbol": "NZDJPY",
+   "symbol": "GBPJPY",
+   "dir": "SHORT",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "CADJPY",
+   "dir": "SHORT",
+   "status": "Avoid"
+  },
+  {
+   "symbol": "AUDJPY",
    "dir": "LONG",
    "status": "Avoid"
   },
@@ -138,7 +148,7 @@
   "USD": 2,
   "EUR": -2,
   "GBP": -1,
-  "JPY": -1,
+  "JPY": 0,
   "CHF": -1,
   "CAD": -1,
   "AUD": 1,
