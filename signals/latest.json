@@ -1,26 +1,10 @@
 {
- "generated_utc": "2026-12-31T17:54:15Z",
- "valid_until_utc": "2026-12-31T20:54:15Z",
+ "generated_utc": "2026-12-31T19:59:28Z",
+ "valid_until_utc": "2026-12-31T22:59:28Z",
  "mood": "risk-off",
- "headline": "The dollar heads for its best year since 2015 as US 10-year yields hit 5.19%, Brent nears $90 on Iran strike reports and the S&P 500 drops ~1%. Under an hour of usable liquidity left: GBPCHF long, NZDCAD and EURCAD short on pullbacks only, half size.",
- "allow": [
-  {
-   "symbol": "GBPCHF",
-   "dir": "LONG"
-  },
-  {
-   "symbol": "NZDCAD",
-   "dir": "SHORT"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT"
-  }
- ],
- "backup": {
-  "symbol": "AUDNZD",
-  "dir": "LONG"
- },
+ "headline": "The dollar closes 2026 near 107.1 on the DXY, its best year since 2015, with US 10-year yields at 5.19% and Brent up 6% on Iran tension. The US bond market has shut and global markets close for New Year's Day: stand aside, no new trades tonight.",
+ "allow": [],
+ "backup": null,
  "strength": [
   {
    "symbol": "EURUSD",
@@ -28,10 +12,6 @@
   },
   {
    "symbol": "USDJPY",
-   "dir": "LONG"
-  },
-  {
-   "symbol": "USDCHF",
    "dir": "LONG"
   },
   {
@@ -46,12 +26,7 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADCHF",
+   "symbol": "GBPJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -61,7 +36,27 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPJPY",
+   "symbol": "NZDCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -71,12 +66,32 @@
    "status": "No edge"
   },
   {
+   "symbol": "GBPCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "AUDCHF",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "AUDJPY",
+   "symbol": "NZDCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCHF",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CHFJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -101,23 +116,23 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
    "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCAD",
+   "symbol": "USDCHF",
    "dir": "LONG",
    "status": "Excluded"
   },
   {
    "symbol": "GBPUSD",
    "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -136,7 +151,7 @@
   "EUR": -2,
   "GBP": 1,
   "JPY": -2,
-  "CHF": -2,
+  "CHF": -1,
   "CAD": 1,
   "AUD": 0,
   "NZD": -2
