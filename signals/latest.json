@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31T19:59:28Z",
- "valid_until_utc": "2026-12-31T22:59:28Z",
+ "generated_utc": "2026-12-31T23:59:32Z",
+ "valid_until_utc": "2027-01-01T02:59:32Z",
  "mood": "risk-off",
- "headline": "The dollar closes 2026 near 107.1 on the DXY, its best year since 2015, with US 10-year yields at 5.19% and Brent up 6% on Iran tension. The US bond market has shut and global markets close for New Year's Day: stand aside, no new trades tonight.",
+ "headline": "Happy New Year: FX is shut for New Year's Day and the weekend, so stand aside until Monday. The dollar ended 2026 near 107.1 on the DXY, its best year since 2015, with EURUSD at fresh lows and USDJPY near 162.7.",
  "allow": [],
  "backup": null,
  "strength": [
@@ -108,42 +108,42 @@
   {
    "symbol": "EURUSD",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "USDJPY",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "NZDUSD",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "USDCHF",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "GBPUSD",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "USDCAD",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "AUDUSD",
    "dir": "SHORT",
-   "status": "Excluded"
+   "status": "No edge"
   },
   {
    "symbol": "XAUUSD",
    "dir": "LONG",
-   "status": "Excluded"
+   "status": "No edge"
   }
  ],
  "currency_strength": {
