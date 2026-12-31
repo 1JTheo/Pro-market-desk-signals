@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31T13:55:24Z",
- "valid_until_utc": "2026-12-31T16:55:24Z",
+ "generated_utc": "2026-12-31T15:53:33Z",
+ "valid_until_utc": "2026-12-31T18:53:33Z",
  "mood": "risk-off",
- "headline": "The dollar closes 2026 near 22-month highs after hawkish Fed minutes, while Brent jumps 4% on Iran strike talk and stocks slip. Thin holiday trade: favour GBPCHF, AUDNZD and NZDCAD on pullbacks with small size.",
+ "headline": "The dollar ends 2026 near 22-month highs as US 10-year yields hit 5.14% and Brent jumps ~6% on Iran strike reports; stocks slip. Year-end fix and thin liquidity next: favour GBPCHF, AUDNZD and NZDCAD on pullbacks, small size.",
  "allow": [
   {
    "symbol": "GBPCHF",
@@ -29,11 +29,30 @@
   {
    "symbol": "USDCHF",
    "dir": "LONG"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG"
   }
  ],
  "bias": [
   {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
    "symbol": "CADCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADJPY",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -58,37 +77,17 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "NZDCHF",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "CHFJPY",
-   "dir": "SHORT",
+   "symbol": "NZDJPY",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "EURNZD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -103,8 +102,18 @@
    "status": "Excluded"
   },
   {
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "NZDUSD",
    "dir": "SHORT",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
+   "dir": "LONG",
    "status": "Excluded"
   },
   {
@@ -118,16 +127,6 @@
    "status": "Excluded"
   },
   {
-   "symbol": "USDJPY",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
-   "symbol": "USDCAD",
-   "dir": "LONG",
-   "status": "Excluded"
-  },
-  {
    "symbol": "XAUUSD",
    "dir": "LONG",
    "status": "Excluded"
@@ -137,17 +136,11 @@
   "USD": 2,
   "EUR": -2,
   "GBP": 1,
-  "JPY": -1,
+  "JPY": -2,
   "CHF": -2,
   "CAD": 1,
   "AUD": 1,
   "NZD": -1
  },
- "blackouts": [
-  {
-   "from": "2026-12-31T13:15:00Z",
-   "to": "2026-12-31T14:00:00Z",
-   "ccy": "USD"
-  }
- ]
+ "blackouts": []
 }
