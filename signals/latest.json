@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31T11:54:06Z",
- "valid_until_utc": "2026-12-31T14:54:06Z",
+ "generated_utc": "2026-12-31T13:55:24Z",
+ "valid_until_utc": "2026-12-31T16:55:24Z",
  "mood": "risk-off",
- "headline": "The dollar holds near 22-month highs as US yields sit at 5.15% and oil jumps 4-5% on Iran strike reports. GBP and AUD lead, CHF and NZD lag: favour GBPCHF, AUDNZD and NZDCAD on pullbacks and leave USD pairs alone around jobless claims at 15:30.",
+ "headline": "The dollar closes 2026 near 22-month highs after hawkish Fed minutes, while Brent jumps 4% on Iran strike talk and stocks slip. Thin holiday trade: favour GBPCHF, AUDNZD and NZDCAD on pullbacks with small size.",
  "allow": [
   {
    "symbol": "GBPCHF",
@@ -23,12 +23,12 @@
  },
  "strength": [
   {
-   "symbol": "USDCHF",
-   "dir": "LONG"
+   "symbol": "EURUSD",
+   "dir": "SHORT"
   },
   {
-   "symbol": "NZDUSD",
-   "dir": "SHORT"
+   "symbol": "USDCHF",
+   "dir": "LONG"
   }
  ],
  "bias": [
@@ -48,23 +48,13 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "EURAUD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "LONG",
+   "symbol": "EURCAD",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
@@ -83,12 +73,17 @@
    "status": "No edge"
   },
   {
-   "symbol": "NZDJPY",
-   "dir": "SHORT",
+   "symbol": "NZDCHF",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "CHFJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -103,30 +98,50 @@
    "status": "Excluded"
   },
   {
+   "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
    "symbol": "NZDUSD",
    "dir": "SHORT",
    "status": "Excluded"
   },
   {
-   "symbol": "USDCHF",
-   "dir": "LONG",
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
    "status": "Excluded"
   },
   {
    "symbol": "AUDUSD",
    "dir": "SHORT",
    "status": "Excluded"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "USDCAD",
+   "dir": "LONG",
+   "status": "Excluded"
+  },
+  {
+   "symbol": "XAUUSD",
+   "dir": "LONG",
+   "status": "Excluded"
   }
  ],
  "currency_strength": {
   "USD": 2,
-  "EUR": -1,
+  "EUR": -2,
   "GBP": 1,
-  "JPY": 0,
+  "JPY": -1,
   "CHF": -2,
   "CAD": 1,
   "AUD": 1,
-  "NZD": -2
+  "NZD": -1
  },
  "blackouts": [
   {
