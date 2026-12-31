@@ -1,8 +1,8 @@
 {
- "generated_utc": "2026-12-31T01:54:49Z",
- "valid_until_utc": "2026-12-31T04:54:49Z",
+ "generated_utc": "2026-12-31T03:54:50Z",
+ "valid_until_utc": "2026-12-31T06:54:50Z",
  "mood": "risk-off",
- "headline": "The dollar and yen lead into New Year's Eve after hawkish Fed minutes, while the euro sits at a yearly low near 1.0598 and AUD is under 0.65. Sell EUR and AUD against JPY and CHF on pullbacks only, and keep out of USD pairs before jobless claims at 15:30.",
+ "headline": "The dollar holds near 22-month highs after hawkish Fed minutes, with EUR/USD at a yearly low near 1.0595 and AUD/USD just under 0.65. New Year's Eve liquidity is thin and Tokyo is shut, so sell EUR and AUD against JPY and CHF on pullbacks only and leave USD pairs alone before jobless claims at 15:30.",
  "allow": [
   {
    "symbol": "EURJPY",
@@ -18,7 +18,7 @@
   }
  ],
  "backup": {
-  "symbol": "GBPJPY",
+  "symbol": "AUDCHF",
   "dir": "SHORT"
  },
  "strength": [
@@ -29,39 +29,21 @@
   {
    "symbol": "AUDUSD",
    "dir": "SHORT"
-  },
-  {
-   "symbol": "EURJPY",
-   "dir": "SHORT"
-  },
-  {
-   "symbol": "AUDJPY",
-   "dir": "SHORT"
   }
  ],
  "bias": [
+  {
+   "symbol": "GBPJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
   {
    "symbol": "EURCAD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "AUDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "AUDCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADJPY",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CHFJPY",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -81,17 +63,12 @@
    "status": "No edge"
   },
   {
-   "symbol": "GBPCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "NZDCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "NZDCAD",
+   "symbol": "AUDNZD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -106,7 +83,12 @@
    "status": "No edge"
   },
   {
-   "symbol": "AUDNZD",
+   "symbol": "CADJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADCHF",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -150,9 +132,9 @@
   "USD": 2,
   "EUR": -2,
   "GBP": -1,
-  "JPY": 2,
-  "CHF": 0,
-  "CAD": 0,
+  "JPY": 1,
+  "CHF": 1,
+  "CAD": -1,
   "AUD": -2,
   "NZD": -1
  },
