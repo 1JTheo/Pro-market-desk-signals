@@ -1,8 +1,8 @@
 {
- "generated_utc": "2027-01-01T05:54:30Z",
- "valid_until_utc": "2027-01-01T08:54:30Z",
+ "generated_utc": "2027-01-01T07:54:53Z",
+ "valid_until_utc": "2027-01-01T10:54:53Z",
  "mood": "risk-off",
- "headline": "FX is closed for New Year's Day and the weekend, so stand aside until Monday. Oil above $90 on Iran risk and a 5.2% US 10-year keep the dollar bid into a busy NFP week.",
+ "headline": "New Year's Day: US, UK, euro area, Japan and Australia are shut, so FX is closed or near-frozen until the Sunday 22:00 UTC reopen. Stand aside today; the dollar stays the strongest currency going into NFP week.",
  "allow": [],
  "backup": null,
  "strength": [
@@ -11,122 +11,17 @@
    "dir": "SHORT"
   },
   {
-   "symbol": "USDJPY",
+   "symbol": "USDCAD",
    "dir": "LONG"
   },
   {
-   "symbol": "NZDUSD",
-   "dir": "SHORT"
+   "symbol": "USDCHF",
+   "dir": "LONG"
   }
  ],
  "bias": [
   {
-   "symbol": "GBPNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURGBP",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDNZD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CADCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURCHF",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "CHFJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPAUD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
    "symbol": "EURUSD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "USDJPY",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "NZDUSD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "USDCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
@@ -136,25 +31,90 @@
    "status": "No edge"
   },
   {
+   "symbol": "USDCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPUSD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDUSD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "AUDUSD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "XAUUSD",
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCAD",
    "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURGBP",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURJPY",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "GBPAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADJPY",
+   "dir": "SHORT",
    "status": "No edge"
   }
  ],
  "currency_strength": {
   "USD": 2,
   "EUR": -2,
-  "GBP": 1,
-  "JPY": -2,
-  "CHF": -1,
-  "CAD": 1,
+  "GBP": -1,
+  "JPY": -1,
+  "CHF": -2,
+  "CAD": -2,
   "AUD": 0,
-  "NZD": -2
+  "NZD": -1
  },
  "blackouts": []
 }
