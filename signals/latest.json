@@ -22,127 +22,127 @@
  "bias": [
   {
    "symbol": "GBPNZD",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "GBPJPY",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "CADJPY",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "NZDCAD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "EURGBP",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "EURCAD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "AUDNZD",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "AUDJPY",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "EURAUD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "GBPCHF",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "CADCHF",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "AUDCHF",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "NZDCHF",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "EURCHF",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "CHFJPY",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "GBPAUD",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "AUDCAD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "EURUSD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "USDJPY",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "NZDUSD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "USDCHF",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "GBPUSD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "USDCAD",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   },
   {
    "symbol": "AUDUSD",
-   "dir": "SHORT\n",
+   "dir": "SHORT",
    "status": "No edge"
   },
   {
    "symbol": "XAUUSD",
-   "dir": "LONG\n",
+   "dir": "LONG",
    "status": "No edge"
   }
  ],
