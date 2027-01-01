@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2027-01-01T03:54:18Z",
-  "scored_utc": "2027-01-01T03:55:59Z",
+  "signal_generated_utc": "2027-01-01T05:54:30Z",
+  "scored_utc": "2027-01-01T05:56:49Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -92,13 +92,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 51.2,
+      "score": 50.2,
       "recommendation": "HOLD",
       "components": {
         "technical": 49.3,
         "fundamental": 60.5,
         "sentiment": 31.7,
-        "momentum": 50
+        "momentum": 40
       },
       "cot": "CAD: speculators net short 141,473 contracts (-63% of their positions), COT index 18/100, 4-week change -36,442. JPY: speculators net long 466 contracts (+0% of their positions), COT index 54/100, 4-week change -40,091. Positioning favours JPY by 37 points. CFTC report as of 28 Dec 2026"
     },
@@ -156,10 +156,10 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 54.4,
+      "score": 53.9,
       "recommendation": "HOLD",
       "components": {
-        "technical": 54.9,
+        "technical": 53.4,
         "fundamental": 53.8,
         "sentiment": 51.4,
         "momentum": 60
@@ -204,13 +204,13 @@
       "groups": [
         "Bias LONG"
       ],
-      "score": 64.1,
+      "score": 64.6,
       "recommendation": "BUY",
       "components": {
         "technical": 50.0,
         "fundamental": 75.0,
         "sentiment": 70.8,
-        "momentum": 60
+        "momentum": 65
       },
       "cot": "GBP: speculators net short 8,437 contracts (-4% of their positions), COT index 100/100 - extreme, crowded, 4-week change +2,298. CHF: speculators net short 20,361 contracts (-49% of their positions), COT index 58/100, 4-week change +126. Positioning favours GBP by 42 points. CFTC report as of 28 Dec 2026"
     },
@@ -239,7 +239,7 @@
       "score": 61.3,
       "recommendation": "BUY",
       "components": {
-        "technical": 51.0,
+        "technical": 51.2,
         "fundamental": 78.6,
         "sentiment": 36.5,
         "momentum": 65
@@ -252,10 +252,10 @@
       "groups": [
         "Bias SHORT"
       ],
-      "score": 59.6,
-      "recommendation": "WEAK BUY",
+      "score": 60.5,
+      "recommendation": "BUY",
       "components": {
-        "technical": 51.3,
+        "technical": 53.8,
         "fundamental": 74.7,
         "sentiment": 35.0,
         "momentum": 65
