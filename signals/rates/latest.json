@@ -1,6 +1,6 @@
 {
- "at": "2027-01-01T00:58:55Z",
- "at_ms": 1798765135347,
+ "at": "2027-01-01T01:54:09Z",
+ "at_ms": 1798768449008,
  "source": "Yahoo Finance (5-min bars) via GitHub Actions",
  "quotes": {
   "EURUSD": 1.053963,
