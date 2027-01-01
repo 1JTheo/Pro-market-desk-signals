@@ -1,6 +1,6 @@
 {
-  "signal_generated_utc": "2027-01-01T09:53:58Z",
-  "scored_utc": "2027-01-01T09:56:25Z",
+  "signal_generated_utc": "2027-01-01T11:54:20Z",
+  "scored_utc": "2027-01-01T11:56:59Z",
   "source": "MultiAssetSignalPro (Streamlit branch)",
   "pairs": [
     {
@@ -340,6 +340,22 @@
         "momentum": 65
       },
       "cot": "USD (US dollar index): speculators net long 17,927 contracts (+40% of their positions), COT index 84/100, 4-week change +6,181. JPY: speculators net long 466 contracts (+0% of their positions), COT index 54/100, 4-week change -40,091. Positioning favours USD by 30 points. CFTC report as of 28 Dec 2026"
+    },
+    {
+      "pair": "XAUUSD",
+      "signal_dir": "LONG",
+      "groups": [
+        "Bias LONG"
+      ],
+      "score": 36.4,
+      "recommendation": "SELL",
+      "components": {
+        "technical": 36.5,
+        "fundamental": 43.3,
+        "sentiment": 15.3,
+        "momentum": 40
+      },
+      "cot": "XAU: speculators net long 166,059 contracts (+64% of their positions), COT index 15/100, 4-week change +5,799. USD (US dollar index): speculators net long 17,927 contracts (+40% of their positions), COT index 84/100, 4-week change +6,181. Positioning favours USD by 69 points. CFTC report as of 28 Dec 2026"
     }
   ]
 }
