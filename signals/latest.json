@@ -1,18 +1,14 @@
 {
- "generated_utc": "2027-01-01T07:54:53Z",
- "valid_until_utc": "2027-01-01T10:54:53Z",
+ "generated_utc": "2027-01-01T09:53:58Z",
+ "valid_until_utc": "2027-01-01T12:53:58Z",
  "mood": "risk-off",
- "headline": "New Year's Day: US, UK, euro area, Japan and Australia are shut, so FX is closed or near-frozen until the Sunday 22:00 UTC reopen. Stand aside today; the dollar stays the strongest currency going into NFP week.",
+ "headline": "New Year's Day: the major FX centres are shut until the Sunday 22:00 UTC reopen, so stand aside. The dollar ends 2026 as the strongest currency, with EUR and CHF weakest going into NFP week.",
  "allow": [],
  "backup": null,
  "strength": [
   {
    "symbol": "EURUSD",
    "dir": "SHORT"
-  },
-  {
-   "symbol": "USDCAD",
-   "dir": "LONG"
   },
   {
    "symbol": "USDCHF",
@@ -26,32 +22,12 @@
    "status": "No edge"
   },
   {
-   "symbol": "USDCAD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
    "symbol": "USDCHF",
    "dir": "LONG",
    "status": "No edge"
   },
   {
-   "symbol": "AUDCHF",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "EURAUD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDCAD",
-   "dir": "LONG",
-   "status": "No edge"
-  },
-  {
-   "symbol": "AUDNZD",
+   "symbol": "USDCAD",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -71,17 +47,42 @@
    "status": "No edge"
   },
   {
-   "symbol": "EURNZD",
-   "dir": "SHORT",
-   "status": "No edge"
-  },
-  {
-   "symbol": "GBPCAD",
+   "symbol": "AUDCHF",
    "dir": "LONG",
    "status": "No edge"
   },
   {
+   "symbol": "EURAUD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "GBPCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDNZD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDCAD",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "AUDJPY",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "NZDCHF",
+   "dir": "LONG",
+   "status": "No edge"
+  },
+  {
+   "symbol": "CADCHF",
    "dir": "LONG",
    "status": "No edge"
   },
@@ -96,14 +97,29 @@
    "status": "No edge"
   },
   {
+   "symbol": "EURNZD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
+   "symbol": "EURCAD",
+   "dir": "SHORT",
+   "status": "No edge"
+  },
+  {
    "symbol": "GBPAUD",
    "dir": "SHORT",
    "status": "No edge"
   },
   {
-   "symbol": "CADJPY",
+   "symbol": "CHFJPY",
    "dir": "SHORT",
    "status": "No edge"
+  },
+  {
+   "symbol": "USDJPY",
+   "dir": "LONG",
+   "status": "Avoid"
   }
  ],
  "currency_strength": {
@@ -112,7 +128,7 @@
   "GBP": -1,
   "JPY": -1,
   "CHF": -2,
-  "CAD": -2,
+  "CAD": -1,
   "AUD": 0,
   "NZD": -1
  },
