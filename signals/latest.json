@@ -1,8 +1,8 @@
 {
- "generated_utc": "2027-01-01T09:53:58Z",
- "valid_until_utc": "2027-01-01T12:53:58Z",
+ "generated_utc": "2027-01-01T11:54:20Z",
+ "valid_until_utc": "2027-01-01T14:54:20Z",
  "mood": "risk-off",
- "headline": "New Year's Day: the major FX centres are shut until the Sunday 22:00 UTC reopen, so stand aside. The dollar ends 2026 as the strongest currency, with EUR and CHF weakest going into NFP week.",
+ "headline": "New Year's Day: major FX centres stay shut until the Sunday 22:00 UTC reopen, so stand aside. The dollar starts 2027 strongest; EUR and CHF are weakest heading into NFP week.",
  "allow": [],
  "backup": null,
  "strength": [
@@ -120,6 +120,11 @@
    "symbol": "USDJPY",
    "dir": "LONG",
    "status": "Avoid"
+  },
+  {
+   "symbol": "XAUUSD",
+   "dir": "LONG",
+   "status": "No edge"
   }
  ],
  "currency_strength": {
